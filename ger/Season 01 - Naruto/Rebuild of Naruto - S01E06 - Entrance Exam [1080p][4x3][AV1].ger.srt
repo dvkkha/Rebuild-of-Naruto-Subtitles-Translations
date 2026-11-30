@@ -9,7 +9,7 @@ alles, dattebayo!
 
 3
 00:02:33,278 --> 00:02:35,780
-Whoa! Los geht's!
+Whoa! Los geht’s!
 
 4
 00:02:54,632 --> 00:02:55,175
@@ -43,7 +43,8 @@ Guten Morgen, alle zusammen …
 
 11
 00:03:20,325 --> 00:03:22,285
-Heute habe ich mich auf dem Pfad des Lebens verirrt.
+Heute habe ich mich auf dem Pfad
+des Lebens verirrt.
 
 12
 00:03:22,785 --> 00:03:23,453
@@ -67,7 +68,7 @@ bei denen ich richtig glänzen kann?
 16
 00:03:36,984 --> 00:03:40,970
 Etwas, das meines Wegs des Ninja würdig ist …
-und meine Fähigkeiten richtig auf die Probe stellt?
+und meine Fähigkeiten auf die Probe stellt?
 
 17
 00:03:41,304 --> 00:03:42,555
@@ -250,7 +251,7 @@ Hey! Das ist zu viel Schießpulver!
 
 58
 00:06:50,576 --> 00:06:52,870
-Hab ich's mir doch gedacht.
+Hab ich’s mir doch gedacht.
 Konohamaru und seine Freunde.
 
 59
@@ -259,7 +260,8 @@ Hä? Warum tragt ihr alle Schutzbrillen?
 
 60
 00:06:59,669 --> 00:07:02,672
-Wir machen deinen alten Look nach, großer Bruder!
+Wir machen deinen alten
+Look nach, großer Bruder!
 
 61
 00:07:03,172 --> 00:07:04,173
@@ -324,7 +326,8 @@ Oh!
 
 75
 00:07:56,184 --> 00:07:58,962
-Du bist beschäftigter, als ich dachte, großer Bruder …
+Du bist beschäftigter,
+als ich dachte, großer Bruder …
 
 76
 00:07:59,103 --> 00:07:59,728
@@ -523,7 +526,7 @@ Konohamaru …
 
 121
 00:11:36,962 --> 00:11:41,174
-Hey! Lass ihn los, sonst wirst du's
+Hey! Lass ihn los, sonst wirst du’s
 bereuen, du Idiot!
 
 122
@@ -605,8 +608,8 @@ du kleiner Lümmel!
 
 140
 00:13:00,196 --> 00:13:05,409
-Du bist genau so ein
-arroganter Lümmel, den ich nicht ausstehen kann.
+Du bist genau so ein arroganter Lümmel,
+den ich nicht ausstehen kann.
 
 141
 00:13:07,912 --> 00:13:10,122
@@ -649,7 +652,7 @@ Oder ich töte dich.
 
 150
 00:13:43,405 --> 00:13:46,575
-I-Ich hab's kapiert. Ich lag falsch.
+I-Ich hab’s kapiert. Ich lag falsch.
 
 151
 00:13:47,243 --> 00:13:49,245
@@ -806,7 +809,7 @@ Kein Interesse.
 
 187
 00:15:35,684 --> 00:15:38,228
-<i>Heh! Jetzt wird's interessant.</i>
+<i>Heh! Jetzt wird’s interessant.</i>
 
 188
 00:15:39,689 --> 00:15:42,942
@@ -835,8 +838,8 @@ Ich finde sie nicht besonders.
 
 194
 00:15:56,325 --> 00:15:59,124
-Aber dieser schwarzhaarige Blätterdorf-Ninja und
-der Sanddorf-Ninja mit der Kürbisflasche …
+Aber dieser schwarzhaarige Blätterdorf-Ninja
+und der Sanddorf-Ninja mit der Kürbisflasche …
 
 195
 00:15:59,416 --> 00:16:01,126
@@ -971,7 +974,7 @@ die genannt wurden …
 
 224
 00:17:35,763 --> 00:17:37,723
-Ich war an der Academy für sie zuständig.
+Ich war an der Akademie für sie zuständig.
 
 225
 00:17:38,599 --> 00:17:41,101
@@ -1173,11 +1176,11 @@ unterschreibt die Anmeldung und
 270
 00:19:55,944 --> 00:20:00,240
 kommt in fünf Tagen um 15 Uhr
-in Raum 301 der Academy …
+in Raum 301 der Akademie …
 
 271
 00:20:00,690 --> 00:20:01,566
-Das war's!
+Das war’s!
 
 272
 00:20:05,746 --> 00:20:07,581
@@ -1329,7 +1332,7 @@ Keine Ahnung …
 
 307
 00:22:26,320 --> 00:22:27,612
-Wie sieht's aus, Sakura?
+Wie sieht’s aus, Sakura?
 
 308
 00:22:27,929 --> 00:22:30,265
@@ -1355,7 +1358,7 @@ Danke …
 
 313
 00:22:39,733 --> 00:22:42,444
-Natürlich. Ich hab's schon längst gemerkt!
+Natürlich. Ich hab’s schon längst gemerkt!
 
 314
 00:22:42,694 --> 00:22:44,571
@@ -1372,7 +1375,7 @@ zu durchschauen reicht nicht.
 
 317
 00:22:54,214 --> 00:22:54,840
-Stimmt's?!
+Stimmt’s?!
 
 318
 00:23:02,513 --> 00:23:03,264
@@ -1714,7 +1717,7 @@ ich bin der stärkste Genin im Blätterdorf.
 
 396
 00:28:01,846 --> 00:28:05,100
-Interessant. Ich mach's.
+Interessant. Ich mach’s.
 
 397
 00:28:07,477 --> 00:28:08,728
@@ -1778,7 +1781,7 @@ Oder Genjutsu …?!</i>
 
 411
 00:28:55,942 --> 00:28:57,902
-Packen wir's an.
+Packen wir’s an.
 
 412
 00:28:58,653 --> 00:29:01,740
@@ -1847,7 +1850,8 @@ Sasuke.
 
 427
 00:29:59,589 --> 00:30:02,091
-Es fällt dir vielleicht schwer, das zu glauben, aber …
+Es fällt dir vielleicht schwer,
+das zu glauben, aber …
 
 428
 00:30:02,217 --> 00:30:03,092
@@ -2198,7 +2202,7 @@ Wann hat er …?
 
 508
 00:35:00,723 --> 00:35:04,936
-Nur damit ihr's wisst:
+Nur damit ihr’s wisst:
 Ich bin stärker als Kakashi …
 
 509
@@ -2460,7 +2464,7 @@ Also dann, geht!
 
 568
 00:38:52,747 --> 00:38:54,498
-Okay! Los geht's!
+Okay! Los geht’s!
 
 569
 00:39:13,633 --> 00:39:17,095
@@ -2648,7 +2652,8 @@ Pah! …
 
 612
 00:41:44,335 --> 00:41:46,253
-Du scheinst ziemlich selbstsicher zu sein, Kiba.
+Du scheinst ziemlich
+selbstsicher zu sein, Kiba.
 
 613
 00:41:46,670 --> 00:41:49,214
@@ -2673,7 +2678,7 @@ Ihr solltet etwas leiser sein.
 618
 00:41:57,848 --> 00:42:03,687
 Ihr seid die „neun Neulinge“, oder?
-Frisch von der Academy?
+Frisch von der Akademie?
 
 619
 00:42:04,563 --> 00:42:08,400
@@ -2757,8 +2762,8 @@ So ungefähr …
 
 637
 00:43:04,982 --> 00:43:09,737
-Dorf versteckt unter den Blättern, Sand, Regendorf, Grasdorf,
-Wasserfalldorf, Schalldorf …
+Blätterdorf, Sanddorf, Regendorf,
+Grasdorf, Wasserfalldorf, Schalldorf …
 
 638
 00:43:10,838 --> 00:43:13,257
@@ -2943,7 +2948,7 @@ Was hast du gesagt?!
 
 679
 00:45:09,164 --> 00:45:11,709
-Oh, jetzt geht's mir besser.
+Oh, jetzt geht’s mir besser.
 
 680
 00:45:12,543 --> 00:45:13,377
@@ -2976,7 +2981,7 @@ nicht hart genug zu ihm.
 
 687
 00:45:35,607 --> 00:45:36,734
-Habt ihr's gehört?
+Habt ihr’s gehört?
 
 688
 00:45:36,859 --> 00:45:40,404
@@ -3496,7 +3501,8 @@ des feindlichen Ninja,</i>
 
 803
 00:52:55,230 --> 00:52:57,691
-<i>abgeleitet aus der Ellipse, die das Shuriken bildet,</i>
+<i>abgeleitet aus der Ellipse,</i>
+<i>die das Shuriken bildet,</i>
 
 804
 00:52:57,833 --> 00:53:01,670
@@ -3607,7 +3613,8 @@ dass wir abschreiben.</i>
 
 827
 00:54:36,915 --> 00:54:39,209
-<i>Die notieren das wahrscheinlich auf dem Papier …</i>
+<i>Die notieren das wahrscheinlich</i>
+<i>auf dem Papier …</i>
 
 828
 00:54:42,420 --> 00:54:43,755
@@ -3808,7 +3815,7 @@ vor dem, was noch kommt, also …
 
 872
 00:58:47,498 --> 00:58:52,337
-Jetzt kapier ich's! Und ich dachte schon,
+Jetzt kapier ich’s! Und ich dachte schon,
 du benimmst dich irgendwie komisch!
 
 873
@@ -4212,8 +4219,8 @@ Das ist …
 
 966
 01:05:58,705 --> 01:06:03,085
-der Leiter der Folter- und Verhöreinheit
-der ANBU des Dorfes versteckt unter den Blättern,
+der Leiter der Folter- und Verhöreinheit der
+ANBU des Dorfes versteckt unter den Blättern,
 
 967
 01:06:03,585 --> 01:06:05,128
@@ -4528,7 +4535,8 @@ Ich frage noch einmal.
 
 1037
 01:10:46,917 --> 01:10:49,002
-Es ist eine Entscheidung, die euer Leben verändert.
+Es ist eine Entscheidung,
+die euer Leben verändert.
 
 1038
 01:10:49,955 --> 01:10:51,706
@@ -4606,8 +4614,8 @@ von Anfang an nicht!
 
 1055
 01:12:01,568 --> 01:12:04,821
-Na ja, ihr könnt die Entscheidung, die ihr
-gerade getroffen habt, als 10. Frage betrachten!
+Na ja, betrachtet die Entscheidung,
+die ihr gerade getroffen habt, als 10. Frage!
 
 1056
 01:12:05,322 --> 01:12:05,989
@@ -4757,7 +4765,7 @@ der es nicht gemerkt hat!
 
 1089
 01:13:53,012 --> 01:13:54,639
-Stimmt's, Hinata?!
+Stimmt’s, Hinata?!
 
 1090
 01:13:55,348 --> 01:13:58,977
@@ -4860,7 +4868,7 @@ Das ist wirklich eine unfaire Frage.
 
 1112
 01:15:20,391 --> 01:15:22,852
-Wie wär's dann mit diesen zwei Möglichkeiten?
+Wie wär’s dann mit diesen zwei Möglichkeiten?
 
 1113
 01:15:23,728 --> 01:15:26,397
@@ -5057,7 +5065,7 @@ bei eurem Jonin-Anführer!
 
 1155
 01:18:12,814 --> 01:18:14,607
-Das war's. Ihr könnt gehen.
+Das war’s. Ihr könnt gehen.
 
 1156
 01:18:31,666 --> 01:18:35,044

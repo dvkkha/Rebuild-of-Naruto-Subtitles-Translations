@@ -13,7 +13,7 @@ du sollst es heute ruhig angehen lassen …
 
 4
 00:01:51,155 --> 00:01:52,291
-Hab ich's doch gewusst.
+Hab ich’s doch gewusst.
 
 5
 00:01:52,316 --> 00:01:54,062
@@ -102,7 +102,8 @@ Mach schon, Sasuke.
 
 25
 00:03:37,462 --> 00:03:40,424
-Er hat die Mizu Bunshin (Wasserdoppelgänger) also durchschaut.
+Er hat die Mizu Bunshin
+(Wasserdoppelgänger) also durchschaut.
 
 26
 00:03:40,799 --> 00:03:43,218
@@ -140,7 +141,7 @@ Oh!
 
 34
 00:04:26,224 --> 00:04:27,767
-Hab ich's doch gewusst … Heh!
+Hab ich’s doch gewusst … Heh!
 
 35
 00:04:28,724 --> 00:04:31,018
@@ -320,7 +321,8 @@ Es tut mir so leid!
 
 76
 00:07:12,348 --> 00:07:15,810
-Ich bin schwach, ich kann dich nicht beschützen …
+Ich bin schwach, ich kann
+dich nicht beschützen …
 
 77
 00:07:23,818 --> 00:07:28,526
@@ -395,7 +397,7 @@ Pah. Der Junge ist hoffnungslos.
 
 93
 00:08:40,573 --> 00:08:41,282
-Machen wir's!
+Machen wir’s!
 
 94
 00:08:44,815 --> 00:08:46,457
@@ -483,7 +485,7 @@ Ninja ist, die Tazuna angeheuert hat.
 
 113
 00:10:02,530 --> 00:10:03,364
-Machen wir's …
+Machen wir’s …
 
 114
 00:10:03,579 --> 00:10:04,246
@@ -516,8 +518,8 @@ Hä?
 
 121
 00:10:30,476 --> 00:10:35,397
-Was ich gesagt habe …
-dass du eine Heulsuse bist … vergiss es einfach.
+Was ich gesagt habe … dass du eine
+Heulsuse bist … vergiss es einfach.
 
 122
 00:10:37,547 --> 00:10:39,257
@@ -843,7 +845,7 @@ nicht überrascht!</i>
 
 197
 00:17:36,138 --> 00:17:39,545
-Okay, los geht's!
+Okay, los geht’s!
 <i>Kage Bunshin—</i>
 
 198
@@ -864,7 +866,8 @@ Zabuza, überlass den Jungen mir …
 
 202
 00:17:55,866 --> 00:17:59,036
-Bitte lass mich diesen Kampf auf meine Art führen.
+Bitte lass mich diesen
+Kampf auf meine Art führen.
 
 203
 00:18:09,615 --> 00:18:14,245
@@ -1090,7 +1093,7 @@ Wenn wir beide in den Spiegeln sind …
 255
 00:21:19,644 --> 00:21:22,308
 Vergiss es!
-Mir reicht's, du Idiot!
+Mir reicht’s, du Idiot!
 
 256
 00:21:22,447 --> 00:21:24,907
@@ -1522,7 +1525,7 @@ Naruto, kannst du dich noch bewegen?
 
 351
 00:28:29,791 --> 00:28:32,752
-Klar! Mir geht's bestens!
+Klar! Mir geht’s bestens!
 
 352
 00:28:33,461 --> 00:28:36,673
@@ -1863,8 +1866,8 @@ Steh auf, du Idiot!
 
 430
 00:33:46,624 --> 00:33:51,921
-<i>Ich habe auf seine lebenswichtigen Stellen gezielt …
-aber er hat alles abgewehrt.</i>
+<i>Ich habe auf seine lebenswichtigen Stellen</i>
+<i>gezielt … aber er hat alles abgewehrt.</i>
 
 431
 00:33:53,865 --> 00:33:56,993
@@ -2326,7 +2329,8 @@ Nein, für Kakashi ist es zu gewaltig …</i>
 
 539
 00:43:58,347 --> 00:44:00,391
-<i>Er sieht überhaupt nicht mehr so aus wie vorher!</i>
+<i>Er sieht überhaupt nicht mehr</i>
+<i>so aus wie vorher!</i>
 
 540
 00:44:02,473 --> 00:44:03,223
@@ -2401,7 +2405,7 @@ Ich weiß, es ist nicht dein Stil,
 
 557
 00:45:16,893 --> 00:45:19,479
-aber wie wär's,
+aber wie wär’s,
 wenn wir aufhören herumzuspielen?
 
 558
@@ -2461,8 +2465,8 @@ Warum hast du aufgehört?
 
 571
 00:47:06,594 --> 00:47:12,767
-Ich habe gerade deinen wichtigen Freund getötet.
-Und trotzdem bringst du es nicht über dich, mich zu töten?
+Ich habe deinen wichtigen Freund getötet.
+Und trotzdem kannst du mich nicht töten?
 
 572
 00:47:21,630 --> 00:47:22,589
@@ -2807,7 +2811,7 @@ Du hast mir gesagt …
 649
 00:53:27,313 --> 00:53:31,609
 du würdest der größte Ninja deines Dorfes
-werden und alle dazu bringen, dich anzuerkennen.
+und alle würden dich anerkennen.
 
 650
 00:53:32,909 --> 00:53:37,283
@@ -2989,7 +2993,8 @@ das aufs Aufspüren spezialisiert ist.
 
 690
 00:57:15,390 --> 00:57:17,976
-Ich habe absichtlich mein eigenes Blut vergossen,
+Ich habe absichtlich
+mein eigenes Blut vergossen,
 
 691
 00:57:18,001 --> 00:57:20,504
@@ -3148,7 +3153,7 @@ Warum zögerst du?
 
 726
 00:59:41,797 --> 00:59:43,341
-Ich kapier's einfach nicht!
+Ich kapier’s einfach nicht!
 
 727
 00:59:43,693 --> 00:59:48,436
@@ -3171,8 +3176,8 @@ dich anerkennen!
 
 731
 00:59:57,302 --> 01:00:01,631
-Weißt du noch, wie wir uns im Wald getroffen haben?
-Weißt du, was ich da gedacht habe?
+Weißt du noch, wie wir uns im Wald getroffen
+haben? Weißt du, was ich da gedacht habe?
 
 732
 01:00:02,412 --> 01:00:03,685
@@ -3516,7 +3521,7 @@ Lass dich jetzt nicht ablenken!
 
 812
 01:07:37,595 --> 01:07:39,597
-Wie wär's, wenn ich mitkomme?
+Wie wär’s, wenn ich mitkomme?
 
 813
 01:07:39,930 --> 01:07:44,101
@@ -3554,7 +3559,7 @@ seine Gefühle rauszulassen.
 
 821
 01:08:50,209 --> 01:08:56,215
-An der Ninja Academy
+An der Ninja Akademie
 hatte ich immer volle Punktzahl …
 
 822
@@ -3664,7 +3669,7 @@ Hä?
 845
 01:11:51,557 --> 01:11:55,060
 Oh!
-Diesmal hat's dich aber richtig erwischt.
+Diesmal hat’s dich aber richtig erwischt.
 
 846
 01:11:56,729 --> 01:11:59,648
@@ -3725,7 +3730,8 @@ dass man dich
 
 859
 01:12:43,067 --> 01:12:44,501
-den Dämon aus dem Dorf versteckt im Nebel nennt.
+den Dämon aus dem Dorf
+versteckt im Nebel nennt.
 
 860
 01:12:44,526 --> 01:12:49,865
@@ -4166,7 +4172,7 @@ Halt, du darfst dich nicht bewegen!
 
 961
 01:21:42,606 --> 01:21:44,274
-Mir geht's gut. Wo ist Naruto?
+Mir geht’s gut. Wo ist Naruto?
 
 962
 01:21:44,846 --> 01:21:47,713
@@ -4175,7 +4181,7 @@ dem mit der Maske?
 
 963
 01:21:48,439 --> 01:21:50,149
-Naruto geht's gut.
+Naruto geht’s gut.
 
 964
 01:21:50,280 --> 01:21:54,451
@@ -4201,7 +4207,8 @@ Du bist unglaublich, Sasuke!
 
 969
 01:22:10,967 --> 01:22:13,136
-Du hast es geschafft, allen lebenswichtigen Stellen auszuweichen!
+Du hast es geschafft,
+allen lebenswichtigen Stellen auszuweichen!
 
 970
 01:22:15,010 --> 01:22:17,596
@@ -4218,7 +4225,7 @@ Naruto!
 
 973
 01:22:21,211 --> 01:22:24,047
-Sasuke geht's gut!
+Sasuke geht’s gut!
 Er lebt!
 
 974
@@ -4240,7 +4247,7 @@ als er gegen euch gekämpft hat …</i>
 
 978
 01:22:49,489 --> 01:22:51,783
-Sasuke geht's also auch gut …
+Sasuke geht’s also auch gut …
 
 979
 01:22:53,176 --> 01:22:54,344
@@ -4288,7 +4295,7 @@ Ich habe zu viel Chakra verbraucht!
 
 989
 01:23:21,371 --> 01:23:22,539
-Los geht's!
+Los geht’s!
 
 990
 01:23:32,590 --> 01:23:34,926
@@ -4357,7 +4364,7 @@ Nein, sind wir nicht!
 
 1005
 01:24:32,692 --> 01:24:33,860
-Wir haben's geschafft!
+Wir haben’s geschafft!
 
 1006
 01:24:54,170 --> 01:24:56,005
@@ -4488,7 +4495,8 @@ als Werkzeug zu existieren.
 
 1036
 01:28:06,155 --> 01:28:08,157
-Das ist im Dorf versteckt unter den Blättern genauso.
+Das ist im Dorf versteckt
+unter den Blättern genauso.
 
 1037
 01:28:10,092 --> 01:28:12,053
@@ -4673,7 +4681,7 @@ Ja, welchen?
 1079
 01:30:34,916 --> 01:30:37,619
 Die Große Naruto-Brücke.
-Wie wär's?
+Wie wär’s?
 
 1080
 01:30:39,394 --> 01:30:40,395

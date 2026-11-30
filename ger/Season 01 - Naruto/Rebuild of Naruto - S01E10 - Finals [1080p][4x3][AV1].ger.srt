@@ -159,7 +159,8 @@ Als die Vorrunde zu Ende war,
 
 39
 00:04:50,373 --> 00:04:53,001
-habe ich angefangen, mich selbst ein bisschen mehr zu mögen.
+habe ich angefangen,
+mich selbst ein bisschen mehr zu mögen.
 
 40
 00:04:53,376 --> 00:04:57,578
@@ -168,7 +169,8 @@ als hätte ich mich verändert.
 
 41
 00:04:58,298 --> 00:05:02,026
-Aber ich habe das Gefühl, dass ich mich ändern konnte.
+Aber ich habe das Gefühl,
+dass ich mich ändern konnte.
 
 42
 00:05:03,261 --> 00:05:07,849
@@ -265,7 +267,7 @@ was gar nicht zu mir passt.
 
 63
 00:06:31,057 --> 00:06:33,684
-Aber jetzt geht's mir besser!
+Aber jetzt geht’s mir besser!
 
 64
 00:06:34,623 --> 00:06:36,020
@@ -293,7 +295,8 @@ Ich habe dich irgendwie … für …
 
 70
 00:06:52,495 --> 00:06:55,873
-… einen düsteren, schüchternen und irgendwie komischen Menschen gehalten.
+… einen düsteren, schüchternen
+und irgendwie komischen Menschen gehalten.
 
 71
 00:06:56,541 --> 00:06:57,792
@@ -992,7 +995,8 @@ unveränderlichen Strom leben,
 
 227
 00:20:18,926 --> 00:20:20,802
-einem Fluss, dem man sich nicht widersetzen kann.
+einem Fluss,
+dem man sich nicht widersetzen kann.
 
 228
 00:20:24,141 --> 00:20:30,981
@@ -1094,7 +1098,8 @@ Ich habe doch gesagt, es ist sinnlos.
 
 250
 00:23:02,464 --> 00:23:07,260
-Ich habe gesagt, du sollst keine voreiligen Schlüsse ziehen!
+Ich habe gesagt, du sollst
+keine voreiligen Schlüsse ziehen!
 
 251
 00:23:08,929 --> 00:23:09,929
@@ -1128,7 +1133,7 @@ Dattebayo!
 
 258
 00:23:34,996 --> 00:23:35,996
-<i>Ich hab's geschafft.</i>
+<i>Ich hab’s geschafft.</i>
 
 259
 00:23:53,056 --> 00:23:55,392
@@ -1177,8 +1182,8 @@ setzt er eine große Menge Chakra frei,</i>
 
 269
 00:24:58,158 --> 00:25:02,100
-<i>aus allen Chakrapunkten seines Körpers,
-blockiert den Angriff des Feindes mit diesem Chakra,</i>
+<i>aus allen Chakrapunkten seines Körpers,</i>
+<i>blockiert den Angriff mit diesem Chakra,</i>
 
 270
 00:25:02,125 --> 00:25:06,254
@@ -1187,8 +1192,8 @@ weicht aus und stößt ab.</i>
 
 271
 00:25:07,698 --> 00:25:12,062
-<i>Eigentlich ist es schwierig, Chakra zu kontrollieren,
-das aus den Chakrapunkten austritt …</i>
+<i>Eigentlich ist es schwer, Chakra zu</i>
+<i>kontrollieren, das aus den Punkten austritt …</i>
 
 272
 00:25:12,385 --> 00:25:15,847
@@ -1232,8 +1237,8 @@ D-Das ist Vaters …
 
 281
 00:25:38,690 --> 00:25:42,241
-Kaiten ist eine Geheimkunst, die über Generationen
-weitergegeben wird,
+Kaiten ist eine Geheimkunst,
+die über Generationen weitergegeben wird,
 
 282
 00:25:42,266 --> 00:25:45,045
@@ -1250,8 +1255,8 @@ Dass er es allein gemeistert hat.
 
 285
 00:25:54,135 --> 00:25:58,680
-<i>Es ist noch viel zu früh, um überrascht zu sein.
-Nejis wahre Kraft kommt erst noch.</i>
+<i>Es ist noch viel zu früh, um überrascht</i>
+<i>zu sein. Nejis wahre Kraft kommt erst noch.</i>
 
 286
 00:26:00,346 --> 00:26:01,556
@@ -1323,7 +1328,8 @@ des Hyuga Clan sein sollen.</i>
 
 302
 00:27:15,700 --> 00:27:18,810
-Ich habe alle 64 deiner Chakrapunkte getroffen …
+Ich habe alle 64 deiner
+Chakrapunkte getroffen …
 
 303
 00:27:19,220 --> 00:27:21,222
@@ -1372,7 +1378,7 @@ Er … Unmöglich.
 
 314
 00:28:26,081 --> 00:28:27,624
-Ich hab's dir doch gesagt, oder …?
+Ich hab’s dir doch gesagt, oder …?
 
 315
 00:28:28,241 --> 00:28:32,120
@@ -1485,7 +1491,7 @@ einen Vogel im Käfig …
 340
 00:30:03,437 --> 00:30:07,764
 und es ist das Zeichen derer, die an ein
-Schicksal gebunden sind, dem sie nicht entkommen.
+Schicksal gebunden sind, dem sie nie entkommen.
 
 341
 00:30:21,277 --> 00:30:22,570
@@ -1506,8 +1512,8 @@ auf die Stirn geschrieben.
 
 345
 00:30:46,553 --> 00:30:50,765
-An diesem Tag fand im Dorf versteckt unter den Blättern
-eine große Zeremonie statt.
+An diesem Tag fand im Dorf versteckt unter
+den Blättern eine große Zeremonie statt.
 
 346
 00:30:51,507 --> 00:30:54,661
@@ -1560,12 +1566,12 @@ Mein Vater, Hizashi Hyuga,
 357
 00:31:25,466 --> 00:31:30,263
 und Lady Hinatas Vater,
-Lord Hiashi Hyuga, waren Zwillingsbrüder.
+Meister Hiashi Hyuga, waren Zwillingsbrüder.
 
 358
 00:31:31,626 --> 00:31:34,787
 Doch Lady Hinatas Vater,
-Lord Hiashi,
+Meister Hiashi,
 
 359
 00:31:35,106 --> 00:31:38,855
@@ -1667,8 +1673,8 @@ das außergewöhnlichste Kekkei Genkai.
 
 381
 00:32:56,349 --> 00:32:59,602
-Es gibt unzählige, die es auf das
-Geheimnis dieser einzigartigen Kraft abgesehen haben.
+Es gibt unzählige, die es auf das Geheimnis
+dieser einzigartigen Kraft abgesehen haben.
 
 382
 00:33:01,562 --> 00:33:05,942
@@ -1687,7 +1693,8 @@ um für alle Ewigkeit
 
 385
 00:33:14,110 --> 00:33:16,445
-das Kekkei Genkai namens Byakugan zu verteidigen.
+das Kekkei Genkai namens
+Byakugan zu verteidigen.
 
 386
 00:33:16,861 --> 00:33:20,887
@@ -1705,7 +1712,7 @@ von jemandem entführt.
 
 389
 00:33:47,734 --> 00:33:51,696
-Lord Hiashi eilte sofort los
+Meister Hiashi eilte sofort los
 und tötete den Entführer.
 
 390
@@ -1759,7 +1766,7 @@ das Kekkei Genkai …
 400
 00:34:31,027 --> 00:34:34,739
 Mit anderen Worten:
-den Leichnam von Lord Hiashi.
+den Leichnam von Meister Hiashi.
 
 401
 00:34:37,439 --> 00:34:40,192
@@ -2065,7 +2072,8 @@ Du!
 
 470
 00:41:35,794 --> 00:41:38,380
-Du bist doch im Nahkampf so selbstsicher, oder?!
+Du bist doch im Nahkampf
+so selbstsicher, oder?!
 
 471
 00:41:43,709 --> 00:41:47,171
@@ -2074,8 +2082,8 @@ des Hasses der Hyuga ist!
 
 472
 00:41:48,672 --> 00:41:52,218
-Wenn du dich beschwerst, dass alles sinnlos ist,
-dann hör auf, so zu tun, als würdest du dich anstrengen!
+Wenn du alles für sinnlos hältst, dann hör auf,
+so zu tun, als würdest du dich anstrengen!
 
 473
 00:41:52,576 --> 00:41:54,263
@@ -2209,7 +2217,7 @@ herumzurennen …</i>
 
 503
 00:45:48,078 --> 00:45:49,788
-Er hat's geschafft … der Junge.
+Er hat’s geschafft … der Junge.
 
 504
 00:45:50,033 --> 00:45:52,244
@@ -2229,8 +2237,8 @@ Und er ist irgendwie süß …
 
 508
 00:46:01,383 --> 00:46:05,429
-<i>Wenn ich deinen Kampf sehe, habe ich das Gefühl,
-dass ich mich auch richtig anstrengen muss …</i>
+<i>Wenn ich deinen Kampf sehe, habe ich das</i>
+<i>Gefühl, dass ich mich auch anstrengen muss …</i>
 
 509
 00:46:05,875 --> 00:46:07,502
@@ -2260,7 +2268,8 @@ die es weit bringen.
 
 515
 00:46:27,768 --> 00:46:30,146
-Vielleicht hätte ich ihn nicht besiegen können …
+Vielleicht hätte ich ihn
+nicht besiegen können …
 
 516
 00:46:30,829 --> 00:46:34,208
@@ -2288,7 +2297,8 @@ Kyūbi so weit zu kontrollieren?</i>
 
 521
 00:46:55,827 --> 00:46:58,830
-Selbst ein Vogel im Käfig wird, wenn er es lernt,
+Selbst ein Vogel im Käfig wird,
+wenn er es lernt,
 
 522
 00:46:58,855 --> 00:47:02,483
@@ -2747,7 +2757,7 @@ nicht einfach gegen eine Frau verlieren.
 
 626
 00:54:48,753 --> 00:54:50,421
-Na ja … packen wir's an!
+Na ja … packen wir’s an!
 
 627
 00:55:07,387 --> 00:55:09,264
@@ -2793,7 +2803,7 @@ Hä?
 636
 00:55:44,215 --> 00:55:47,719
 Was … du?
-Geht's deinem Bauch gut?
+Geht’s deinem Bauch gut?
 
 637
 00:55:51,848 --> 00:55:55,060
@@ -2864,7 +2874,8 @@ Los! Shikamaru!
 
 652
 00:56:46,805 --> 00:56:52,140
-<i>Ahhh! Ich beneide die Wolken, dass sie so frei sind …</i>
+<i>Ahhh! Ich beneide die Wolken,</i>
+<i>dass sie so frei sind …</i>
 
 653
 00:56:56,151 --> 00:57:00,247
@@ -2995,7 +3006,7 @@ Der Typ ist wie ein alter Mann.
 
 681
 00:59:32,068 --> 00:59:34,237
-Deshalb mag er Go und Shogi
+Deshalb mag er Go und Shōgi
 
 682
 00:59:34,300 --> 00:59:37,160
@@ -3047,7 +3058,7 @@ Moment mal.
 693
 01:00:27,749 --> 01:00:30,793
 Als wir die Genin-Teams gebildet haben,
-habe ich seine Noten an der Academy gesehen.
+habe ich seine Noten an der Akademie gesehen.
 
 694
 01:00:31,227 --> 01:00:33,854
@@ -3056,8 +3067,8 @@ demselben Niveau wie Narutos.
 
 695
 01:00:34,631 --> 01:00:38,801
-Er sagte, bei schriftlichen Prüfungen an der Academy
-den Stift zu bewegen sei lästig,
+Er sagte, bei schriftlichen Prüfungen an der
+Akademie den Stift zu bewegen sei lästig,
 
 696
 01:00:39,177 --> 01:00:41,471
@@ -3070,8 +3081,8 @@ Lästig …?
 
 698
 01:00:43,348 --> 01:00:47,477
-Er war so gut in Strategiespielen,
-dass ich das Gefühl hatte, da stimmt was nicht …
+Er war so gut in Strategiespielen, dass ich
+das Gefühl hatte, da stimmt was nicht …
 
 699
 01:00:48,402 --> 01:00:52,239
@@ -3156,7 +3167,8 @@ Gut erkannt.
 
 718
 01:02:23,489 --> 01:02:26,325
-Du hast also Zeit geschunden, bis die Sonne untergeht …
+Du hast also Zeit geschunden,
+bis die Sonne untergeht …
 
 719
 01:02:27,368 --> 01:02:29,441
@@ -3382,8 +3394,8 @@ W-Was hast du gesagt?!
 
 770
 01:07:05,062 --> 01:07:08,315
-Ich habe durch das wiederholte Kagemane no Jutsu
-zu viel Chakra verbraucht.
+Ich habe durch das wiederholte
+Kagemane no Jutsu zu viel Chakra verbraucht.
 
 771
 01:07:08,340 --> 01:07:10,342
@@ -3679,7 +3691,7 @@ Ja!
 
 837
 01:11:40,379 --> 01:11:41,922
-Okay! Los geht's!
+Okay! Los geht’s!
 
 838
 01:11:42,089 --> 01:11:43,173
@@ -4098,8 +4110,8 @@ Oh! Sorry, sorry.
 
 935
 01:19:56,990 --> 01:20:01,268
-Ihr müsst euch Sorgen gemacht haben.
-Tut mir leid, dass ich mich nicht gemeldet habe …
+Ihr müsst euch Sorgen gemacht haben. Tut
+mir leid, dass ich mich nicht gemeldet habe …
 
 936
 01:20:02,422 --> 01:20:05,383
@@ -4172,7 +4184,7 @@ Hä?
 
 952
 01:20:58,854 --> 01:20:59,854
-Gleich geht's los.
+Gleich geht’s los.
 
 953
 01:21:00,522 --> 01:21:02,607
@@ -4220,7 +4232,8 @@ Mutter …
 
 963
 01:22:15,555 --> 01:22:21,144
-Vorhin habe ich dir schlechtes Blut zu schmecken gegeben.
+Vorhin habe ich dir schlechtes
+Blut zu schmecken gegeben.
 
 964
 01:22:22,520 --> 01:22:23,813
@@ -4286,8 +4299,8 @@ Diese Rüstung … reiße ich dir runter.
 
 979
 01:24:42,619 --> 01:24:46,539
-<i>Sein Tempo ist im Grunde dasselbe
-wie bei Lee, als er die Gewichte abgenommen hat.</i>
+<i>Sein Tempo ist im Grunde dasselbe wie bei Lee,</i>
+<i>als er die Gewichte abgenommen hat.</i>
 
 980
 01:25:05,683 --> 01:25:07,936
@@ -4511,7 +4524,8 @@ Hm?
 
 1031
 01:28:56,331 --> 01:28:59,667
-Was meinen Sie damit, dass Sie nicht ohne Grund zu spät waren?
+Was meinen Sie damit,
+dass Sie nicht ohne Grund zu spät waren?
 
 1032
 01:29:00,626 --> 01:29:02,170
@@ -4532,7 +4546,8 @@ Halt die Klappe und schau ihm zu.
 
 1036
 01:29:16,184 --> 01:29:17,810
-Du wirst nämlich eine echte Überraschung erleben.
+Du wirst nämlich eine echte
+Überraschung erleben.
 
 1037
 01:29:32,533 --> 01:29:33,533
@@ -4571,7 +4586,7 @@ Was?</i>
 
 1045
 01:30:03,398 --> 01:30:04,732
-<i>Ja, machen wir's.</i>
+<i>Ja, machen wir’s.</i>
 
 1046
 01:30:05,733 --> 01:30:09,153
@@ -4700,7 +4715,8 @@ für Attentate …
 
 1074
 01:32:10,274 --> 01:32:12,527
-Ihr Geheimnis liegt in der Geschwindigkeit des Stoßes
+Ihr Geheimnis liegt
+in der Geschwindigkeit des Stoßes
 
 1075
 01:32:12,818 --> 01:32:15,530
@@ -4818,7 +4834,7 @@ Das musst gerade du sagen …
 
 1100
 01:33:59,508 --> 01:34:00,885
-Stimmt's, Lee?
+Stimmt’s, Lee?
 
 1101
 01:34:03,648 --> 01:34:06,614

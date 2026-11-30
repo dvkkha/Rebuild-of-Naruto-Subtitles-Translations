@@ -263,7 +263,8 @@ Orochimarus Spielzeuge …
 
 61
 00:06:24,428 --> 00:06:26,680
-Legt euch bloß nicht mit Blätterdorf-Shinobi an.
+Legt euch bloß nicht mit
+Blätterdorf-Shinobi an.
 
 62
 00:06:36,354 --> 00:06:38,439
@@ -747,12 +748,13 @@ teilen wir uns in zwei Teams auf.
 
 172
 00:13:50,964 --> 00:13:51,622
-- Klar!
-- Okay!
+– Klar!
+– Okay!
 
 173
 00:14:23,472 --> 00:14:26,058
-Sieht aus, als hätten sie uns noch nicht bemerkt.
+Sieht aus, als hätten
+sie uns noch nicht bemerkt.
 
 174
 00:14:28,325 --> 00:14:30,327
@@ -909,8 +911,8 @@ ich habe auch solche Fähigkeiten.
 
 210
 00:17:19,738 --> 00:17:23,951
-Die gehören mir.
-Ich muss fressen, um wieder zu Kräften zu kommen.
+Die gehören mir. Ich muss fressen,
+um wieder zu Kräften zu kommen.
 
 211
 00:17:25,361 --> 00:17:27,405
@@ -1169,8 +1171,8 @@ Ich lasse dich nicht raus.
 
 268
 00:24:24,372 --> 00:24:28,460
-Shikamaru! Ich habe an dich geglaubt,
-aber jetzt habe ich kein Vertrauen mehr in dich!
+Shikamaru! Ich habe an dich geglaubt, aber
+jetzt habe ich kein Vertrauen mehr in dich!
 
 269
 00:24:28,566 --> 00:24:29,734
@@ -1303,8 +1305,8 @@ Was passiert hier?!
 
 299
 00:26:37,929 --> 00:26:42,726
-Wie ich vorhin sagte,
-ist die Oberfläche der Wand mit Chakra durchtränkt.
+Wie ich vorhin sagte, ist die Oberfläche
+der Wand mit Chakra durchtränkt.
 
 300
 00:26:43,857 --> 00:26:49,958
@@ -1334,16 +1336,18 @@ und andere langsamer,
 
 306
 00:27:07,876 --> 00:27:10,331
-als Kiba und Akamaru die Wand angegriffen haben.
+als Kiba und Akamaru
+die Wand angegriffen haben.
 
 307
 00:27:14,232 --> 00:27:17,068
-Mit anderen Worten, er vermutete, dass
-die Stellen, die sich nicht schnell reparierten,
+Mit anderen Worten, er vermutete, dass die
+Stellen, die sich nicht schnell reparierten,
 
 308
 00:27:17,093 --> 00:27:18,637
-wahrscheinlich eine dünnere Chakraschicht haben.
+wahrscheinlich eine dünnere
+Chakraschicht haben.
 
 309
 00:27:20,555 --> 00:27:24,559
@@ -1357,8 +1361,8 @@ der Feind außerhalb der Wand steht.
 
 311
 00:27:31,112 --> 00:27:34,919
-Er vermutete, dass
-die Wand, die am weitesten vom Feind entfernt ist,
+Er vermutete, dass die Wand,
+die am weitesten vom Feind entfernt ist,
 
 312
 00:27:35,632 --> 00:27:38,614
@@ -1429,7 +1433,8 @@ Wen nennst du hier Versager?!
 
 328
 00:29:29,942 --> 00:29:32,030
-Jetzt, wo wir draußen sind, gewinnen wir diesen Kampf!
+Jetzt, wo wir draußen sind,
+gewinnen wir diesen Kampf!
 
 329
 00:29:32,055 --> 00:29:34,197
@@ -1451,7 +1456,8 @@ Wir schaffen das!
 
 333
 00:29:50,872 --> 00:29:53,249
-<i>Doton: Kaido Shōkutsu! (Erdversteck: Gräberkugel)</i>
+<i>Doton: Kaido Shōkutsu!</i>
+<i>(Erdversteck: Gräberkugel)</i>
 
 334
 00:29:53,374 --> 00:29:54,501
@@ -1638,8 +1644,8 @@ Na gut! Los, alle zusammen!
 
 377
 00:32:46,798 --> 00:32:47,799
-- Ja!
-- Klar!
+– Ja!
+– Klar!
 
 378
 00:32:53,680 --> 00:32:54,639
@@ -1707,8 +1713,8 @@ Er hat gesagt, er hat eine Geheimwaffe.
 
 393
 00:34:20,181 --> 00:34:26,189
-Er hat die ultimativen Geheimpillen
-des Akimichi-Clans auf diese Mission mitgenommen …
+Er hat die ultimativen Geheimpillen des
+Akimichi-Clans auf diese Mission mitgenommen …
 
 394
 00:34:27,774 --> 00:34:30,902
@@ -1823,12 +1829,13 @@ Trainier wenigstens ab und zu mal!</i>
 
 419
 00:37:17,735 --> 00:37:22,490
-<i>Alle machen sich über dich lustig, weil du so bist.
-Du bist einfach nur fe—</i>
+<i>Alle machen sich über dich lustig,</i>
+<i>weil du so bist. Du bist einfach nur fe—</i>
 
 420
 00:37:22,799 --> 00:37:25,218
-<i>Du hast doch gesagt, jemand Außergewöhnliches, oder?</i>
+<i>Du hast doch gesagt,</i>
+<i>jemand Außergewöhnliches, oder?</i>
 
 421
 00:37:25,243 --> 00:37:27,119
@@ -2169,7 +2176,7 @@ der Leute nicht gleich.
 
 500
 00:45:07,913 --> 00:45:11,250
-Shogi macht Spaß,
+Shōgi macht Spaß,
 weil die Zahl der Figuren gleich ist.
 
 501
@@ -2361,7 +2368,8 @@ Ich auch!
 
 544
 00:48:43,046 --> 00:48:47,299
-<i>Shikamaru … Tut mir leid … Ich kann nicht mitkommen …</i>
+<i>Shikamaru … Tut mir leid …</i>
+<i>Ich kann nicht mitkommen …</i>
 
 545
 00:48:48,423 --> 00:48:50,814
@@ -2417,8 +2425,8 @@ gegen jemanden zu hegen.
 
 557
 00:49:55,492 --> 00:50:01,206
-Der Schlag eben …
-war dafür, dass du meinen letzten Chip gegessen hast …
+Der Schlag eben … war dafür,
+dass du meinen letzten Chip gegessen hast …
 
 558
 00:50:01,850 --> 00:50:02,601
@@ -2435,8 +2443,8 @@ Und das hier …
 
 561
 00:50:11,508 --> 00:50:15,429
-ist dafür, dass du dich über mich lustig gemacht
-und mich Bauernopfer und fett genannt hast!
+ist dafür, dass du mich verspottet
+und ein fettes Bauernopfer genannt hast!
 
 562
 00:50:15,848 --> 00:50:19,101
@@ -2571,7 +2579,8 @@ Tut mir leid.
 
 593
 00:55:26,207 --> 00:55:29,257
-Es hat gedauert, das Chakra von dem Abschaum zu fressen.
+Es hat gedauert, das Chakra
+von dem Abschaum zu fressen.
 
 594
 00:55:31,637 --> 00:55:34,687
@@ -2583,7 +2592,8 @@ Beeil dich und trag den Sarg …
 
 596
 00:55:38,108 --> 00:55:41,926
-Das ist dein Job, du Frau mit dem losen Mundwerk.
+Das ist dein Job,
+du Frau mit dem losen Mundwerk.
 
 597
 00:55:42,515 --> 00:55:43,146
@@ -2671,8 +2681,8 @@ Halt die Klappe!
 
 617
 00:57:40,180 --> 00:57:41,692
-- Neji!
-- Was?!
+– Neji!
+– Was?!
 
 618
 00:57:43,365 --> 00:57:45,563
@@ -2851,7 +2861,8 @@ Was?!
 
 658
 01:01:56,013 --> 01:01:58,526
-Naruto, die Zeit, die du gewonnen hast, war hilfreich.
+Naruto, die Zeit,
+die du gewonnen hast, war hilfreich.
 
 659
 01:01:59,183 --> 01:01:59,813
@@ -3029,7 +3040,8 @@ wo Chakra fließt, und greifst sie an.
 
 699
 01:06:06,879 --> 01:06:10,695
-Verstehe, Meister Orochimaru hat mir davon erzählt …
+Verstehe, Meister Orochimaru
+hat mir davon erzählt …
 
 700
 01:06:11,039 --> 01:06:13,386
@@ -3093,7 +3105,8 @@ Und das Spiel ist aus.
 
 714
 01:07:44,444 --> 01:07:49,043
-<i>Jūken-hō: Hakke Rokujūyonshō! (Acht Trigramme 64 Handflächen)</i>
+<i>Jūken-hō: Hakke Rokujūyonshō!</i>
+<i>(Acht Trigramme 64 Handflächen)</i>
 
 715
 01:07:50,534 --> 01:07:51,170
@@ -3381,8 +3394,8 @@ Stirb!
 
 780
 01:14:39,167 --> 01:14:42,514
-<i>Er hat gerade noch rechtzeitig Chakra freigesetzt
-und die Kunai abgewehrt!</i>
+<i>Er hat gerade noch rechtzeitig Chakra</i>
+<i>freigesetzt und die Kunai abgewehrt!</i>
 
 781
 01:14:46,305 --> 01:14:47,601
@@ -3767,8 +3780,8 @@ nicht nah an den Feind herankommt.</i>
 
 866
 01:24:42,123 --> 01:24:46,554
-<i>Und an diesem Punkt kannst du es dir nicht leisten,
-daran zu denken, dich mir zu nähern.</i>
+<i>Und an diesem Punkt kannst du es dir nicht</i>
+<i>leisten, daran zu denken, dich mir zu nähern.</i>
 
 867
 01:24:47,258 --> 01:24:49,088
@@ -3919,8 +3932,8 @@ hätte ihn töten müssen.</i>
 
 901
 01:28:09,307 --> 01:28:12,989
-<i>In seinen letzten Augenblicken hat er
-sein restliches Chakra durch den Faden geleitet!</i>
+<i>In seinen letzten Augenblicken hat er sein</i>
+<i>restliches Chakra durch den Faden geleitet!</i>
 
 902
 01:28:21,911 --> 01:28:22,672
@@ -3996,7 +4009,8 @@ der viel stärker ist als ich …</i>
 
 919
 01:29:31,748 --> 01:29:34,970
-<i>Ich habe einen Grund, warum ich nicht verlieren darf!</i>
+<i>Ich habe einen Grund,</i>
+<i>warum ich nicht verlieren darf!</i>
 
 920
 01:29:47,636 --> 01:29:50,358
@@ -4035,7 +4049,8 @@ absichtlich einzustecken.
 
 928
 01:30:41,723 --> 01:30:43,402
-Du hast den Treffer also absichtlich eingesteckt …?
+Du hast den Treffer also
+absichtlich eingesteckt …?
 
 929
 01:30:43,606 --> 01:30:46,055
@@ -4053,7 +4068,8 @@ gegen den ich je gekämpft habe …
 
 932
 01:30:56,633 --> 01:30:59,978
-Aber es gibt einen Grund, warum ich nicht verlieren darf.
+Aber es gibt einen Grund,
+warum ich nicht verlieren darf.
 
 933
 01:31:02,608 --> 01:31:09,396
@@ -4062,8 +4078,8 @@ gekämpft habe, hat zu mir gesagt …
 
 934
 01:31:12,862 --> 01:31:16,690
-- <i>Anders als ich … bist du kein Versager.</i>
-- „Anders als ich … bist du kein Versager.“
+– <i>Anders als ich … bist du kein Versager.</i>
+– „Anders als ich … bist du kein Versager.“
 
 935
 01:31:18,452 --> 01:31:19,339

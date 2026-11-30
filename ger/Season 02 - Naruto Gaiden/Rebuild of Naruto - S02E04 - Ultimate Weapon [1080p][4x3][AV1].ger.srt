@@ -110,8 +110,8 @@ Das ist ernst.
 
 26
 00:03:30,372 --> 00:03:34,501
-Die Handwerker haben ihr Dorf verlassen.
-Aber wohin um alles in der Welt sind sie gegangen?
+Die Handwerker haben ihr Dorf verlassen. Aber
+wohin um alles in der Welt sind sie gegangen?
 
 27
 00:03:47,852 --> 00:03:49,604
@@ -228,8 +228,8 @@ Und? Was genau?
 
 54
 00:05:09,851 --> 00:05:14,570
-Ich habe gehört, dass das Dorf versteckt im Sand
-mit der Ninja-Ausbildung begonnen hat,
+Ich habe gehört, dass das Dorf versteckt im
+Sand mit der Ninja-Ausbildung begonnen hat,
 
 55
 00:05:14,595 --> 00:05:16,791
@@ -297,8 +297,8 @@ Eine Mission ist kein Spiel.
 
 70
 00:06:25,802 --> 00:06:29,180
-Wer mit dieser Einstellung aufs Schlachtfeld geht,
-stirbt.
+Wer mit dieser Einstellung
+aufs Schlachtfeld geht, stirbt.
 
 71
 00:06:29,639 --> 00:06:31,099
@@ -328,8 +328,8 @@ Gaara, lächle mal!
 
 77
 00:06:51,518 --> 00:06:54,855
-Mit dieser mürrischen Miene schreckst du sie ab,
-und keiner wählt dich.
+Mit dieser mürrischen Miene schreckst
+du sie ab, und keiner wählt dich.
 
 78
 00:06:56,557 --> 00:07:00,895
@@ -374,7 +374,8 @@ etwas beibringen …</i>
 
 87
 00:07:34,829 --> 00:07:37,039
-Entschuldigen Sie … Bitte seien Sie mein Lehrer.
+Entschuldigen Sie …
+Bitte seien Sie mein Lehrer.
 
 88
 00:07:39,892 --> 00:07:41,227
@@ -494,8 +495,8 @@ Was ist los?
 
 115
 00:11:11,628 --> 00:11:16,133
-Meine Mutter und mein Vater wurden vor meinen Augen
-von unzähligen Waffen getroffen.
+Meine Mutter und mein Vater wurden vor
+meinen Augen von unzähligen Waffen getroffen.
 
 116
 00:11:16,975 --> 00:11:18,143
@@ -761,8 +762,8 @@ Mehr wissen wir im Moment nicht.
 
 176
 00:15:39,105 --> 00:15:42,207
-Ich soll nur mit diesen Informationen
-einen Einsatz planen, um diese arroganten Kerle aufzuhalten,
+Ich soll nur mit diesen Infos einen Einsatz
+planen, um diese arroganten Kerle aufzuhalten,
 
 177
 00:15:42,232 --> 00:15:45,235
@@ -1083,8 +1084,8 @@ einen größeren Suchradius …
 
 246
 00:19:27,957 --> 00:19:32,044
-Und wenn es zum Kampf kommt,
-kümmern sie sich um die medizinische Versorgung.
+Und wenn es zum Kampf kommt, kümmern
+sie sich um die medizinische Versorgung.
 
 247
 00:19:32,713 --> 00:19:36,550
@@ -1364,7 +1365,8 @@ Gaara-sensei.
 
 311
 00:24:42,798 --> 00:24:44,466
-<i>Gariantō! (Drachenauge: Reißzahn-Entfesselung: Dunkles Schwert)</i>
+<i>Gariantō! (Drachenauge:</i>
+<i>Reißzahn-Entfesselung: Dunkles Schwert)</i>
 
 312
 00:24:49,321 --> 00:24:50,321
@@ -1391,8 +1393,8 @@ sobald man es durchschaut hat.
 
 317
 00:25:22,195 --> 00:25:25,907
-Wir benutzen beide Puppen, aber verglichen mit meiner
-ist das Ding ein Kinderspielzeug.
+Wir benutzen beide Puppen, aber verglichen
+mit meiner ist das Ding ein Kinderspielzeug.
 
 318
 00:25:26,583 --> 00:25:27,583
@@ -1455,7 +1457,8 @@ als Reaktion auf mein Chakra
 
 332
 00:26:32,637 --> 00:26:34,805
-und verwandelt sich in die Gestalt eines Drachen.
+und verwandelt sich in
+die Gestalt eines Drachen.
 
 333
 00:26:35,917 --> 00:26:39,671
@@ -1910,7 +1913,8 @@ Du wirst ja frech!
 
 438
 00:36:58,672 --> 00:37:00,966
-Ein Fliegenschwarm verbündet sich also gegen mich?
+Ein Fliegenschwarm verbündet
+sich also gegen mich?
 
 439
 00:37:01,486 --> 00:37:04,823
@@ -1998,8 +2002,8 @@ ihr Chakra verstärken.
 
 457
 00:39:47,997 --> 00:39:51,084
-Sie verlässt sich also bei Angriff und Verteidigung
-ganz auf dieses Schwert, was?
+Sie verlässt sich also bei Angriff
+und Verteidigung ganz auf dieses Schwert, was?
 
 458
 00:39:53,620 --> 00:39:56,915
@@ -2098,8 +2102,8 @@ Red keinen Unsinn!
 
 480
 00:41:43,255 --> 00:41:46,634
-<i>Obwohl ich den Schaden mit meinem
-Mugen Kōgai (Unendliche Kujaku-Rüstung) verringert habe …</i>
+<i>Obwohl ich den Schaden mit meinem Mugen Kōgai</i>
+<i>(Unendliche Kujaku-Rüstung) verringert habe …</i>
 
 481
 00:41:53,586 --> 00:41:55,620
@@ -2181,8 +2185,8 @@ verbinden, sind keine Barriere …</i>
 
 499
 00:44:20,879 --> 00:44:24,799
-<i>Ningu Kekkai:
-Gyakuuroku no Jin (Gegenschuppen-Formation) – aktiviert!</i>
+<i>Ningu Kekkai: Gyakuuroku no Jin</i>
+<i>(Gegenschuppen-Formation) – aktiviert!</i>
 
 500
 00:44:41,426 --> 00:44:42,426
@@ -2455,7 +2459,8 @@ zahle ich es euch doppelt und dreifach heim!
 
 561
 00:48:38,760 --> 00:48:40,345
-<i>Die Behandlung der Prellungen ist abgeschlossen.</i>
+<i>Die Behandlung der Prellungen</i>
+<i>ist abgeschlossen.</i>
 
 562
 00:48:40,810 --> 00:48:43,813
@@ -2510,8 +2515,8 @@ Mr. Augenbraue!
 
 574
 00:49:29,221 --> 00:49:31,890
-<i>Verdammt.
-Ein einfacher Frontalangriff funktioniert nicht!</i>
+<i>Verdammt. Ein einfacher</i>
+<i>Frontalangriff funktioniert nicht!</i>
 
 575
 00:49:34,010 --> 00:49:34,910
@@ -2604,8 +2609,8 @@ selbst wenn das Wasser klar ist.
 
 596
 00:50:41,835 --> 00:50:46,840
-Durch das Anheben des Wasserfalls ist die Reichweite
-meines Jutsu enorm gewachsen!
+Durch das Anheben des Wasserfalls ist
+die Reichweite meines Jutsu enorm gewachsen!
 
 597
 00:50:48,459 --> 00:50:50,544
@@ -2723,7 +2728,8 @@ Oh nein!
 
 625
 00:52:56,568 --> 00:52:58,695
-<i>Kuro Higi: Kiki Ippatsu! (Schwarze Geheimtechnik: Eiserne Jungfrau)</i>
+<i>Kuro Higi: Kiki Ippatsu!</i>
+<i>(Schwarze Geheimtechnik: Eiserne Jungfrau)</i>
 
 626
 00:53:08,997 --> 00:53:09,873
@@ -2786,7 +2792,8 @@ Gib Matsuri zurück.
 
 640
 00:54:09,951 --> 00:54:11,578
-Glaubst du, du hast mich jetzt in die Enge getrieben?
+Glaubst du, du hast mich jetzt
+in die Enge getrieben?
 
 641
 00:54:13,713 --> 00:54:17,550
@@ -2825,7 +2832,8 @@ Nein.
 
 649
 00:54:41,783 --> 00:54:44,202
-Wir können nicht sicher sein, dass es eine Pattsituation ist.
+Wir können nicht sicher sein,
+dass es eine Pattsituation ist.
 
 650
 00:54:45,036 --> 00:54:49,249
@@ -2937,7 +2945,8 @@ Du wirst erkennen, dass ein bloßer Ninja
 
 674
 00:56:50,245 --> 00:56:53,665
-den Werkzeugen eines Handwerkers nicht gewachsen ist.
+den Werkzeugen eines Handwerkers
+nicht gewachsen ist.
 
 675
 00:57:10,098 --> 00:57:11,933
@@ -3137,7 +3146,8 @@ den härtesten Mineralien der Erde …
 
 720
 01:00:20,165 --> 01:00:23,085
-Die lässt sich mit so einem Schrott nicht zerschlagen.
+Die lässt sich mit so einem
+Schrott nicht zerschlagen.
 
 721
 01:00:24,350 --> 01:00:25,893
@@ -3256,7 +3266,8 @@ Wiederauferstehung
 
 746
 01:01:54,544 --> 01:01:56,337
-der ultimativen Waffe um jeden Preis verhindern.
+der ultimativen Waffe
+um jeden Preis verhindern.
 
 747
 01:01:57,095 --> 01:01:58,597
@@ -3347,7 +3358,8 @@ dem Gründer
 
 768
 01:03:13,572 --> 01:03:16,075
-unseres Dorfes, das ultimative Ninja-Werkzeug erschaffen.
+unseres Dorfes, das ultimative
+Ninja-Werkzeug erschaffen.
 
 769
 01:03:16,621 --> 01:03:18,289
@@ -3651,8 +3663,8 @@ die die Handwerker-Shinobi geringschätzten,
 
 839
 01:10:40,189 --> 01:10:44,860
-werden das volle Gewicht
-des hundertjährigen Grolls der Handwerker spüren.
+werden das volle Gewicht des hundertjährigen
+Grolls der Handwerker spüren.
 
 840
 01:10:45,829 --> 01:10:48,874
@@ -3835,7 +3847,8 @@ Aber …
 
 882
 01:14:05,285 --> 01:14:07,662
-Wenn du jetzt gehst, kannst du dich bald nicht mehr bewegen!
+Wenn du jetzt gehst,
+kannst du dich bald nicht mehr bewegen!
 
 883
 01:14:08,365 --> 01:14:09,842
@@ -3879,8 +3892,8 @@ Er nimmt Gaara das Chakra weg!
 
 892
 01:14:44,592 --> 01:14:48,411
-Jetzt, wo ich darüber nachdenke, der Feind,
-gegen den wir gekämpft haben, trug eine ähnliche Rüstung …
+Jetzt, wo ich darüber nachdenke … Der Feind
+von vorhin trug eine ähnliche Rüstung …
 
 893
 01:14:48,947 --> 01:14:50,782
@@ -3970,8 +3983,8 @@ sind sie mir wichtig!</i>
 
 912
 01:16:06,297 --> 01:16:10,885
-<i>Liebe ist ein Herz, das einem wertvollen Menschen,
-der einem nahesteht, dienen möchte,</i>
+<i>Liebe ist ein Herz, das einem wertvollen</i>
+<i>Menschen, der einem nahesteht, dienen möchte,</i>
 
 913
 01:16:11,219 --> 01:16:13,722
@@ -4010,8 +4023,8 @@ seine eigene Kampfkraft schwächen?
 
 921
 01:17:02,481 --> 01:17:07,427
-Trotzdem hat er sich entschieden, mit seiner
-eigenen Kraft und seinem eigenen Willen zu kämpfen,
+Trotzdem hat er beschlossen, mit seiner eigenen
+Kraft und seinem eigenen Willen zu kämpfen,
 
 922
 01:17:07,452 --> 01:17:10,246
@@ -4150,7 +4163,8 @@ Gaara …
 
 952
 01:20:37,170 --> 01:20:38,296
-<i>Shukaku no Hoko! (Ultimativer absoluter Angriff: Shukakus Speer)</i>
+<i>Shukaku no Hoko!</i>
+<i>(Ultimativer absoluter Angriff: Shukakus Speer)</i>
 
 953
 01:20:53,520 --> 01:20:57,482
@@ -4204,7 +4218,8 @@ Er ist nur völlig erschöpft,
 
 965
 01:21:51,494 --> 01:21:53,174
-weil er sein ganzes Chakra auf einmal eingesetzt hat.
+weil er sein ganzes Chakra
+auf einmal eingesetzt hat.
 
 966
 01:21:53,923 --> 01:21:57,426
@@ -4524,11 +4539,13 @@ ist alles vorbei.
 
 1037
 01:26:53,489 --> 01:26:56,169
-Wenn ich jemanden finde, der meinen Willen erbt …
+Wenn ich jemanden finde,
+der meinen Willen erbt …
 
 1038
 01:26:56,566 --> 01:26:59,939
-und ich das Gefühl habe, ihn richtig weitergegeben zu haben …
+und ich das Gefühl habe,
+ihn richtig weitergegeben zu haben …
 
 1039
 01:27:00,674 --> 01:27:02,074
@@ -4598,8 +4615,8 @@ perversen „Flirt“-Zeug!
 
 1054
 01:27:40,706 --> 01:27:43,686
-Pass auf, was du sagst, Junge! Diese heilige
-Schrift ist nichts, worüber man sich lustig macht!
+Pass auf, was du sagst, Junge! Über diese
+heilige Schrift macht man sich nicht lustig!
 
 1055
 01:27:43,711 --> 01:27:46,131
@@ -4642,7 +4659,8 @@ ich habe nachgedacht …
 
 1064
 01:28:39,249 --> 01:28:41,376
-Durch diese Mission ist mir alles klar geworden.
+Durch diese Mission ist
+mir alles klar geworden.
 
 1065
 01:28:42,217 --> 01:28:44,553
@@ -4677,7 +4695,8 @@ das Lernen schaffen, egal was passiert.
 
 1072
 01:29:04,397 --> 01:29:06,899
-Könntest du also Meisterin Tsunade für mich fragen?
+Könntest du also Meisterin
+Tsunade für mich fragen?
 
 1073
 01:29:07,777 --> 01:29:09,779

@@ -246,12 +246,12 @@ Hm?!
 
 58
 00:04:35,316 --> 00:04:37,940
-Gestern gab's Ramen
+Gestern gab’s Ramen
 mit Schweineknochenbrühe,
 
 59
 00:04:37,965 --> 00:04:39,087
-also gibt's heute Miso-Ramen …
+also gibt’s heute Miso-Ramen …
 
 60
 00:04:39,112 --> 00:04:40,488
@@ -686,7 +686,7 @@ W-Was?
 
 157
 00:10:36,969 --> 00:10:37,970
-Der Erste!
+Der erste Streich!
 
 158
 00:10:48,939 --> 00:10:51,067
@@ -784,8 +784,8 @@ Du auch, Sakura.
 
 181
 00:12:20,670 --> 00:12:25,883
-<i>Er hat mich gerettet, als wäre es nichts …
-und hat sich nicht mal die Kleidung schmutzig gemacht.</i>
+<i>Er hat mich gerettet, als wäre es nichts …</i>
+<i>und sich nicht mal schmutzig gemacht.</i>
 
 182
 00:12:27,806 --> 00:12:28,806
@@ -913,8 +913,8 @@ oder auf uns Shinobi.
 
 210
 00:14:01,398 --> 00:14:05,903
-Wir haben nichts davon gehört, dass
-Sie von Ninja verfolgt werden.
+Sie haben uns nicht gesagt,
+dass Sie von Ninja verfolgt werden.
 
 211
 00:14:06,963 --> 00:14:09,924
@@ -977,12 +977,12 @@ Hm? Was?!
 
 224
 00:14:53,247 --> 00:14:54,915
-Das ist ein Problem!
+Narutos Hand könnte ein Problem werden.
 
 225
 00:14:55,538 --> 00:14:58,833
-Da wir Narutos Wunde behandeln müssen,
-sollen wir ins Dorf zurückkehren …?
+Ich denke, wir müssen wohl
+ins Dorf zurückkehren …
 
 226
 00:15:06,463 --> 00:15:06,880
@@ -1181,7 +1181,8 @@ bis hierher unentdeckt geblieben.
 
 270
 00:18:54,234 --> 00:18:56,612
-Der Motor ist aus – ich rudere, um leise zu sein.
+Der Motor ist aus – ich rudere,
+um leise zu sein.
 
 271
 00:18:57,058 --> 00:18:59,644
@@ -1381,8 +1382,8 @@ Oh!
 
 314
 00:21:55,729 --> 00:21:59,399
-Und … meine Tochter wird
-den Ninja aus dem Dorf versteckt unter den Blättern
+Und … meine Tochter wird den Ninja
+aus dem Dorf versteckt unter den Blättern
 
 315
 00:21:59,511 --> 00:22:03,932
@@ -1600,7 +1601,7 @@ Na, sieh mal einer an …
 365
 00:25:45,010 --> 00:25:48,931
 Wenn das nicht Zabuza Momochi ist,
-der abtrünnige Ninja aus dem Dorf versteckt im Nebel!
+der abtrünnige Ninja aus dem Nebeldorf!
 
 366
 00:25:49,397 --> 00:25:50,690
@@ -2177,7 +2178,8 @@ Ich möchte dir etwas geben.</i>
 
 498
 00:35:08,467 --> 00:35:09,969
-<i>Zusätzlich dazu, dass eine Geisel genommen wird,</i>
+<i>Zusätzlich dazu,</i>
+<i>dass eine Geisel genommen wird,</i>
 
 499
 00:35:09,994 --> 00:35:12,663
@@ -2268,7 +2270,8 @@ des Dorfes versteckt unter den Blättern wird.
 
 519
 00:36:57,758 --> 00:36:59,593
-Der Stolz des Dorfes versteckt unter den Blättern …
+Der Stolz
+des Dorfes versteckt unter den Blättern …
 
 520
 00:37:01,027 --> 00:37:03,280
@@ -2309,7 +2312,7 @@ Also …
 
 529
 00:37:31,849 --> 00:37:33,184
-Packen wir's an!
+Packen wir’s an!
 
 530
 00:37:36,421 --> 00:37:39,841
@@ -2370,7 +2373,7 @@ Kämpft, so viel ihr wollt!
 
 543
 00:38:15,944 --> 00:38:16,987
-Habt ihr's gehört?
+Habt ihr’s gehört?
 
 544
 00:38:18,404 --> 00:38:19,739
@@ -2989,7 +2992,7 @@ Okay!
 
 686
 00:52:10,934 --> 00:52:12,143
-Kopf hoch und los geht's!
+Kopf hoch und los geht’s!
 
 687
 00:52:23,372 --> 00:52:24,372
@@ -3018,7 +3021,7 @@ Geht es Ihnen gut, Sensei?
 
 693
 00:52:58,149 --> 00:53:02,279
-Ich hab's übertrieben … Ich kann mich
+Ich hab’s übertrieben … Ich kann mich
 etwa eine Woche lang nicht richtig bewegen.
 
 694
@@ -3199,8 +3202,8 @@ Genau …
 
 733
 00:55:07,612 --> 00:55:11,658
-Hätte er einen Beweis gebraucht, dass er Zabuza
-getötet hat, hätte er einfach den Kopf nehmen können …
+Hätte er Zabuzas Tod beweisen müssen,
+hätte er einfach den Kopf nehmen können …
 
 734
 00:55:12,867 --> 00:55:13,993
@@ -3258,7 +3261,8 @@ töten nur sehr selten …
 
 746
 00:55:55,618 --> 00:55:57,871
-es sei denn, sie treffen eine lebenswichtige Stelle.
+es sei denn, sie treffen
+eine lebenswichtige Stelle.
 
 747
 00:55:58,728 --> 00:56:01,314
@@ -3373,7 +3377,7 @@ Du bist am meisten gewachsen!
 771
 00:57:30,856 --> 00:57:35,569
 Sie haben es also bemerkt, Kakashi-sensei!
-Jetzt wird's interessant!
+Jetzt wird’s interessant!
 
 772
 00:57:36,029 --> 00:57:37,655
@@ -3404,7 +3408,7 @@ die deinen Opa begleitet haben!
 778
 00:57:56,281 --> 00:57:58,616
 Schon gut, schon gut.
-Stimmt's, Inari?
+Stimmt’s, Inari?
 
 779
 00:58:01,244 --> 00:58:03,162
@@ -3848,8 +3852,8 @@ der am meisten gewachsen ist!
 
 875
 01:04:05,746 --> 01:04:09,333
-Genug geredet …
-Jetzt an die Arbeit. Klettert auf irgendeinen Baum.
+Genug geredet … Jetzt an die Arbeit.
+Klettert auf irgendeinen Baum.
 
 876
 01:04:11,681 --> 01:04:15,268
@@ -3858,7 +3862,7 @@ in den Fußsohlen sammeln …</i>
 
 877
 01:04:23,450 --> 01:04:27,663
-Bereit!! Los geht's!
+Bereit!! Los geht’s!
 
 878
 01:04:43,831 --> 01:04:47,334
@@ -3937,8 +3941,8 @@ Es sieht so aus …
 
 895
 01:05:34,890 --> 01:05:40,312
-Sie hat wohl die besten Chancen,
-Hokage zu werden … im Gegensatz zu einem gewissen Jemand.
+Sie hat wohl die besten Chancen, Hokage zu
+werden … im Gegensatz zu einem gewissen Jemand.
 
 896
 01:05:40,759 --> 01:05:44,763
@@ -4039,7 +4043,7 @@ Was?
 
 918
 01:07:17,781 --> 01:07:19,867
-Aber verrat's nicht Sasuke!
+Aber verrat’s nicht Sasuke!
 Komm schon, komm schon.
 
 919
@@ -4225,7 +4229,7 @@ Willkommen …
 
 960
 01:10:55,964 --> 01:10:57,590
-<i>Hier gibt's ja kaum was …</i>
+<i>Hier gibt’s ja kaum was …</i>
 
 961
 01:11:04,218 --> 01:11:06,553
@@ -4636,7 +4640,7 @@ Sternschnuppe ist abgehauen. Hinterher!
 1053
 01:17:50,963 --> 01:17:54,967
 <i>Ohhh … Ich kriege keine Luft …
-Das … war's …</i>
+Das … war’s …</i>
 
 1054
 01:18:02,344 --> 01:18:03,970
@@ -4836,7 +4840,7 @@ aus der du kommst, also …
 
 1099
 01:20:29,282 --> 01:20:32,244
-Er hat's geschafft!
+Er hat’s geschafft!
 Das Seil … das Seil ist befestigt!
 
 1100
@@ -4948,7 +4952,7 @@ stirbst du.
 
 1124
 01:23:00,684 --> 01:23:01,977
-Ich werd's beweisen.
+Ich werd’s beweisen.
 
 1125
 01:23:03,770 --> 01:23:04,770
@@ -5330,7 +5334,8 @@ Ihr seid beide voller Schlamm und erschöpft.
 
 1213
 01:30:56,307 --> 01:30:59,519
-Wir haben es beide … bis ganz nach oben geschafft.
+Wir haben es beide …
+bis ganz nach oben geschafft.
 
 1214
 01:31:00,743 --> 01:31:01,743

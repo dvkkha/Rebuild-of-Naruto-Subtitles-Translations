@@ -158,7 +158,8 @@ Als Vater ist das eine Erleichterung.
 
 38
 00:05:15,505 --> 00:05:17,966
-Das Letzte, was ich will, ist die Beerdigung meines Sohnes.
+Das Letzte, was ich will,
+ist die Beerdigung meines Sohnes.
 
 39
 00:05:20,760 --> 00:05:24,931
@@ -171,8 +172,8 @@ Du bist scharfsinnig und hast Talent.
 
 41
 00:05:30,038 --> 00:05:32,623
-Du kannst die Zukunft
-des Dorfes versteckt unter den Blättern mittragen.
+Du kannst die Zukunft des Dorfes
+versteckt unter den Blättern mittragen.
 
 42
 00:05:35,261 --> 00:05:36,262
@@ -196,7 +197,8 @@ Dein ganzes Gerede kotzt mich an!
 
 47
 00:05:52,977 --> 00:05:56,314
-Schön! Dann bin ich eben ein nutzloser Feigling!
+Schön! Dann bin ich eben
+ein nutzloser Feigling!
 
 48
 00:05:56,789 --> 00:05:57,790
@@ -386,7 +388,8 @@ brechen auf, um die Mission auszuführen.
 
 93
 00:14:47,163 --> 00:14:48,915
-So ein eigenmächtiges Verhalten erlaube ich nicht!
+So ein eigenmächtiges
+Verhalten erlaube ich nicht!
 
 94
 00:14:51,525 --> 00:14:55,696
@@ -511,7 +514,8 @@ sie aufzuhalten, oder nicht.
 
 120
 00:16:30,823 --> 00:16:33,909
-Aber wenn ich mitgehe, kann ich sie beaufsichtigen …
+Aber wenn ich mitgehe,
+kann ich sie beaufsichtigen …
 
 121
 00:16:34,952 --> 00:16:36,578
@@ -695,8 +699,8 @@ der ein Jinchuriki ist.</i>
 
 161
 00:21:29,530 --> 00:21:32,616
-– <i>Wenn ihr ihn seht, solltet ihr vorsichtig sein …</i>
-– <i>Hm.</i>
+– Wenn ihr ihn seht, seid vorsichtig …
+– Hm.
 
 162
 00:21:32,947 --> 00:21:34,365
@@ -802,7 +806,8 @@ He! Das ist mein Stirnband.
 
 185
 00:23:16,870 --> 00:23:20,123
-Oh, du hast es tatsächlich für mich aufgehoben …?
+Oh, du hast es tatsächlich
+für mich aufgehoben …?
 
 186
 00:23:20,661 --> 00:23:24,540
@@ -1109,8 +1114,8 @@ Ja, das stimmt …
 
 255
 00:27:42,911 --> 00:27:46,206
-<i>Kein Zweifel … sie sind direkt
-auf dem Weg ins Dorf versteckt unter den Blättern.</i>
+<i>Kein Zweifel … sie sind direkt auf dem Weg</i>
+<i>ins Dorf versteckt unter den Blättern.</i>
 
 256
 00:27:52,471 --> 00:27:53,472
@@ -1126,8 +1131,8 @@ Ich glaube, es ist okay.
 
 259
 00:27:58,009 --> 00:28:01,012
-Wie ich dachte. Sie nehmen einen
-anderen Weg ins Dorf versteckt unter den Blättern.
+Wie ich dachte. Sie nehmen einen anderen
+Weg ins Dorf versteckt unter den Blättern.
 
 260
 00:28:01,667 --> 00:28:04,920
@@ -1284,7 +1289,8 @@ Nach meinem Plan
 
 295
 00:30:57,939 --> 00:31:01,276
-war es in dem Moment vorbei, als ich euch gefangen habe.
+war es in dem Moment vorbei,
+als ich euch gefangen habe.
 
 296
 00:31:08,273 --> 00:31:09,483
@@ -1529,7 +1535,8 @@ an seiner Grenze, was?</i>
 
 351
 00:35:17,644 --> 00:35:19,563
-Er hat dir mit einem Schlag das Herz durchbohrt?
+Er hat dir mit einem Schlag
+das Herz durchbohrt?
 
 352
 00:35:20,159 --> 00:35:22,370
@@ -1559,7 +1566,8 @@ und gesagt: „Du bist erledigt.“
 
 358
 00:36:00,533 --> 00:36:02,285
-<i>Ich habe die lebenswichtige Stelle sicher nicht verfehlt.</i>
+<i>Ich habe die lebenswichtige</i>
+<i>Stelle sicher nicht verfehlt.</i>
 
 359
 00:36:02,910 --> 00:36:05,788
@@ -1685,7 +1693,8 @@ Da kommt er, Choji!
 
 387
 00:39:12,892 --> 00:39:14,935
-<i>Raiton: Gian! (Blitzversteck: Falsche Finsternis)</i>
+<i>Raiton: Gian! (Blitzversteck:</i>
+<i>Falsche Finsternis)</i>
 
 388
 00:39:41,670 --> 00:39:42,671
@@ -1719,7 +1728,8 @@ Chakra-Natur passen.</i>
 
 395
 00:40:16,630 --> 00:40:18,256
-<i>Katon: Zukokku! (Feuerversteck: Sengender Kopfschmerz)</i>
+<i>Katon: Zukokku! (Feuerversteck:</i>
+<i>Sengender Kopfschmerz)</i>
 
 396
 00:40:20,334 --> 00:40:21,544
@@ -1864,8 +1874,8 @@ Genau so ist es …
 
 428
 00:42:29,588 --> 00:42:34,802
-Jedes dieser Herzen habe ich
-Shinobi genommen, gegen die ich einst gekämpft habe.
+Jedes dieser Herzen habe ich Shinobi genommen,
+gegen die ich einst gekämpft habe.
 
 429
 00:42:35,427 --> 00:42:37,638
@@ -1896,8 +1906,8 @@ mehrere verschiedene Naturen einsetzen kann.</i>
 
 435
 00:42:53,593 --> 00:42:58,139
-Übrigens, begräbt das Dorf versteckt unter den Blättern
-seine Toten?
+Übrigens, begräbt das Dorf versteckt
+unter den Blättern seine Toten?
 
 436
 00:42:59,034 --> 00:43:01,912
@@ -1946,8 +1956,8 @@ Ihr wart wohl seine Schüler, was?
 
 446
 00:43:36,957 --> 00:43:42,087
-Na, bei so einem Müll als Lehrer
-ist es kein Wunder, dass ihr so erbärmlich seid.
+Na, bei so einem Müll als Lehrer ist
+es kein Wunder, dass ihr so erbärmlich seid.
 
 447
 00:43:42,112 --> 00:43:44,073
@@ -2053,8 +2063,8 @@ Wie erbärmlich. Du bist eine Schande.
 
 472
 00:49:00,896 --> 00:49:04,149
-Du auch. Wie konntest du nicht merken,
-dass es ein Kage Bunshin (Schattendoppelgänger) war?
+Du auch. Wie konntest du nicht merken, dass es
+ein Kage Bunshin (Schattendoppelgänger) war?
 
 473
 00:49:04,443 --> 00:49:06,528
@@ -2153,7 +2163,8 @@ Aber wie willst du ihn festsetzen?
 
 494
 00:50:05,335 --> 00:50:07,337
-Wir brauchen auf jeden Fall ein Ablenkungsmanöver.
+Wir brauchen auf jeden
+Fall ein Ablenkungsmanöver.
 
 495
 00:50:07,744 --> 00:50:09,996
@@ -2220,7 +2231,8 @@ Schon wieder das?!
 
 510
 00:51:36,176 --> 00:51:39,888
-Hast du solche Angst vor meiner mächtigen Sense?
+Hast du solche Angst vor
+meiner mächtigen Sense?
 
 511
 00:51:45,018 --> 00:51:46,770
@@ -2257,8 +2269,8 @@ Denkste!
 
 519
 00:53:18,468 --> 00:53:21,513
-Wenn ich mich nur auf den Schatten konzentriere,
-ist so ein Jutsu wertlos!
+Wenn ich mich nur auf den Schatten
+konzentriere, ist so ein Jutsu wertlos!
 
 520
 00:53:22,243 --> 00:53:23,244
@@ -2325,8 +2337,8 @@ Ihr unterschätzt Hidan wirklich.
 
 535
 00:54:50,662 --> 00:54:53,248
-Und wenn man bedenkt, dass dieser Junge, Shikamaru
-oder wie er heißt …
+Und wenn man bedenkt, dass dieser Junge,
+Shikamaru oder wie er heißt …
 
 536
 00:54:53,748 --> 00:54:56,960
@@ -2360,7 +2372,7 @@ Diese Stirnbänder erinnern mich
 
 543
 00:55:22,402 --> 00:55:26,614
-an den ersten Shinobi aus dem Dorf versteckt unter den Blättern,
+an den ersten Shinobi aus dem Blätterdorf,
 gegen den ich je gekämpft habe …
 
 544
@@ -2415,7 +2427,8 @@ Das passt mir auch gut. Du Idiot!
 
 556
 00:57:34,556 --> 00:57:40,062
-Ich kann fünf Herzen vorrätig halten, meins mitgezählt.
+Ich kann fünf Herzen vorrätig
+halten, meins mitgezählt.
 
 557
 00:57:40,874 --> 00:57:48,131
@@ -2485,7 +2498,8 @@ Meister Jashin muss enttäuscht sein …
 
 572
 01:00:29,273 --> 01:00:32,484
-Kakuzu müsste inzwischen auch fast fertig sein …
+Kakuzu müsste inzwischen
+auch fast fertig sein …
 
 573
 01:00:35,715 --> 01:00:38,635
@@ -2543,8 +2557,8 @@ für das Ritual deines Partners benutzt.
 
 586
 01:02:01,175 --> 01:02:05,555
-Shikamaru wusste schließlich, dass die Fähigkeit
-seines Gegners Blut nutzt.
+Shikamaru wusste schließlich,
+dass die Fähigkeit seines Gegners Blut nutzt.
 
 587
 01:02:06,806 --> 01:02:10,977
@@ -2950,8 +2964,8 @@ und bewegt sich unabhängig.
 
 679
 01:10:22,732 --> 01:10:28,738
-Ursprünglich hatte er fünf Herzen.
-Zwei hat er verloren, jetzt hat er nur noch drei.
+Ursprünglich hatte er fünf Herzen. Zwei hat
+er verloren, jetzt hat er nur noch drei.
 
 680
 01:10:30,137 --> 01:10:31,388
@@ -3044,8 +3058,8 @@ Was … sind das …?
 
 700
 01:12:04,111 --> 01:12:09,199
-Also gut … Um seine Kraft zu testen, lassen wir es
-mit meinem Rasengan zusammenprallen. Mach dich bereit.
+Also gut … Zum Test lassen wir es mit meinem
+Rasengan zusammenprallen. Mach dich bereit.
 
 701
 01:12:09,231 --> 01:12:13,401
@@ -3072,7 +3086,8 @@ ganz sicher erledigt.</i>
 
 706
 01:13:01,543 --> 01:13:03,754
-<i>Fūton: Rasenshuriken! (Windversteck: Spiral-Shuriken)</i>
+<i>Fūton: Rasenshuriken!</i>
+<i>(Windversteck: Spiral-Shuriken)</i>
 
 707
 01:13:10,759 --> 01:13:12,552
@@ -3285,7 +3300,8 @@ das ein sehr riskanter Weg ist.
 
 755
 01:17:09,801 --> 01:17:14,764
-Trotzdem will ich dieses Risiko allein eingehen.
+Trotzdem will ich dieses
+Risiko allein eingehen.
 
 756
 01:17:15,881 --> 01:17:20,761
@@ -3523,7 +3539,8 @@ besiegelt man dabei sein eigenes Schicksal,
 
 810
 01:24:16,139 --> 01:24:19,225
-Du hast meinen Meister mit einem Todesfluch belegt.
+Du hast meinen Meister
+mit einem Todesfluch belegt.
 
 811
 01:24:19,596 --> 01:24:22,348
@@ -3950,8 +3967,8 @@ Was meinen Sie?
 
 907
 01:35:02,530 --> 01:35:07,034
-Jede Chakrabahn, die
-seine Körperzellen verbindet, wurde durchtrennt.
+Jede Chakrabahn, die seine Körperzellen
+verbindet, wurde durchtrennt.
 
 908
 01:35:07,660 --> 01:35:09,161
@@ -4090,8 +4107,8 @@ deshalb bist du sicher einsam …
 
 938
 01:37:15,871 --> 01:37:22,002
-Er hat mir so viel beigebracht,
-von wichtigen Lektionen bis zu albernen Dingen …
+Er hat mir so viel beigebracht, von wichtigen
+Lektionen bis zu albernen Dingen …
 
 939
 01:37:22,826 --> 01:37:24,828
@@ -4137,7 +4154,8 @@ und seltsamer Lehrer war …
 
 948
 01:38:04,503 --> 01:38:07,882
-war er für mich der coolste Erwachsene, den ich kannte.
+war er für mich der coolste
+Erwachsene, den ich kannte.
 
 949
 01:38:12,803 --> 01:38:16,181
@@ -4196,7 +4214,7 @@ Dieser Springer ist wirklich eine fiese Figur …
 
 961
 01:39:22,831 --> 01:39:25,793
-Na ja, wenn man die Ninja des Dorfes versteckt unter den Blättern
+Na ja, wenn man die Ninja des Blätterdorfs
 mit Shōgi-Figuren vergleicht,
 
 962
@@ -4223,7 +4241,7 @@ Wer wäre dann der König?
 967
 01:39:53,149 --> 01:39:56,861
 Die Kinder, die eines Tages die Zukunft
-des Dorfes versteckt unter den Blättern tragen werden …
+des Blätterdorfs tragen werden …
 
 968
 01:39:56,886 --> 01:39:58,555

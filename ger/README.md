@@ -20,7 +20,8 @@ Weitere Sprachen findest du in der [Übersicht des Repositorys](../README.md).
 Dieses Projekt bietet:
 
 - **Vollständige deutsche Untertitel** für alle Folgen des Rebuilds.
-- **Gleiches Timing wie die englischen Untertitel von Maediem**: Nummern, Zeitstempel und Zeilenumbrüche sind identisch. Die Untertitel passen also auf die **Rebuild-spezifischen Schnitte** und nicht auf die Original-Folgen.
+- **Gleiches Timing wie die englischen Untertitel von Maediem**: Nummern und Zeitstempel sind identisch. Die Untertitel passen also auf die **Rebuild-spezifischen Schnitte** und nicht auf die Original-Folgen.
+- **Gut lesbar**: höchstens 47 Zeichen pro Zeile und höchstens 2 Zeilen pro Untertitel.
 - **Einheitliche Begriffe** über alle Folgen hinweg, z. B.:
   - Jutsu-Namen auf Japanisch mit deutscher Übersetzung in Klammern beim ersten Vorkommen, z. B. *Kage Bunshin no Jutsu (Schattendoppelgänger)*
   - Eingedeutschte Dorf- und Ländernamen (Blätterdorf, Sanddorf, Feuer-Reich …), Konoha bleibt Konoha

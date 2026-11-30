@@ -109,7 +109,8 @@ Wir haben getan, was wir konnten …
 
 27
 00:02:54,604 --> 00:02:56,773
-Kehren wir ins Dorf versteckt unter den Blättern zurück …
+Kehren wir ins Dorf versteckt
+unter den Blättern zurück …
 
 28
 00:02:58,339 --> 00:02:59,340
@@ -157,7 +158,8 @@ Anweisungen des verstorbenen Meisters
 
 38
 00:05:53,450 --> 00:05:56,745
-das Dorf versteckt unter den Blättern alarmiert.
+das Dorf versteckt unter
+den Blättern alarmiert.
 
 39
 00:05:58,643 --> 00:06:02,814
@@ -595,7 +597,8 @@ Dann gibt es hier noch mehr?
 
 137
 00:13:46,033 --> 00:13:49,578
-Wir folgen einfach der Spur der Fallenmarkierungen.
+Wir folgen einfach der Spur
+der Fallenmarkierungen.
 
 138
 00:13:49,745 --> 00:13:50,746
@@ -705,7 +708,8 @@ Ihr seid gekommen, um …
 
 163
 00:15:34,725 --> 00:15:36,810
-Wir sind aus dem Dorf versteckt unter den Blättern
+Wir sind aus dem Dorf
+versteckt unter den Blättern
 
 164
 00:15:36,852 --> 00:15:39,021
@@ -768,7 +772,8 @@ wenn wir im versteckten Dorf sind?
 
 177
 00:17:20,680 --> 00:17:24,183
-Ich wüsste nicht, dass ich dir je etwas beigebracht habe.
+Ich wüsste nicht,
+dass ich dir je etwas beigebracht habe.
 
 178
 00:17:24,677 --> 00:17:28,347
@@ -809,7 +814,8 @@ hinter mir her, nicht hinter dir.
 
 186
 00:17:58,577 --> 00:18:01,538
-Ich habe nur gekämpft, um mich selbst zu schützen.
+Ich habe nur gekämpft,
+um mich selbst zu schützen.
 
 187
 00:18:02,216 --> 00:18:05,053
@@ -884,7 +890,8 @@ Naruto!
 
 204
 00:19:22,202 --> 00:19:24,705
-Verzeihen Sie, dass er voreilige Schlüsse gezogen hat.
+Verzeihen Sie,
+dass er voreilige Schlüsse gezogen hat.
 
 205
 00:19:25,388 --> 00:19:29,059
@@ -982,7 +989,8 @@ Blöder Meister Utakata!
 
 226
 00:20:52,970 --> 00:20:55,139
-Ich habe gesagt, du sollst mich nicht so nennen …
+Ich habe gesagt,
+du sollst mich nicht so nennen …
 
 227
 00:20:57,256 --> 00:21:00,842
@@ -996,7 +1004,7 @@ So … das Mädchen hat jetzt also Leibwächter …
 229
 00:21:25,075 --> 00:21:28,787
 Ich hätte nie gedacht, dass die Leibwächter
-des Dorfes versteckt unter den Blättern sie so schnell erreichen.
+des Blätterdorfs sie so schnell erreichen.
 
 230
 00:21:29,035 --> 00:21:31,039
@@ -1045,7 +1053,8 @@ Aber …
 
 240
 00:21:59,407 --> 00:22:01,033
-Die Leute vom Dorf versteckt unter den Blättern …
+Die Leute
+vom Dorf versteckt unter den Blättern …
 
 241
 00:22:01,486 --> 00:22:03,613
@@ -1122,7 +1131,8 @@ Habt ihr es vergessen? Wir sind ein Team.
 
 257
 00:22:45,697 --> 00:22:47,366
-Wir können es uns nicht leisten, auch nur einen zu verlieren.
+Wir können es uns nicht leisten,
+auch nur einen zu verlieren.
 
 258
 00:22:47,640 --> 00:22:50,810
@@ -1154,8 +1164,8 @@ des Tsuchigumo-Clans.
 
 264
 00:23:02,381 --> 00:23:05,258
-Das Dorf versteckt unter den Blättern wird von selbst
-wieder abziehen,
+Das Dorf versteckt unter den Blättern
+wird von selbst wieder abziehen,
 
 265
 00:23:05,355 --> 00:23:07,262
@@ -1385,7 +1395,8 @@ Nimm zum Beispiel meinen Meister …
 
 316
 00:26:23,678 --> 00:26:26,543
-Er ist ein Perversling und total verantwortungslos …
+Er ist ein Perversling
+und total verantwortungslos …
 
 317
 00:26:27,772 --> 00:26:29,816
@@ -1547,7 +1558,8 @@ Diese Wunde …
 
 352
 00:29:22,135 --> 00:29:26,181
-Lassen Sie mich sie in unserer Festung behandeln.
+Lassen Sie mich sie in unserer
+Festung behandeln.
 
 353
 00:29:26,890 --> 00:29:29,726
@@ -1630,7 +1642,7 @@ Herr … Utakata …
 371
 00:31:21,421 --> 00:31:24,966
 Aber dann würden Sie Ihre Schuld vergessen,
-weil Sie meine Gastfreundschaft angenommen haben.
+weil Sie meine Gastfreundschaft annahmen.
 
 372
 00:31:27,051 --> 00:31:30,471
@@ -1962,8 +1974,8 @@ Wer zum Teufel bist du?!
 
 447
 00:36:31,272 --> 00:36:34,400
-Er scheint nicht zur Verstärkung
-des Dorfes versteckt unter den Blättern zu gehören …
+Er scheint nicht zur Verstärkung des Dorfes
+versteckt unter den Blättern zu gehören …
 
 448
 00:36:34,400 --> 00:36:36,861
@@ -2128,7 +2140,8 @@ Oh, ihr wart also doch da.
 
 486
 00:40:05,585 --> 00:40:07,670
-Tut mir leid, dass ich euch alle erschreckt habe!
+Tut mir leid,
+dass ich euch alle erschreckt habe!
 
 487
 00:40:07,807 --> 00:40:10,435
@@ -2332,7 +2345,8 @@ auf dieses Dorf verlässt.
 
 534
 00:43:09,989 --> 00:43:12,367
-Ihr seid die, die die Festung angegriffen haben!
+Ihr seid die,
+die die Festung angegriffen haben!
 
 535
 00:43:14,800 --> 00:43:16,802
@@ -2609,7 +2623,8 @@ Vorrang.
 
 599
 00:48:15,253 --> 00:48:18,047
-Herr Utakata, Sie sind gekommen, um mich zu retten!
+Herr Utakata, Sie sind gekommen,
+um mich zu retten!
 
 600
 00:48:18,656 --> 00:48:23,369
@@ -2622,7 +2637,8 @@ Was ist mit dem Kerl los?
 
 602
 00:48:28,850 --> 00:48:31,686
-Ich dachte, unser Jutsu hätte ihn damals getroffen.
+Ich dachte, unser Jutsu
+hätte ihn damals getroffen.
 
 603
 00:48:32,095 --> 00:48:35,932
@@ -2773,7 +2789,8 @@ Eigentlich hätte es das sein sollen.
 
 637
 00:51:14,654 --> 00:51:18,828
-Aber wenn wir ihre Sicherheit nicht gewährleisten können,
+Aber wenn wir ihre Sicherheit
+nicht gewährleisten können,
 
 638
 00:51:18,853 --> 00:51:20,104
@@ -2809,7 +2826,8 @@ Verstanden.
 
 645
 00:51:54,354 --> 00:51:55,884
-<i>Ninpō: Chōjū Giga. (Überdimensionale Tierbilder)</i>
+<i>Ninpō: Chōjū Giga.</i>
+<i>(Überdimensionale Tierbilder)</i>
 
 646
 00:52:01,785 --> 00:52:04,454
@@ -3254,7 +3272,8 @@ Meister!
 
 748
 00:59:43,663 --> 00:59:45,164
-<i>Warum ist das Dorf versteckt unter den Blättern hier?</i>
+<i>Warum ist das Dorf versteckt</i>
+<i>unter den Blättern hier?</i>
 
 749
 00:59:49,332 --> 00:59:51,042
@@ -3497,7 +3516,8 @@ Kapitän Yamato.
 
 805
 01:04:06,300 --> 01:04:07,885
-Männer des Dorfes versteckt unter den Blättern …
+Männer des Dorfes versteckt
+unter den Blättern …
 
 806
 01:04:13,808 --> 01:04:17,228
@@ -3771,7 +3791,8 @@ So war es nicht.
 
 868
 01:09:05,182 --> 01:09:08,894
-Diese verfluchte Tat, die er an dir vollzogen hat …
+Diese verfluchte Tat,
+die er an dir vollzogen hat …
 
 869
 01:09:09,645 --> 01:09:11,480
@@ -3796,8 +3817,8 @@ Ich sage die Wahrheit …
 
 874
 01:09:23,005 --> 01:09:28,302
-Mein Meister … Nein, dieser Mann hat mich benutzt
-und versucht, mich zu töten.
+Mein Meister … Nein, dieser Mann hat
+mich benutzt und versucht, mich zu töten.
 
 875
 01:09:28,831 --> 01:09:32,668
@@ -3864,8 +3885,8 @@ Verstanden?
 
 890
 01:10:39,193 --> 01:10:43,405
-Männer des Dorfes versteckt unter den Blättern, wie vereinbart
-ziehen wir uns vorerst zurück.
+Männer des Dorfes versteckt unter den Blättern,
+wie vereinbart ziehen wir uns vorerst zurück.
 
 891
 01:10:44,198 --> 01:10:47,284
@@ -3914,8 +3935,8 @@ ist ihre Sicherheit fraglich.
 
 901
 01:11:26,740 --> 01:11:31,578
-Dann ist es vielleicht besser, zum Berg Katsuragi
-zurückzukehren und neu zu überlegen.
+Dann ist es vielleicht besser, zum Berg
+Katsuragi zurückzukehren und neu zu überlegen.
 
 902
 01:11:32,318 --> 01:11:33,694
@@ -4037,8 +4058,8 @@ Hä?
 
 928
 01:13:10,886 --> 01:13:14,973
-Vielleicht habe ich mich deshalb …
-als ich mit dem notgeilen Eremiten gereist bin …
+Vielleicht habe ich mich deshalb … als ich
+mit dem notgeilen Eremiten gereist bin …
 
 929
 01:13:15,682 --> 01:13:19,520

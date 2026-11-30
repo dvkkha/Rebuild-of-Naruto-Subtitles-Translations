@@ -62,8 +62,8 @@ mühelos kontrollieren.
 
 15
 00:02:50,587 --> 00:02:53,590
-Keine Sorge.
-Ich habe deine lebenswichtigen Stellen verfehlt.
+Keine Sorge. Ich habe deine
+lebenswichtigen Stellen verfehlt.
 
 16
 00:02:54,236 --> 00:02:56,905
@@ -130,7 +130,8 @@ auf diese Nähe widerstehen?!</i>
 
 31
 00:04:21,094 --> 00:04:23,721
-<i>Ich bin froh, dass ich dich zu meinem Schüler gemacht habe.</i>
+<i>Ich bin froh,</i>
+<i>dass ich dich zu meinem Schüler gemacht habe.</i>
 
 32
 00:04:32,781 --> 00:04:36,535
@@ -154,7 +155,8 @@ es mir, die Antwort zu finden.
 
 36
 00:04:50,456 --> 00:04:52,959
-Ich habe mich gefreut, weil ich es als Zeichen gesehen habe,
+Ich habe mich gefreut,
+weil ich es als Zeichen gesehen habe,
 
 37
 00:04:52,984 --> 00:04:54,902
@@ -212,8 +214,8 @@ eigenen Befriedigung rächen willst,
 
 49
 00:05:43,325 --> 00:05:45,827
-wenn das deine Vorstellung von Gerechtigkeit ist,
-dann soll es so sein.
+wenn das deine Vorstellung
+von Gerechtigkeit ist, dann soll es so sein.
 
 50
 00:05:47,764 --> 00:05:49,640
@@ -221,7 +223,8 @@ Du bist kein Gott.
 
 51
 00:05:50,600 --> 00:05:53,061
-Glaubst du nach dieser harten Wirklichkeit, die du gesehen hast,
+Glaubst du nach dieser harten
+Wirklichkeit, die du gesehen hast,
 
 52
 00:05:53,086 --> 00:05:58,175
@@ -509,7 +512,8 @@ Konan, wer sind die beiden?
 
 118
 00:13:03,991 --> 00:13:06,869
-Tut mir leid … Sie waren kurz vor dem Verhungern.
+Tut mir leid … Sie waren
+kurz vor dem Verhungern.
 
 119
 00:13:07,536 --> 00:13:09,538
@@ -689,8 +693,8 @@ Außerdem, wenn ich jetzt sterben würde,
 
 161
 00:15:18,879 --> 00:15:21,882
-könnte ich Mama und Papa nicht unter die Augen treten,
-die mich auf die Welt gebracht haben.
+könnte ich Mama und Papa nicht unter die Augen
+treten, die mich auf die Welt gebracht haben.
 
 162
 00:15:22,354 --> 00:15:23,522
@@ -731,7 +735,8 @@ Verdammt … Was war das?!
 
 171
 00:16:04,254 --> 00:16:07,633
-<i>Es sind Hanzo und die Ninja aus dem Dorf versteckt unter den Blättern!</i>
+<i>Es sind Hanzo und die Ninja</i>
+<i>aus dem Dorf versteckt unter den Blättern!</i>
 
 172
 00:16:08,318 --> 00:16:09,260
@@ -815,8 +820,8 @@ Ninjutsu? Von wem?
 
 191
 00:17:13,323 --> 00:17:16,869
-Von den Ninja aus dem Dorf versteckt unter den Blättern,
-die gegen Hanzo gekämpft haben.
+Von den Ninja aus dem Dorf versteckt unter
+den Blättern, die gegen Hanzo gekämpft haben.
 
 192
 00:17:17,745 --> 00:17:20,205
@@ -876,8 +881,8 @@ Bringen Sie uns Ninjutsu bei.
 
 205
 00:18:21,725 --> 00:18:23,977
-Sie sind doch alle Ninja
-aus dem Dorf versteckt unter den Blättern, oder?
+Sie sind doch alle Ninja aus dem
+Dorf versteckt unter den Blättern, oder?
 
 206
 00:18:24,853 --> 00:18:28,357
@@ -943,7 +948,8 @@ Wir vier fingen an, zusammenzuleben.
 
 220
 00:19:12,028 --> 00:19:14,697
-Bald darauf ereignete sich ein bestimmter Vorfall.
+Bald darauf ereignete
+sich ein bestimmter Vorfall.
 
 221
 00:19:17,573 --> 00:19:18,574
@@ -1030,8 +1036,8 @@ Danach hatte ich solche Angst.
 
 240
 00:20:46,078 --> 00:20:50,040
-Dieser Hass hat mich die Beherrschung verlieren lassen …
-und ich habe jemanden getötet.
+Dieser Hass hat mich die Beherrschung verlieren
+lassen … und ich habe jemanden getötet.
 
 241
 00:20:50,999 --> 00:20:53,126
@@ -1082,7 +1088,8 @@ wird man gehasst.
 
 252
 00:21:33,657 --> 00:21:35,909
-Aber man fängt auch an, sich schuldig zu fühlen.
+Aber man fängt auch an,
+sich schuldig zu fühlen.
 
 253
 00:21:36,712 --> 00:21:43,677
@@ -1287,8 +1294,8 @@ Madara?
 
 297
 00:25:09,716 --> 00:25:14,992
-Du bist entweder ein Verbrecher oder ein totaler
-Idiot, wenn du dich Madara Uchiha nennst.
+Du bist entweder ein Verbrecher oder ein Idiot,
+wenn du dich Madara Uchiha nennst.
 
 298
 00:25:16,556 --> 00:25:19,267
@@ -1377,8 +1384,8 @@ so eine Welt lässt sich auch erschaffen.
 
 316
 00:26:25,542 --> 00:26:29,504
-Wenn ihr uns erlaubt, mit euch zusammenzuarbeiten,
-könnt ihr lernen, wie.
+Wenn ihr uns erlaubt, mit euch
+zusammenzuarbeiten, könnt ihr lernen, wie.
 
 317
 00:26:30,797 --> 00:26:34,301
@@ -1452,7 +1459,8 @@ Den Kerlen können wir nicht trauen!
 
 333
 00:27:23,149 --> 00:27:25,193
-Wag es ja nicht, dich uns noch einmal zu nähern!
+Wag es ja nicht,
+dich uns noch einmal zu nähern!
 
 334
 00:27:30,899 --> 00:27:33,985
@@ -1531,7 +1539,8 @@ Verdammt! Das nimmt kein Ende!
 
 352
 00:29:14,377 --> 00:29:16,504
-Ich wollte das eigentlich nicht einsetzen, aber …
+Ich wollte das eigentlich
+nicht einsetzen, aber …
 
 353
 00:29:29,215 --> 00:29:31,509
@@ -1764,8 +1773,8 @@ Ich bin Kyusuke der Flinke.
 
 404
 00:32:21,856 --> 00:32:25,693
-Wenn ihr Informationen sammeln müsst,
-könnt ihr euch auf diese schnellen Beine verlassen.
+Wenn ihr Informationen sammeln müsst, könnt
+ihr euch auf diese schnellen Beine verlassen.
 
 405
 00:32:26,235 --> 00:32:30,657
@@ -2164,7 +2173,8 @@ ein Vorbild,
 
 497
 00:39:05,176 --> 00:39:08,471
-weil er dafür kämpft, dieser Welt Frieden zu bringen.
+weil er dafür kämpft,
+dieser Welt Frieden zu bringen.
 
 498
 00:39:09,096 --> 00:39:13,184
@@ -2201,7 +2211,7 @@ Früher hatte ich Jiraiya-sensei.
 
 506
 00:39:50,676 --> 00:39:55,889
-Ich bin sicher, er hat mir Ninjutsu beigebracht,
+Sicher hat er mir Ninjutsu beigebracht,
 damit ich diese Kraft kontrollieren kann.
 
 507
@@ -2307,8 +2317,8 @@ Das will ich von ganzem Herzen.
 
 531
 00:41:38,724 --> 00:41:41,935
-Es erinnert mich an die Heulsuse,
-die ich früher war, und ich kann es nicht ignorieren.
+Es erinnert mich an die Heulsuse, die ich
+früher war, und ich kann es nicht ignorieren.
 
 532
 00:41:43,808 --> 00:41:44,809
@@ -2523,8 +2533,8 @@ der Friedensverhandlungen</i>
 
 580
 00:44:53,057 --> 00:44:56,226
-<i>zwischen den drei Nationen, die
-das Dorf versteckt im Regen umgeben, überlassen.</i>
+<i>zwischen den drei Nationen, die das Dorf</i>
+<i>versteckt im Regen umgeben, überlassen.</i>
 
 581
 00:44:56,738 --> 00:44:58,740
@@ -2626,7 +2636,8 @@ morgen früh zurück.
 
 602
 00:46:27,367 --> 00:46:29,870
-Verstehe … Ausgerechnet an so einem besonderen Tag.
+Verstehe …
+Ausgerechnet an so einem besonderen Tag.
 
 603
 00:46:30,590 --> 00:46:33,968
@@ -3081,8 +3092,8 @@ des Feuer-Reichs …
 
 709
 00:57:23,235 --> 00:57:28,513
-Die mageren Zahlungen, die sie an
-das Dorf versteckt unter den Blättern leisten, werden zu Kriegsgeldern.
+Ihre mageren Zahlungen an das Blätterdorf
+werden zu Kriegsgeldern.
 
 710
 00:57:29,446 --> 00:57:34,325
@@ -3109,8 +3120,8 @@ Für uns bedeutet euer Frieden Gewalt.
 
 715
 00:57:53,178 --> 00:57:58,475
-Allein dadurch, dass sie leben, verletzen Menschen
-andere, ohne es überhaupt zu merken.
+Allein dadurch, dass sie leben, verletzen
+Menschen andere, ohne es überhaupt zu merken.
 
 716
 00:57:58,856 --> 00:58:03,777
@@ -3598,7 +3609,8 @@ Dann ist es nicht mehr Naruto!
 
 827
 01:08:06,165 --> 01:08:09,376
-Ich kann keine Romane schreiben wie mein Meister.
+Ich kann keine Romane
+schreiben wie mein Meister.
 
 828
 01:08:10,252 --> 01:08:15,466
@@ -3672,7 +3684,8 @@ Naruto Uzumaki.
 
 844
 01:09:29,947 --> 01:09:32,866
-<i>Gedō: Rinne Tensei no Jutsu. (Wiedergeburt des himmlischen Lebens)</i>
+<i>Gedō: Rinne Tensei no Jutsu.</i>
+<i>(Wiedergeburt des himmlischen Lebens)</i>
 
 845
 01:09:33,762 --> 01:09:35,264
@@ -3688,7 +3701,8 @@ Ich treffe eine neue Entscheidung.
 
 848
 01:09:42,761 --> 01:09:45,347
-Eine Entscheidung, die ich einmal aufgegeben hatte.
+Eine Entscheidung,
+die ich einmal aufgegeben hatte.
 
 849
 01:09:45,472 --> 01:09:48,475
@@ -3807,8 +3821,8 @@ und ich verstehe dich.
 
 874
 01:12:18,834 --> 01:12:24,798
-Du hast die Regeln gebrochen, um alle zu retten.
-Und ich bin stolz auf dich.
+Du hast die Regeln gebrochen,
+um alle zu retten. Und ich bin stolz auf dich.
 
 875
 01:12:36,332 --> 01:12:37,709
@@ -3912,8 +3926,8 @@ für sich selbst sorgen können.</i>
 
 898
 01:14:52,782 --> 01:14:57,578
-Noch kann ich die wiederbeleben, die ich getötet
-habe, seit ich im Blätterdorf angekommen bin.
+Noch kann ich die wiederbeleben, die ich seit
+meiner Ankunft im Blätterdorf getötet habe.
 
 899
 01:14:58,245 --> 01:15:02,168
@@ -4006,8 +4020,8 @@ Ihr kennt den Krieg nicht.
 
 919
 01:16:40,967 --> 01:16:46,890
-Ihr mögt versuchen, im Tod einen Sinn zu finden,
-aber es gibt nur Schmerz.
+Ihr mögt versuchen, im Tod einen Sinn
+zu finden, aber es gibt nur Schmerz.
 
 920
 01:16:46,967 --> 01:16:50,721
@@ -4037,7 +4051,8 @@ Was dieses Buch und dich angeht …
 
 926
 01:17:14,880 --> 01:17:19,009
-Es fühlt sich an, als hätte es jemand eingefädelt.
+Es fühlt sich an,
+als hätte es jemand eingefädelt.
 
 927
 01:17:19,217 --> 01:17:24,848
@@ -4050,7 +4065,8 @@ Anscheinend endet meine Arbeit hier, Naruto.
 
 929
 01:17:33,440 --> 01:17:37,402
-Ich glaube, dass du wahren Frieden bringen kannst.
+Ich glaube, dass du wahren
+Frieden bringen kannst.
 
 930
 01:18:00,924 --> 01:18:03,426
@@ -4362,7 +4378,8 @@ der Fuchsdämon nicht durch.</i>
 
 1001
 01:24:45,413 --> 01:24:47,290
-<i>Ich kann nicht glauben, dass er gegen einen Hyuga gewonnen hat.</i>
+<i>Ich kann nicht glauben,</i>
+<i>dass er gegen einen Hyuga gewonnen hat.</i>
 
 1002
 01:24:47,315 --> 01:24:49,859
@@ -4427,7 +4444,8 @@ feststeht!</i>
 
 1016
 01:26:06,953 --> 01:26:09,372
-<i>Stimmt es, dass sie gegen Orochimaru gekämpft haben?</i>
+<i>Stimmt es,</i>
+<i>dass sie gegen Orochimaru gekämpft haben?</i>
 
 1017
 01:26:42,071 --> 01:26:45,533
@@ -4436,7 +4454,8 @@ Sasuke Uchiha nicht zurückbringen.</i>
 
 1018
 01:26:45,773 --> 01:26:49,401
-<i>Hoffentlich ist Naruto nicht zu niedergeschlagen.</i>
+<i>Hoffentlich ist Naruto</i>
+<i>nicht zu niedergeschlagen.</i>
 
 1019
 01:26:50,863 --> 01:26:55,284
@@ -4596,8 +4615,8 @@ zurückzugehen und sie zu holen.
 
 1054
 01:31:48,532 --> 01:31:52,703
-Warum sollte ich im Kampf gegen den Achtschwänzigen
-deinen Kram schleppen?!
+Warum sollte ich im Kampf gegen den
+Achtschwänzigen deinen Kram schleppen?!
 
 1055
 01:31:52,957 --> 01:31:55,960

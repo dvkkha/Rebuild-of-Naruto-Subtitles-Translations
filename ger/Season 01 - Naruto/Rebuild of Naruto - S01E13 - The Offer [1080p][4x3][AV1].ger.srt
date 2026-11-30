@@ -62,7 +62,8 @@ Der zweite Schritt ist „Kraft“.
 
 15
 00:02:34,445 --> 00:02:38,366
-Und schließlich ist der dritte Schritt das hier.
+Und schließlich ist
+der dritte Schritt das hier.
 
 16
 00:03:00,805 --> 00:03:02,974
@@ -179,8 +180,8 @@ zweiten Schritt beizubehalten,
 
 41
 00:04:35,733 --> 00:04:38,695
-aber diesmal muss ich versuchen,
-einen empfindlichen Ballon nicht platzen zu lassen!
+aber diesmal muss ich versuchen, einen
+empfindlichen Ballon nicht platzen zu lassen!
 
 42
 00:04:38,862 --> 00:04:42,366
@@ -564,7 +565,8 @@ Verschwindet, bevor ich fertig bin.
 
 129
 00:12:23,284 --> 00:12:26,162
-Sonst sorge ich selbst dafür, dass ihr verschwindet.
+Sonst sorge ich selbst dafür,
+dass ihr verschwindet.
 
 130
 00:12:26,537 --> 00:12:30,583
@@ -655,7 +657,8 @@ Du musst nicht sofort antworten.
 
 150
 00:14:41,565 --> 00:14:43,734
-Allerdings brauche ich deine Antwort in einer Woche.
+Allerdings brauche ich deine
+Antwort in einer Woche.
 
 151
 00:14:44,736 --> 00:14:48,281
@@ -664,12 +667,13 @@ zwei Menschenopfer,
 
 152
 00:14:49,047 --> 00:14:51,717
-also bereite sie vor, wie du es für richtig hältst.
+also bereite sie vor,
+wie du es für richtig hältst.
 
 153
 00:14:52,228 --> 00:14:56,106
-Meisterin Tsunade, wir sollten sie gleich hier töten!
-Das ist unsere Chance!
+Meisterin Tsunade, wir sollten sie gleich
+hier töten! Das ist unsere Chance!
 
 154
 00:14:56,312 --> 00:14:59,315
@@ -790,8 +794,8 @@ War das auch diese Schlange?!
 
 182
 00:17:36,805 --> 00:17:38,390
-- Komm, Naruto!
-- Hä?
+– Komm, Naruto!
+– Hä?
 
 183
 00:17:38,474 --> 00:17:40,142
@@ -846,8 +850,8 @@ Kinder halten sich an Snacks.
 
 195
 00:18:17,179 --> 00:18:18,097
-- Also dann …
-- Willkommen!
+– Also dann …
+– Willkommen!
 
 196
 00:18:18,122 --> 00:18:20,332
@@ -1138,7 +1142,8 @@ Im schrecklichen Großen Ninjakrieg
 
 262
 00:23:19,022 --> 00:23:21,483
-hatte sie entscheidenden Anteil am Sieg des Blätterdorfs.
+hatte sie entscheidenden Anteil
+am Sieg des Blätterdorfs.
 
 263
 00:23:24,986 --> 00:23:26,196
@@ -1238,8 +1243,8 @@ Das Leben ist etwas anderes als Geld …
 
 284
 00:24:50,780 --> 00:24:54,409
-Es so leichtfertig zu riskieren und zu verlieren,
-ist das Werk eines Narren!
+Es so leichtfertig zu riskieren
+und zu verlieren, ist das Werk eines Narren!
 
 285
 00:25:00,123 --> 00:25:01,166
@@ -1247,7 +1252,8 @@ ist das Werk eines Narren!
 
 286
 00:25:02,709 --> 00:25:04,920
-Sowohl mein Großvater als auch der Zweite Hokage
+Sowohl mein Großvater
+als auch der Zweite Hokage
 
 287
 00:25:05,127 --> 00:25:08,422
@@ -1308,8 +1314,8 @@ Du …?!
 
 300
 00:26:18,073 --> 00:26:20,409
-- Lass mich los!
-- Nicht! Wir sind in einer Kneipe.
+– Lass mich los!
+– Nicht! Wir sind in einer Kneipe.
 
 301
 00:26:20,870 --> 00:26:22,581
@@ -1352,7 +1358,8 @@ ich bin eine der Sannin.
 
 310
 00:26:58,557 --> 00:27:00,517
-Warum sollte ich einen Genin überhaupt ernst nehmen?
+Warum sollte ich einen Genin
+überhaupt ernst nehmen?
 
 311
 00:27:01,161 --> 00:27:02,454
@@ -2000,8 +2007,8 @@ Nawaki …
 
 461
 00:37:22,464 --> 00:37:26,635
-Ich bin der Enkel des Hokage, der
-das Dorf versteckt unter den Blättern gegründet hat, also …!
+Ich bin der Enkel des Hokage,
+der das Blätterdorf gegründet hat, also …!
 
 462
 00:37:27,578 --> 00:37:30,623
@@ -2213,8 +2220,8 @@ Außerdem würde ich gern mehr mit dir reden.
 
 508
 00:40:45,818 --> 00:40:50,072
-Das war mein Lieblingsweg, den ich immer nahm,
-um meine kleine Schwester von der Academy abzuholen.
+Das war mein Lieblingsweg, wenn ich meine
+kleine Schwester von der Akademie abholte.
 
 509
 00:40:50,275 --> 00:40:51,693
@@ -2312,7 +2319,7 @@ Sprich nicht, Dan!
 
 531
 00:42:31,882 --> 00:42:33,801
-<i>Seine Niere wurde zerfetzt …</i>
+<i>Seine Leber wurde zerfetzt …</i>
 
 532
 00:42:34,510 --> 00:42:37,638
@@ -2493,8 +2500,8 @@ in einer perfekten Kugel zu halten …</i>
 
 573
 00:47:21,116 --> 00:47:25,631
-<i>Mach ihm keine falschen Hoffnungen, indem du ihm
-ein Jutsu beibringst, das er unmöglich meistern kann.</i>
+<i>Mach ihm keine falschen Hoffnungen mit</i>
+<i>einem Jutsu, das er unmöglich meistern kann.</i>
 
 574
 00:47:26,734 --> 00:47:32,531
@@ -2537,7 +2544,8 @@ mit Orochimaru treffen?</i>
 
 583
 00:48:58,682 --> 00:49:02,019
-<i>Diese Frist von einer Woche stört mich irgendwie …</i>
+<i>Diese Frist von einer Woche</i>
+<i>stört mich irgendwie …</i>
 
 584
 00:49:08,111 --> 00:49:12,115
@@ -2546,7 +2554,8 @@ nicht mehr ins Gasthaus gekommen.</i>
 
 585
 00:49:13,450 --> 00:49:16,787
-<i>Ich sollte Tsunade wohl noch etwas mehr bedrängen.</i>
+<i>Ich sollte Tsunade wohl</i>
+<i>noch etwas mehr bedrängen.</i>
 
 586
 00:49:29,967 --> 00:49:31,009
@@ -2654,7 +2663,8 @@ Es ist so, wie Jiraiya sagt …
 
 611
 00:52:10,930 --> 00:52:13,516
-Warum habe ich mich auf so eine dumme Wette eingelassen?
+Warum habe ich mich auf so
+eine dumme Wette eingelassen?
 
 612
 00:52:15,405 --> 00:52:18,492
@@ -2692,7 +2702,8 @@ Was wirst du dann tun?
 
 620
 00:52:50,333 --> 00:52:53,003
-Ich halte Sie auf, und wenn es mich das Leben kostet!
+Ich halte Sie auf,
+und wenn es mich das Leben kostet!
 
 621
 00:52:56,688 --> 00:53:00,513
@@ -2776,7 +2787,8 @@ Und was ist mit dem Jutsu …
 
 639
 00:54:37,023 --> 00:54:41,236
-Es ist noch nicht perfekt, aber ich krieg das hin!
+Es ist noch nicht perfekt,
+aber ich krieg das hin!
 
 640
 00:54:45,171 --> 00:54:47,090
@@ -2784,8 +2796,8 @@ Es ist noch nicht perfekt, aber ich krieg das hin!
 
 641
 00:54:47,993 --> 00:54:49,911
-- Naruto, bitte bleib …
-- Hä?
+– Naruto, bitte bleib …
+– Hä?
 
 642
 00:54:52,539 --> 00:54:53,539
@@ -2801,7 +2813,8 @@ Warte, Shizune!
 
 645
 00:55:02,674 --> 00:55:07,470
-Diese verdammte Tsunade hat mir was ins Getränk gemischt.
+Diese verdammte Tsunade hat
+mir was ins Getränk gemischt.
 
 646
 00:55:08,463 --> 00:55:11,007
@@ -2839,7 +2852,7 @@ sie ist immer noch eine Medizin-Spezialistin.
 653
 00:55:34,164 --> 00:55:39,794
 Nur sie kann ein geschmack- und geruchloses
-Mittel zusammenbrauen, das bei einem Ninja wirkt.
+Mittel brauen, das bei einem Ninja wirkt.
 
 654
 00:55:41,171 --> 00:55:44,924
@@ -2937,7 +2950,8 @@ an die beiden.</i>
 
 676
 00:57:31,906 --> 00:57:36,578
-<i>Vielleicht bleibt mir nichts anderes übrig, als Tsunade zu töten …</i>
+<i>Vielleicht bleibt mir nichts anderes übrig,</i>
+<i>als Tsunade zu töten …</i>
 
 677
 00:57:38,413 --> 00:57:40,039
@@ -3047,7 +3061,7 @@ Da kann man nichts machen.
 
 700
 01:01:20,843 --> 01:01:24,389
-Wenn es so ist, bleibt mir nichts anderes übrig,
+Wenn es so ist, bleibt mir nichts übrig,
 als mir mit Gewalt zu nehmen, was ich will.
 
 701
@@ -3184,7 +3198,8 @@ Taijutsu ist zwar nicht meine Stärke, aber …
 
 732
 01:04:15,726 --> 01:04:17,937
-<i>Dieser Junge beherrscht also auch Medizin-Ninjutsu …</i>
+<i>Dieser Junge beherrscht</i>
+<i>also auch Medizin-Ninjutsu …</i>
 
 733
 01:04:43,504 --> 01:04:44,504
@@ -3238,8 +3253,8 @@ Aber trotzdem …
 
 744
 01:05:22,251 --> 01:05:25,838
-<i>Verdammt! Er hat meine Zwischenrippenmuskeln getroffen.
-Meine Atmung …</i>
+<i>Verdammt! Er hat meine Zwischenrippenmuskeln</i>
+<i>getroffen. Meine Atmung …</i>
 
 745
 01:05:27,506 --> 01:05:30,343
@@ -3247,8 +3262,8 @@ Meine Atmung …</i>
 
 746
 01:05:31,510 --> 01:05:35,181
-<i>Sein Jutsu-Geschick und seine Präzision
-übertreffen sogar meine zu meinen besten Zeiten!</i>
+<i>Sein Jutsu-Geschick und seine Präzision</i>
+<i>übertreffen sogar meine besten Zeiten!</i>
 
 747
 01:05:37,433 --> 01:05:40,102
@@ -3257,7 +3272,8 @@ wenn Sie mir wegsterben würden.
 
 748
 01:05:40,937 --> 01:05:42,257
-Ich ziele nicht auf Ihre lebenswichtigen Stellen …
+Ich ziele nicht auf Ihre
+lebenswichtigen Stellen …
 
 749
 01:05:43,022 --> 01:05:46,108
@@ -3299,7 +3315,8 @@ Du kleiner …!
 
 758
 01:06:39,829 --> 01:06:41,956
-<i>scheint das alles zu sein, was ich an Kraft habe …</i>
+<i>scheint das alles zu sein,</i>
+<i>was ich an Kraft habe …</i>
 
 759
 01:06:49,130 --> 01:06:50,131
@@ -3362,7 +3379,8 @@ verbraucht viel Chakra …</i>
 
 772
 01:07:50,441 --> 01:07:52,026
-<i>Wenn ich versuche, meine rechte Hand zu bewegen …</i>
+<i>Wenn ich versuche,</i>
+<i>meine rechte Hand zu bewegen …</i>
 
 773
 01:07:54,820 --> 01:07:56,197
@@ -3370,7 +3388,8 @@ verbraucht viel Chakra …</i>
 
 774
 01:07:57,740 --> 01:07:59,825
-<i>Wenn ich versuche, meinen linken Knöchel zu bewegen …</i>
+<i>Wenn ich versuche,</i>
+<i>meinen linken Knöchel zu bewegen …</i>
 
 775
 01:08:02,161 --> 01:08:03,370
@@ -3521,7 +3540,8 @@ Du begreifst langsam, Naruto …
 
 810
 01:10:32,436 --> 01:10:34,813
-Deshalb wirst du Sasuke nie das Wasser reichen können.
+Deshalb wirst du Sasuke nie
+das Wasser reichen können.
 
 811
 01:10:38,067 --> 01:10:40,402
@@ -3763,7 +3783,8 @@ Nein, kannst du nicht!
 
 865
 01:14:39,933 --> 01:14:41,768
-Es ist, wie die Brillenschlange gesagt hat, oder?
+Es ist, wie die Brillenschlange
+gesagt hat, oder?
 
 866
 01:14:42,519 --> 01:14:43,812
@@ -3795,8 +3816,8 @@ Nun denn, legen wir los.
 
 872
 01:15:17,012 --> 01:15:18,639
-<i>- Kuchiyose no Jutsu!
-- Kuchiyose no Jutsu!</i>
+<i>– Kuchiyose no Jutsu!
+– Kuchiyose no Jutsu!</i>
 
 873
 01:15:29,775 --> 01:15:30,775
@@ -3804,13 +3825,13 @@ Hallo.
 
 874
 01:15:31,276 --> 01:15:33,278
-- Hä?!
-- Was ist das?!
+– Hä?!
+– Was ist das?!
 
 875
 01:15:33,529 --> 01:15:35,030
-- Was?!
-- Was zum Teufel ist hier los?!
+– Was?!
+– Was zum Teufel ist hier los?!
 
 876
 01:15:35,322 --> 01:15:36,782
@@ -3842,8 +3863,8 @@ so ein schändlicher Kerl …
 
 882
 01:16:01,682 --> 01:16:06,478
-<i>Verdammt. Es regt mich echt auf,
-wenn sie sich über den notgeilen Eremiten lustig machen.</i>
+<i>Verdammt. Es regt mich echt auf, wenn sie sich</i>
+<i>über den notgeilen Eremiten lustig machen.</i>
 
 883
 01:16:08,397 --> 01:16:09,690
@@ -3962,7 +3983,8 @@ Dein Gegner bin ich.
 
 909
 01:18:10,811 --> 01:18:12,604
-<i>Doton: Yomi Numa! (Erdversteck: Sumpf der Unterwelt)</i>
+<i>Doton: Yomi Numa! (Erdversteck:</i>
+<i>Sumpf der Unterwelt)</i>
 
 910
 01:18:22,948 --> 01:18:27,994
@@ -3975,7 +3997,8 @@ kann ich sie nicht ganz versenken.
 
 912
 01:18:31,915 --> 01:18:35,752
-Aber … damit können sich die Schlangen nicht bewegen.
+Aber … damit können
+sich die Schlangen nicht bewegen.
 
 913
 01:18:37,546 --> 01:18:39,464
@@ -4155,7 +4178,8 @@ Jetzt reicht’s … du Mistkerl!
 
 953
 01:22:59,391 --> 01:23:02,477
-<i>Heh. Ich weiß nicht, welches Jutsu du gelernt hast,</i>
+<i>Heh. Ich weiß nicht,</i>
+<i>welches Jutsu du gelernt hast,</i>
 
 954
 01:23:08,483 --> 01:23:09,693
@@ -4195,8 +4219,8 @@ Aber jetzt ist es unmöglich …
 
 962
 01:23:36,511 --> 01:23:39,681
-Der äußere Schenkelmuskel
-in deinem rechten Bein ist komplett durchtrennt.
+Der äußere Schenkelmuskel in deinem
+rechten Bein ist komplett durchtrennt.
 
 963
 01:23:41,391 --> 01:23:43,476
@@ -4224,8 +4248,8 @@ Naruto, wenn ich mich recht erinnere,
 
 969
 01:24:00,869 --> 01:24:04,164
-hast du bei der ersten Prüfung der Chunin-Prüfung
-genauso große Töne gespuckt.
+hast du bei der ersten Prüfung
+der Chunin-Prüfung genauso große Töne gespuckt.
 
 970
 01:24:04,789 --> 01:24:07,834
@@ -4261,8 +4285,8 @@ egal was passiert!</i>
 
 977
 01:24:32,984 --> 01:24:35,403
-<i>- Hokage ist mein Traum!
-- Hokage ist mein Traum!</i>
+<i>– Hokage ist mein Traum!
+– Hokage ist mein Traum!</i>
 
 978
 01:24:39,115 --> 01:24:43,203
@@ -4284,8 +4308,8 @@ Ach je … Was soll dieser Blick?
 
 982
 01:24:58,051 --> 01:25:01,554
-Du wirst sterben! Wenn du stirbst, sterben deine
-Träume und alles andere mit dir!
+Du wirst sterben! Wenn du stirbst,
+sterben deine Träume und alles andere mit dir!
 
 983
 01:25:05,058 --> 01:25:06,392
@@ -4293,8 +4317,8 @@ Träume und alles andere mit dir!
 
 984
 01:25:06,935 --> 01:25:11,397
-<i>Du bist noch Genin,
-also solltest du auf dem Schlachtfeld weglaufen.</i>
+<i>Du bist noch Genin, also solltest</i>
+<i>du auf dem Schlachtfeld weglaufen.</i>
 
 985
 01:25:12,273 --> 01:25:14,943
@@ -4320,8 +4344,8 @@ dieses Jutsu beigebracht hat, das Rasengan?</i>
 
 990
 01:25:56,526 --> 01:26:00,613
-<i>Mach ihm keine falschen Hoffnungen, indem du ihm
-ein Jutsu beibringst, das er unmöglich meistern kann.</i>
+<i>Mach ihm keine falschen Hoffnungen mit</i>
+<i>einem Jutsu, das er unmöglich meistern kann.</i>
 
 991
 01:26:00,989 --> 01:26:02,657
@@ -4488,8 +4512,8 @@ habe ich fast mein ganzes Chakra verbraucht.</i>
 
 1028
 01:30:50,153 --> 01:30:54,490
-Dieses Jutsu …
-war wohl Narutos letzter verzweifelter Versuch …
+Dieses Jutsu … war wohl Narutos
+letzter verzweifelter Versuch …
 
 1029
 01:31:04,792 --> 01:31:06,461
@@ -4710,12 +4734,13 @@ werde ich unbedingt beschützen!
 
 1081
 01:35:48,868 --> 01:35:54,165
-Warum würdest du, die beim Anblick von Blut zittert,
-ausgerechnet du als eine der Sannin,
+Warum würdest du, die beim Anblick von Blut
+zittert, ausgerechnet du als eine der Sannin,
 
 1082
 01:35:54,457 --> 01:35:59,086
-dein Leben riskieren, um diesen Genin-Rotzlöffel zu beschützen?
+dein Leben riskieren, um diesen
+Genin-Rotzlöffel zu beschützen?
 
 1083
 01:36:11,724 --> 01:36:13,726
@@ -4723,11 +4748,13 @@ Um …
 
 1084
 01:36:14,935 --> 01:36:17,897
-meine Heimat … das Dorf versteckt unter den Blättern … zu beschützen …!
+meine Heimat … das Dorf versteckt unter
+den Blättern … zu beschützen …!
 
 1085
 01:36:22,902 --> 01:36:25,070
-Um das Dorf versteckt unter den Blättern zu beschützen …?
+Um das Dorf versteckt unter
+den Blättern zu beschützen …?
 
 1086
 01:36:35,289 --> 01:36:38,167
@@ -4837,7 +4864,8 @@ obwohl ich ihre Lunge durchbohrt habe!</i>
 
 1109
 01:38:59,099 --> 01:39:01,977
-Willst du diesen Jungen etwa immer noch beschützen?!
+Willst du diesen Jungen
+etwa immer noch beschützen?!
 
 1110
 01:39:05,814 --> 01:39:07,274
@@ -4892,7 +4920,8 @@ Weil … ich …
 
 1122
 01:40:17,302 --> 01:40:21,098
-der Fünfte Hokage … des Dorfes versteckt unter den Blättern bin!
+der Fünfte Hokage …
+des Dorfes versteckt unter den Blättern bin!
 
 1123
 01:40:22,683 --> 01:40:23,684
@@ -4918,7 +4947,8 @@ Lösen Sie dieses Siegel nicht!
 
 1128
 01:40:44,329 --> 01:40:47,541
-<i>Ninpō: Sōzō Saisei! (Schöpfung und Wiedergeburt)</i>
+<i>Ninpō: Sōzō Saisei!</i>
+<i>(Schöpfung und Wiedergeburt)</i>
 
 1129
 01:40:58,594 --> 01:41:00,137
@@ -4968,7 +4998,8 @@ sondern Wiedergeburt auf Zellebene.
 
 1139
 01:41:40,803 --> 01:41:44,306
-Das heißt … im Kampf kann ich nicht getötet werden.
+Das heißt … im Kampf kann
+ich nicht getötet werden.
 
 1140
 01:41:46,683 --> 01:41:50,854
@@ -5006,8 +5037,8 @@ Eber, Hund, Affe, Vogel, Widder!
 
 1148
 01:42:18,090 --> 01:42:19,550
-<i>- Kuchiyose no Jutsu!
-- Kuchiyose no Jutsu!</i>
+<i>– Kuchiyose no Jutsu!
+– Kuchiyose no Jutsu!</i>
 
 1149
 01:42:43,532 --> 01:42:44,908
@@ -5173,7 +5204,8 @@ Dich hänge ich zum Trocknen auf!
 
 1186
 01:45:48,717 --> 01:45:53,263
-Ich wollte schon immer einen neuen Schlangenleder-Geldbeutel …
+Ich wollte schon immer einen neuen
+Schlangenleder-Geldbeutel …
 
 1187
 01:45:57,225 --> 01:46:01,146
@@ -5431,7 +5463,7 @@ Du …
 
 1247
 01:52:10,223 --> 01:52:15,353
-Ist nicht schlimm … Wenn ich mich etwas ausruhe,
+Ist nicht schlimm … Wenn ich mich ausruhe,
 nehme ich wieder meine jüngere Gestalt an.
 
 1248
@@ -5440,8 +5472,8 @@ Ich ruhe mich in der Stadt aus.
 
 1249
 01:52:17,897 --> 01:52:21,109
-Und wenn Naruto aufwacht,
-kehren wir ins Dorf versteckt unter den Blättern zurück.
+Und wenn Naruto aufwacht, kehren wir ins
+Dorf versteckt unter den Blättern zurück.
 
 1250
 01:52:21,651 --> 01:52:22,652
@@ -5563,7 +5595,8 @@ Okay! Wollen wir nach Hause gehen?
 
 1277
 01:55:15,575 --> 01:55:17,035
-In unsere Heimat, das Dorf versteckt unter den Blättern.
+In unsere Heimat,
+das Dorf versteckt unter den Blättern.
 
 1278
 01:55:17,160 --> 01:55:20,038
@@ -5571,7 +5604,8 @@ Was? Ich hab noch nicht gegessen …!
 
 1279
 01:55:22,540 --> 01:55:24,208
-Versuch nicht, mich mit deinem Lachen abzulenken!
+Versuch nicht,
+mich mit deinem Lachen abzulenken!
 
 1280
 01:55:45,063 --> 01:55:47,106

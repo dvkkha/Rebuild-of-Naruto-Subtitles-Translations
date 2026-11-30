@@ -103,7 +103,8 @@ in die Wolken geschaut.
 
 24
 00:02:59,567 --> 00:03:03,473
-Weißt du … manchmal redest du wie ein alter Mann.
+Weißt du …
+manchmal redest du wie ein alter Mann.
 
 25
 00:03:08,631 --> 00:03:11,667
@@ -361,8 +362,8 @@ Noch eine Portion Kalbi, bitte!
 
 84
 00:06:31,982 --> 00:06:36,674
-Jedenfalls bringe ich der Neuen ständig etwas bei,
-und sie kapiert es einfach nicht.
+Jedenfalls bringe ich der Neuen ständig
+etwas bei, und sie kapiert es einfach nicht.
 
 85
 00:06:36,959 --> 00:06:39,045
@@ -1002,7 +1003,7 @@ aufhalten zu wollen, oder?
 225
 00:13:35,960 --> 00:13:40,882
 Trotzdem hätte ich gedacht,
-du nimmst Ino und Chōji.
+du nimmst Ino und Choji.
 
 226
 00:13:41,084 --> 00:13:43,378
@@ -1674,8 +1675,8 @@ Soku.
 
 379
 00:21:31,359 --> 00:21:36,406
-Hör mal, ich musste mich verbiegen, um
-die Reisegenehmigung eines Kohlehändlers zu bekommen.
+Hör mal, ich musste mich verbiegen, um die
+Reiseerlaubnis eines Kohlehändlers zu kriegen.
 
 380
 00:21:36,938 --> 00:21:41,234
@@ -3790,7 +3791,8 @@ Was redest du da?
 
 858
 00:52:08,622 --> 00:52:12,099
-Ich kann dieses System einfach so voll nicht akzeptieren,
+Ich kann dieses System einfach
+so voll nicht akzeptieren,
 
 859
 00:52:12,261 --> 00:52:14,753
@@ -3799,7 +3801,8 @@ an der Spitze.
 
 860
 00:52:15,116 --> 00:52:18,248
-Leugne nicht, dass du das auch schon gedacht hast, Ro!
+Leugne nicht,
+dass du das auch schon gedacht hast, Ro!
 
 861
 00:52:20,592 --> 00:52:22,761
@@ -3881,7 +3884,8 @@ Sai!
 
 879
 00:54:03,071 --> 00:54:05,754
-Ihr alle … Welches Schicksal erwartet diesen Mann?
+Ihr alle … Welches Schicksal
+erwartet diesen Mann?
 
 880
 00:54:06,079 --> 00:54:07,122
@@ -3901,8 +3905,8 @@ Mit dem roten Blut dieses Mannes
 
 884
 00:54:19,169 --> 00:54:23,423
-macht die wahre Revolution für die Gerechtigkeit
-einen weiteren Sprung nach vorn!
+macht die wahre Revolution für die
+Gerechtigkeit einen weiteren Sprung nach vorn!
 
 885
 00:54:29,674 --> 00:54:32,176
@@ -3966,7 +3970,8 @@ haben über die Shinobi geherrscht.
 
 898
 00:55:17,364 --> 00:55:19,783
-Aber dieses finstere Zeitalter gehört der Vergangenheit an.
+Aber dieses finstere Zeitalter
+gehört der Vergangenheit an.
 
 899
 00:55:20,129 --> 00:55:23,132
@@ -4428,7 +4433,8 @@ Gib nicht auf!
 
 1002
 01:03:02,656 --> 01:03:05,617
-Ich lasse nicht zu, dass du aufgibst und stirbst!
+Ich lasse nicht zu,
+dass du aufgibst und stirbst!
 
 1003
 01:03:06,624 --> 01:03:08,201
@@ -4897,7 +4903,8 @@ Gerade durch den Krieg
 
 1105
 01:09:32,152 --> 01:09:34,738
-haben sich die Fähigkeiten der Shinobi bemerkenswert entwickelt.
+haben sich die Fähigkeiten
+der Shinobi bemerkenswert entwickelt.
 
 1106
 01:09:35,018 --> 01:09:36,506
@@ -5111,7 +5118,8 @@ feindliche Lager durchbrechen oder …
 
 1154
 01:12:47,640 --> 01:12:49,684
-vielleicht mit einem Springer, der hoch springt …
+vielleicht mit einem Springer,
+der hoch springt …
 
 1155
 01:12:58,599 --> 01:13:00,351
@@ -5603,8 +5611,8 @@ Shikamaru ist jetzt …
 
 1269
 01:19:45,051 --> 01:19:49,199
-Jedenfalls sind wir hergeeilt, als
-wir hörten, dass Shikamaru in Schwierigkeiten ist.
+Jedenfalls sind wir hergeeilt, als wir hörten,
+dass Shikamaru in Schwierigkeiten ist.
 
 1270
 01:19:49,667 --> 01:19:51,179
@@ -5778,8 +5786,8 @@ Sorgen um dich statt um mich?
 
 1310
 01:22:07,466 --> 01:22:11,195
-Das hast du angeblich in der
-letzten Nachricht geschrieben, die du geschickt hast.
+Das hast du angeblich in der letzten
+Nachricht geschrieben, die du geschickt hast.
 
 1311
 01:22:11,659 --> 01:22:14,933
@@ -5965,8 +5973,8 @@ verließen wir das Dorf.</i>
 
 1353
 01:25:49,635 --> 01:25:54,982
-<i>Wir glaubten an Zabuzas Versprechen, eines Tages
-zurückzukehren und die ideale Gesellschaft zu erschaffen.</i>
+<i>Wir glaubten an Zabuzas Versprechen, einst</i>
+<i>zurückzukehren und die ideale Welt zu schaffen.</i>
 
 1354
 01:25:55,499 --> 01:25:59,252
@@ -6203,7 +6211,8 @@ Du bluffst!
 
 1408
 01:29:10,487 --> 01:29:13,157
-<i>Mit der Zeit wirst du sehen, ob ich lüge oder nicht.</i>
+<i>Mit der Zeit wirst du sehen,</i>
+<i>ob ich lüge oder nicht.</i>
 
 1409
 01:29:13,679 --> 01:29:16,015
@@ -6322,8 +6331,8 @@ richtig machen.</i>
 
 1435
 01:30:56,616 --> 01:31:01,662
-Hör mal, du bist nur ein Bengel,
-also ist es okay, wenn du ein bisschen lockerlässt.
+Hör mal, du bist nur ein Bengel, also ist
+es okay, wenn du ein bisschen lockerlässt.
 
 1436
 01:31:02,371 --> 01:31:04,582
@@ -6393,8 +6402,8 @@ und in dieser Burg versteckt, oder?
 
 1451
 01:31:57,843 --> 01:32:02,431
-Du bist ganz allein, weil du nur daran
-glaubst, andere zu benutzen oder benutzt zu werden.
+Du bist ganz allein, weil du nur daran glaubst,
+andere zu benutzen oder benutzt zu werden.
 
 1452
 01:32:03,147 --> 01:32:07,276
@@ -6480,8 +6489,8 @@ wird die Welt der Shinobi verfallen!
 
 1471
 01:33:20,593 --> 01:33:25,197
-Ist es euch egal, wenn ihr zu einem
-Leben in Knechtschaft unter den Feudalherren verdammt seid?
+Ist es euch egal, wenn ihr zu einem Leben
+in Knechtschaft der Feudalherren verdammt seid?
 
 1472
 01:33:25,422 --> 01:33:29,676
@@ -6810,8 +6819,8 @@ ich ein oder zwei Dinge.
 
 1549
 01:37:17,955 --> 01:37:21,483
-Zuerst müsst Ihr alles über
-die Vorlieben und Abneigungen von Fräulein Temari herausfinden …
+Zuerst müsst Ihr alles über die Vorlieben
+und Abneigungen von Lady Temari herausfinden …
 
 1550
 01:37:21,508 --> 01:37:23,719

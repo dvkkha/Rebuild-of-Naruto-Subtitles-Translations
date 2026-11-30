@@ -308,7 +308,7 @@ die eigene Faust zu heilen, oder?
 71
 00:05:21,810 --> 00:05:25,606
 Sieht so aus, als wären es die zwei Frauen
-und der Fettsack aus dem Dorf versteckt unter den Blättern.
+und der Fettsack aus dem Blätterdorf.
 
 72
 00:05:26,034 --> 00:05:29,579
@@ -456,8 +456,8 @@ in meine Angriffsreichweite zu springen …
 
 105
 00:07:27,989 --> 00:07:31,742
-Ich hatte gehört, dass dieses Team zwei Medizin-Ninja hat,
-und war neugierig …
+Ich hatte gehört, dass dieses Team zwei
+Medizin-Ninja hat, und war neugierig …
 
 106
 00:07:32,722 --> 00:07:35,308
@@ -699,7 +699,8 @@ finde ich toll.
 
 162
 00:12:26,561 --> 00:12:29,397
-Aber im echten Kampf kannst du es nicht einsetzen.
+Aber im echten Kampf
+kannst du es nicht einsetzen.
 
 163
 00:12:31,653 --> 00:12:32,571
@@ -904,7 +905,8 @@ D-Das ist eine sensorische Barriere?!
 
 208
 00:15:31,263 --> 00:15:33,474
-<i>Mōbaku Sajin: Noizu (Blendende Sandformation: Rauschen)!</i>
+<i>Mōbaku Sajin: Noizu</i>
+<i>(Blendende Sandformation: Rauschen)!</i>
 
 209
 00:15:33,933 --> 00:15:36,352
@@ -1003,8 +1005,8 @@ den Shintenshin-Modus wechseln.</i>
 
 230
 00:16:55,305 --> 00:16:58,475
-<i>Also kontaktiere ich die beiden
-mit dem Shinden Shin no Jutsu (Gedankenübertragung) …</i>
+<i>Also kontaktiere ich die beiden mit dem Shinden</i>
+<i>Shin no Jutsu (Gedankenübertragung) …</i>
 
 231
 00:17:01,920 --> 00:17:03,880
@@ -1063,8 +1065,8 @@ Das ist das Shinden Shin no Jutsu.
 
 243
 00:17:49,398 --> 00:17:51,984
-Informationen zu übermitteln, ist ein grundlegender
-Teil der Kampfstrategie.
+Informationen zu übermitteln,
+ist ein grundlegender Teil der Kampfstrategie.
 
 244
 00:17:52,321 --> 00:17:54,239
@@ -1336,12 +1338,13 @@ W-Wartet!
 
 305
 00:21:37,296 --> 00:21:39,006
-um die Geheimtechnik des Yamanaka-Clans auszuführen.
+um die Geheimtechnik
+des Yamanaka-Clans auszuführen.
 
 306
 00:21:39,031 --> 00:21:42,159
-Ich habe keinen Zweifel, dass die Chakrakontrolle,
-die im Medizin-Ninjutsu nötig ist,
+Ich zweifle nicht, dass die Chakrakontrolle,
+die Medizin-Ninjutsu erfordert,
 
 307
 00:21:42,184 --> 00:21:43,978
@@ -1473,8 +1476,8 @@ das ganze System.
 
 335
 00:23:51,513 --> 00:23:54,433
-Es heißt
-Ninpō: Sōzō Saisei (Schöpfung und Wiedergeburt).
+Es heißt Ninpō: Sōzō Saisei
+(Schöpfung und Wiedergeburt).
 
 336
 00:23:54,766 --> 00:23:57,477
@@ -1516,7 +1519,8 @@ das ich dir beibringe.
 
 344
 00:24:20,208 --> 00:24:21,585
-Es heißt Byakugō no Jutsu (Siegel der hundert Heilungen).
+Es heißt Byakugō no Jutsu
+(Siegel der hundert Heilungen).
 
 345
 00:24:22,486 --> 00:24:24,237
@@ -1683,8 +1687,8 @@ Hast du das schon vergessen?!
 
 381
 00:27:07,736 --> 00:27:10,405
-Wir machen diese Chunin-Prüfung, um
-dem Dorf versteckt hinter dem Wasserfall einen Namen zu machen!
+Wir machen diese Chunin-Prüfung,
+um dem Wasserfalldorf einen Namen zu machen!
 
 382
 00:27:10,587 --> 00:27:12,330
@@ -1834,7 +1838,8 @@ Zum Turm in der Mitte.
 
 416
 00:29:01,990 --> 00:29:04,576
-Moment, wir haben doch keine zwei Schriftrollen!
+Moment, wir haben doch
+keine zwei Schriftrollen!
 
 417
 00:29:04,660 --> 00:29:06,203
@@ -2717,7 +2722,8 @@ und die Ergebnisse zu erringen, die wir wollen.
 
 617
 00:44:52,567 --> 00:44:56,071
-Wir wollen diese Schriftrolle mehr als alles andere,
+Wir wollen diese Schriftrolle
+mehr als alles andere,
 
 618
 00:44:56,688 --> 00:44:58,064
@@ -2796,7 +2802,8 @@ und man ist tot.
 
 635
 00:46:13,203 --> 00:46:14,913
-Seid ihr aus dem Dorf versteckt unter den Blättern?
+Seid ihr aus dem Dorf
+versteckt unter den Blättern?
 
 636
 00:46:15,879 --> 00:46:19,341
@@ -2972,7 +2979,8 @@ He, hör auf, herumzuzappeln!
 
 676
 00:49:09,029 --> 00:49:12,950
-Tut mir leid! Aber stillsitzen ist so erdrückend …
+Tut mir leid!
+Aber stillsitzen ist so erdrückend …
 
 677
 00:49:13,617 --> 00:49:15,858
@@ -3168,8 +3176,8 @@ nicht einmischen.
 
 722
 00:53:23,772 --> 00:53:28,462
-Es ist unsere Pflicht als Shinobi des Sanddorfs,
-unseren Kazekage zu beschützen, wenn er bedroht wird!
+Als Shinobi des Sanddorfs ist es unsere
+Pflicht, den bedrohten Kazekage zu schützen!
 
 723
 00:53:29,221 --> 00:53:31,390
@@ -3823,7 +3831,8 @@ sagen, das sei nicht ihr Problem.
 
 873
 01:06:41,330 --> 01:06:44,375
-Verdammt … Ich habe dir gesagt, du sollst nicht kommen.
+Verdammt … Ich habe dir gesagt,
+du sollst nicht kommen.
 
 874
 01:06:44,500 --> 01:06:46,669
@@ -4230,7 +4239,8 @@ Verteilt euch!
 
 966
 01:14:11,594 --> 01:14:13,596
-<i>Shuriken Kage Bunshin no Jutsu! (Shuriken-Schattendoppelgänger)</i>
+<i>Shuriken Kage Bunshin no Jutsu!</i>
+<i>(Shuriken-Schattendoppelgänger)</i>
 
 967
 01:14:14,516 --> 01:14:16,226
@@ -4238,7 +4248,8 @@ Verteilt euch!
 
 968
 01:14:16,653 --> 01:14:18,446
-<i>Hissatsu Hōguryūsei (Tödlicher Muschelmeteorit)!</i>
+<i>Hissatsu Hōguryūsei</i>
+<i>(Tödlicher Muschelmeteorit)!</i>
 
 969
 01:14:19,477 --> 01:14:21,187
@@ -4246,8 +4257,8 @@ Verteilt euch!
 
 970
 01:14:24,751 --> 01:14:26,753
-<i>Hōriki
-Kekkai: Chabashira (Dharma-Barriere: Himmelssäulen)!</i>
+<i>Hōriki Kekkai: Chabashira</i>
+<i>(Dharma-Barriere: Himmelssäulen)!</i>
 
 971
 01:14:31,967 --> 01:14:32,968
@@ -4339,7 +4350,8 @@ deine Untergebenen.
 
 992
 01:16:16,609 --> 01:16:19,028
-Sie haben sich furchtbare Sorgen um dich gemacht.
+Sie haben sich furchtbare
+Sorgen um dich gemacht.
 
 993
 01:16:23,870 --> 01:16:24,913
@@ -4590,7 +4602,8 @@ Ich danke dir, Neji.
 
 1050
 01:21:02,506 --> 01:21:04,634
-Wer hätte gedacht, dass ausgerechnet du mich rettest.
+Wer hätte gedacht,
+dass ausgerechnet du mich rettest.
 
 1051
 01:21:06,444 --> 01:21:07,904
@@ -4628,7 +4641,8 @@ etwas zu spät.
 
 1059
 01:21:36,507 --> 01:21:38,217
-Ich bin Fuu aus dem Dorf versteckt hinter dem Wasserfall!
+Ich bin Fuu aus dem Dorf versteckt hinter
+dem Wasserfall!
 
 1060
 01:21:38,685 --> 01:21:41,438
@@ -4731,8 +4745,8 @@ Worüber wollten Sie sprechen?
 
 1083
 01:23:13,989 --> 01:23:19,119
-Ich habe Sie immer für einen
-wertvollen Bürger des Dorfes versteckt im Sand gehalten.
+Ich habe Sie immer für einen wertvollen
+Bürger des Dorfes versteckt im Sand gehalten.
 
 1084
 01:23:20,495 --> 01:23:22,372
@@ -4783,8 +4797,8 @@ den ich Freund nennen konnte.
 
 1094
 01:23:53,711 --> 01:23:57,882
-Ironischerweise war er ein Feind,
-der zum Dorf versteckt unter den Blättern gehörte.
+Ironischerweise war er ein Feind, der zum
+Dorf versteckt unter den Blättern gehörte.
 
 1095
 01:24:03,474 --> 01:24:06,519
@@ -4868,8 +4882,8 @@ Das war für mich ein Dilemma.
 
 1112
 01:25:13,441 --> 01:25:16,903
-Aber nachdem mein Freund, der Shinobi aus dem Blätterdorf,
-mir Freundschaft beigebracht hatte,
+Aber nachdem mein Freund, der Shinobi aus
+dem Blätterdorf, mir Freundschaft beibrachte,
 
 1113
 01:25:16,945 --> 01:25:18,822
@@ -4891,8 +4905,8 @@ davon zu überzeugen, dass ich es ernst meine.
 
 1117
 01:25:28,832 --> 01:25:34,654
-Es gab eine Zeit, da glaubte ich, die Wunden, die ich
-meinem Volk zugefügt habe, würden nie heilen.
+Es gab eine Zeit, da glaubte ich, die Wunden,
+die ich meinem Volk zufügte, heilen nie.
 
 1118
 01:25:35,181 --> 01:25:39,351
@@ -4932,8 +4946,8 @@ und emotionslos werden.</i>
 
 1126
 01:26:07,787 --> 01:26:13,459
-<i>Ich habe einmal im Dorf versteckt unter den Blättern
-jemanden getroffen, der genau wie du war.</i>
+<i>Ich habe im Blätterdorf mal jemanden</i>
+<i>getroffen, der genau wie du war.</i>
 
 1127
 01:26:14,210 --> 01:26:18,548
@@ -5110,7 +5124,8 @@ Du und ich …
 
 1166
 01:28:24,258 --> 01:28:26,176
-wir wurden beide von Meister Gaara unterrichtet.
+wir wurden beide von Meister
+Gaara unterrichtet.
 
 1167
 01:28:27,674 --> 01:28:31,434
@@ -5253,8 +5268,8 @@ uns unnötig Sorgen gemacht.</i>
 
 1198
 01:31:27,707 --> 01:31:31,210
-<i>Wir müssen die schrecklichen Erinnerungen
-an die Vergangenheit im Dunkel verblassen lassen …</i>
+<i>Wir müssen die schrecklichen Erinnerungen an</i>
+<i>die Vergangenheit im Dunkel verblassen lassen …</i>
 
 1199
 01:31:31,235 --> 01:31:34,614
@@ -5285,8 +5300,8 @@ Nein, nein, nein!
 
 1205
 01:32:23,404 --> 01:32:26,323
-Ich darf keine Einzelheiten verraten, aber es gab
-außergewöhnliche Umstände,
+Ich darf keine Einzelheiten verraten,
+aber es gab außergewöhnliche Umstände,
 
 1206
 01:32:26,348 --> 01:32:28,392
@@ -5385,7 +5400,8 @@ Das verstehe ich.
 
 1227
 01:33:30,313 --> 01:33:32,356
-Sieht so aus, als wäre die dritte Prüfung abgesagt.
+Sieht so aus,
+als wäre die dritte Prüfung abgesagt.
 
 1228
 01:33:32,607 --> 01:33:34,984
@@ -5583,7 +5599,8 @@ einer Mission vom Rang S zu.
 
 1270
 01:36:53,173 --> 01:36:56,802
-Ich habe eure Berichte zur zweiten Prüfung durchgesehen.
+Ich habe eure Berichte
+zur zweiten Prüfung durchgesehen.
 
 1271
 01:36:57,520 --> 01:37:03,359
@@ -5715,7 +5732,8 @@ das Training abzuschließen</i>
 
 1299
 01:38:40,331 --> 01:38:42,541
-<i>und ins Dorf versteckt unter den Blättern zurückzukehren.</i>
+<i>und ins Dorf versteckt unter</i>
+<i>den Blättern zurückzukehren.</i>
 
 1300
 01:38:43,566 --> 01:38:45,150

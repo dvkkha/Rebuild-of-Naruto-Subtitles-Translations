@@ -896,8 +896,8 @@ Wie kann das Schicksal so grausam sein?!
 
 202
 00:14:54,091 --> 00:14:57,261
-Ich habe hart gearbeitet, das Land zu bestellen,
-mit dem wenigen Wissen, das ich hatte.
+Ich habe hart gearbeitet, um das Land mit dem
+wenigen Wissen zu bestellen, das ich hatte.
 
 203
 00:14:57,286 --> 00:14:59,121
@@ -1218,7 +1218,8 @@ für kurze Zeit unterbrechen</i>
 
 273
 00:19:50,702 --> 00:19:54,247
-<i>und kehrte ins Dorf versteckt unter den Blättern zurück.</i>
+<i>und kehrte ins Dorf versteckt</i>
+<i>unter den Blättern zurück.</i>
 
 274
 00:20:08,453 --> 00:20:11,122
@@ -1263,7 +1264,7 @@ bekannt werden</i>
 
 283
 00:20:58,728 --> 00:21:02,941
-Ich sage voraus, dass das Dorf versteckt unter den Blättern
+Ich sage voraus, dass das Blätterdorf
 aus dieser Schlacht siegreich hervorgeht.
 
 284
@@ -1289,8 +1290,8 @@ Ihr habt sogar dieses Schlachtfeld überlebt.
 
 289
 00:21:15,761 --> 00:21:21,392
-Ich, Hanzo, ernenne euch hiermit
-zu den „Sannin des Dorfes versteckt unter den Blättern“.
+Ich, Hanzo, ernenne euch hiermit zu den „Sannin
+des Dorfes versteckt unter den Blättern“.
 
 290
 00:21:21,960 --> 00:21:25,463
@@ -1300,7 +1301,7 @@ nennt mir eure Namen.
 291
 00:21:29,092 --> 00:21:33,554
 Wird es wirklich mit dem Sieg
-des Dorfes versteckt unter den Blättern enden, wie er gesagt hat?
+des Blätterdorfs enden, wie er gesagt hat?
 
 292
 00:21:34,448 --> 00:21:37,702
@@ -1405,8 +1406,8 @@ Bringen Sie uns Ninjutsu bei …
 
 315
 00:23:45,978 --> 00:23:47,897
-Sie sind doch alle Ninja
-aus dem Dorf versteckt unter den Blättern, oder?
+Sie sind doch alle Ninja aus dem
+Dorf versteckt unter den Blättern, oder?
 
 316
 00:23:49,107 --> 00:23:51,651
@@ -1510,7 +1511,8 @@ ist die Lage instabil.
 
 339
 00:25:08,769 --> 00:25:11,189
-Aber dieser Krieg wird sich nicht mehr lange hinziehen.
+Aber dieser Krieg wird
+sich nicht mehr lange hinziehen.
 
 340
 00:25:11,939 --> 00:25:14,066
@@ -1531,8 +1533,8 @@ Wir haben alle unsere Familien verloren!
 
 344
 00:25:22,366 --> 00:25:25,453
-Gegenseitiges Verständnis gibt es erst,
-wenn sie durchmachen, was wir durchgemacht haben!
+Gegenseitiges Verständnis gibt es erst, wenn
+sie durchmachen, was wir durchgemacht haben!
 
 345
 00:25:25,868 --> 00:25:27,912
@@ -1577,8 +1579,8 @@ Bitte bringen Sie uns Ninjutsu bei!
 
 355
 00:26:19,871 --> 00:26:23,316
-<i>Gegenseitiges Verständnis gibt es erst,
-wenn sie durchmachen, was wir durchgemacht haben!</i>
+<i>Gegenseitiges Verständnis gibt es erst, wenn</i>
+<i>sie durchmachen, was wir durchgemacht haben!</i>
 
 356
 00:26:24,138 --> 00:26:26,182
@@ -1629,7 +1631,8 @@ Dann hat Nagato …
 
 367
 00:27:15,663 --> 00:27:18,290
-<i>Er ist ein Chunin aus dem Dorf versteckt unter den Felsen …</i>
+<i>Er ist ein Chunin aus dem</i>
+<i>Dorf versteckt unter den Felsen …</i>
 
 368
 00:27:18,649 --> 00:27:19,859
@@ -1673,7 +1676,8 @@ das Rinnegan besaß,</i>
 
 377
 00:27:52,289 --> 00:27:54,416
-<i>habe alle Jutsu entwickelt, die wir heute kennen.</i>
+<i>habe alle Jutsu entwickelt,</i>
+<i>die wir heute kennen.</i>
 
 378
 00:27:55,099 --> 00:27:57,977
@@ -1709,7 +1713,8 @@ das Rinnegan besitzt!</i>
 
 385
 00:28:24,256 --> 00:28:27,343
-Ich habe beschlossen, euch Ninjutsu beizubringen.
+Ich habe beschlossen,
+euch Ninjutsu beizubringen.
 
 386
 00:28:27,635 --> 00:28:29,011
@@ -1730,8 +1735,8 @@ Ja!
 
 390
 00:28:42,358 --> 00:28:47,196
-Danke, dass du uns neulich gerettet hast, Nagato!
-Tut mir leid, dass ich dich Feigling genannt habe!
+Danke, dass du uns neulich gerettet hast,
+Nagato! Sorry, dass ich dich Feigling nannte!
 
 391
 00:28:47,613 --> 00:28:50,991
@@ -1762,7 +1767,8 @@ Gut, fangen wir an!
 
 397
 00:29:07,466 --> 00:29:09,343
-Die erste Lektion handelt vom Formen des Chakras.
+Die erste Lektion handelt
+vom Formen des Chakras.
 
 398
 00:29:09,635 --> 00:29:11,137
@@ -1809,8 +1815,8 @@ Danach hatte ich solche Angst.
 
 408
 00:30:01,228 --> 00:30:04,523
-Dieser Hass hat mich die Beherrschung verlieren lassen …
-und ich habe jemanden getötet.
+Dieser Hass hat mich die Beherrschung verlieren
+lassen … und ich habe jemanden getötet.
 
 409
 00:30:04,857 --> 00:30:09,195
@@ -1853,7 +1859,8 @@ man jemanden verletzt, wird man gehasst.
 
 418
 00:30:34,720 --> 00:30:36,555
-Aber man fängt auch an, sich schuldig zu fühlen.
+Aber man fängt auch an,
+sich schuldig zu fühlen.
 
 419
 00:30:37,703 --> 00:30:43,042
@@ -1887,7 +1894,8 @@ so hungrig waren, und Yahiko hat uns gerettet.
 
 426
 00:31:12,132 --> 00:31:14,134
-Er hat anderen Essen gestohlen, um uns zu ernähren.
+Er hat anderen Essen gestohlen,
+um uns zu ernähren.
 
 427
 00:31:17,096 --> 00:31:19,098
@@ -2222,8 +2230,8 @@ Wie war das, Sensei?!
 
 502
 00:37:11,017 --> 00:37:14,103
-Ihr könnt jetzt sogar schon
-meinen Kage Bunshin (Schattendoppelgänger) erledigen, was?
+Ihr könnt jetzt sogar schon meinen Kage Bunshin
+(Schattendoppelgänger) erledigen, was?
 
 503
 00:37:19,066 --> 00:37:21,861
@@ -2241,7 +2249,8 @@ Von jetzt an seid ihr auf euch gestellt.
 
 506
 00:37:30,745 --> 00:37:33,205
-Ihr habt euch in den letzten drei Jahren gut gemacht!
+Ihr habt euch in den letzten
+drei Jahren gut gemacht!
 
 507
 00:37:35,419 --> 00:37:39,381
@@ -2285,8 +2294,8 @@ Danke, Sensei.
 
 516
 00:38:24,715 --> 00:38:30,471
-<i>Selbst nachdem Jiraiya ins Dorf zurückgekehrt war,
-tobte der Dritte Große Ninja-Krieg weiter.</i>
+<i>Selbst nachdem Jiraiya ins Dorf zurückgekehrt</i>
+<i>war, tobte der Dritte Große Ninja-Krieg weiter.</i>
 
 517
 00:38:30,930 --> 00:38:33,474
@@ -2303,8 +2312,8 @@ Ja!
 
 520
 00:38:44,473 --> 00:38:48,643
-<i>Die Sannin des Dorfes versteckt unter den Blättern
-zeichneten sich in vielen Schlachten aus …</i>
+<i>Die Sannin des Blätterdorfs zeichneten</i>
+<i>sich in vielen Schlachten aus …</i>
 
 521
 00:38:48,739 --> 00:38:52,034
@@ -2321,7 +2330,8 @@ Was muss man tun, um den Krieg zu beenden?
 
 524
 00:39:01,293 --> 00:39:05,548
-Hmpf … Als ob es einen Weg gäbe, ihn zu beenden.
+Hmpf … Als ob es einen Weg gäbe,
+ihn zu beenden.
 
 525
 00:39:06,382 --> 00:39:09,552
@@ -2394,8 +2404,8 @@ mitten auf meiner Reise.
 
 540
 00:40:34,180 --> 00:40:37,058
-<i>und derjenige, der das Dorf versteckt unter den Blättern
-zum Sieg führte,</i>
+<i>und derjenige, der das Dorf versteckt</i>
+<i>unter den Blättern zum Sieg führte,</i>
 
 541
 00:40:37,083 --> 00:40:42,421

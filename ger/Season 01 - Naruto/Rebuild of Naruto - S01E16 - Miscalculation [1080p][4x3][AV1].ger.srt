@@ -76,7 +76,8 @@ Verschwinde!
 
 19
 00:02:31,669 --> 00:02:34,797
-Verschwinde! Ich hab gesagt, du sollst verschwinden!
+Verschwinde! Ich hab gesagt,
+du sollst verschwinden!
 
 20
 00:02:41,035 --> 00:02:42,120
@@ -328,7 +329,8 @@ Für die Menschen ist das Finden dieses Sinns …
 
 77
 00:07:33,380 --> 00:07:37,092
-die einzige wahre Freiheit, die uns gegeben ist.
+die einzige wahre Freiheit,
+die uns gegeben ist.
 
 78
 00:07:41,851 --> 00:07:43,770
@@ -477,7 +479,8 @@ Dafür
 
 111
 00:11:37,037 --> 00:11:39,665
-müssen wir sie einholen, bevor die Sonne untergeht.
+müssen wir sie einholen,
+bevor die Sonne untergeht.
 
 112
 00:11:39,690 --> 00:11:42,457
@@ -675,7 +678,8 @@ als Teil von mir weiterleben.
 
 156
 00:16:49,295 --> 00:16:52,215
-Es ist ja nicht so, als würdest du alles verlieren.
+Es ist ja nicht so,
+als würdest du alles verlieren.
 
 157
 00:16:55,859 --> 00:16:59,358
@@ -755,7 +759,8 @@ Friss das!
 
 175
 00:18:14,384 --> 00:18:17,387
-Zwecklos, wenn ich dich erwische, bevor du dich überhaupt bewegen kannst!
+Zwecklos, wenn ich dich erwische,
+bevor du dich überhaupt bewegen kannst!
 
 176
 00:18:17,554 --> 00:18:18,305
@@ -763,7 +768,8 @@ Zwecklos, wenn ich dich erwische, bevor du dich überhaupt bewegen kannst!
 
 177
 00:18:24,812 --> 00:18:27,648
-<i>Sie haben Sakon mit mir in eine Linie gebracht …</i>
+<i>Sie haben Sakon mit mir</i>
+<i>in eine Linie gebracht …</i>
 
 178
 00:18:27,673 --> 00:18:29,133
@@ -841,7 +847,8 @@ Akamaru.
 
 196
 00:19:37,801 --> 00:19:39,720
-Komm schnell zurück, wenn du die Bomben gelegt hast!
+Komm schnell zurück,
+wenn du die Bomben gelegt hast!
 
 197
 00:19:43,432 --> 00:19:45,267
@@ -1398,7 +1405,8 @@ Ich auch nicht.
 
 322
 00:28:59,738 --> 00:29:03,074
-Ich bin nur ein Typ, der gern die Wolken beobachtet …
+Ich bin nur ein Typ,
+der gern die Wolken beobachtet …
 
 323
 00:29:03,158 --> 00:29:06,786
@@ -1638,7 +1646,8 @@ und können uns nicht mehr bewegen.
 
 378
 00:33:35,013 --> 00:33:37,974
-Wenn wir danebenhauen, sterben wir hier umsonst.
+Wenn wir danebenhauen,
+sterben wir hier umsonst.
 
 379
 00:33:43,479 --> 00:33:44,439
@@ -1712,7 +1721,8 @@ So ein mieser Trick!
 
 395
 00:35:34,799 --> 00:35:36,884
-<i>Inuzuka-ryū: Jinjū Konbi Henge! (Inuzuka-Stil: Mensch-Tier-Kombi-Verwandlung)</i>
+<i>Inuzuka-ryū: Jinjū Konbi Henge!</i>
+<i>(Inuzuka-Stil: Mensch-Tier-Kombi-Verwandlung)</i>
 
 396
 00:35:47,812 --> 00:35:48,938
@@ -1779,7 +1789,8 @@ wird man in Stücke gerissen.</i>
 
 410
 00:37:13,231 --> 00:37:16,400
-Also wirklich … Du lässt dich ganz schön mitreißen …
+Also wirklich … Du lässt
+dich ganz schön mitreißen …
 
 411
 00:37:16,974 --> 00:37:21,145
@@ -1977,8 +1988,8 @@ In Stufe 2
 
 454
 00:40:03,150 --> 00:40:08,531
-kann ich diese Zellen oder Proteine
-mit Chakra nach Belieben zerlegen oder neu aufbauen.
+kann ich diese Zellen oder Proteine mit Chakra
+nach Belieben zerlegen oder neu aufbauen.
 
 455
 00:40:09,888 --> 00:40:11,348
@@ -2241,7 +2252,8 @@ Zwecklos. Das ist kein gewöhnlicher Knochen.
 
 515
 00:47:22,714 --> 00:47:27,010
-Meine dichtesten Knochen sind so hart wie Stahl.
+Meine dichtesten Knochen
+sind so hart wie Stahl.
 
 516
 00:47:27,302 --> 00:47:31,640
@@ -2339,7 +2351,8 @@ vor Schmerz und Blutverlust …</i>
 
 538
 00:49:44,648 --> 00:49:47,067
-<i>Er ist also geflohen, indem er sich den Fluss hinuntertreiben ließ …</i>
+<i>Er ist also geflohen,</i>
+<i>indem er sich den Fluss hinuntertreiben ließ …</i>
 
 539
 00:49:47,734 --> 00:49:49,152
@@ -2359,7 +2372,8 @@ Das war’s!
 
 543
 00:50:08,133 --> 00:50:11,845
-So, jetzt hab ich dich in die Enge getrieben, du stinkende Ratte!
+So, jetzt hab ich dich in die Enge
+getrieben, du stinkende Ratte!
 
 544
 00:50:15,512 --> 00:50:17,014
@@ -2367,7 +2381,8 @@ Ziemlich beeindruckend …
 
 545
 00:50:17,639 --> 00:50:21,643
-Du hast die Angriffe dieser drei gut abgestimmt.
+Du hast die Angriffe
+dieser drei gut abgestimmt.
 
 546
 00:50:22,686 --> 00:50:24,479
@@ -2493,7 +2508,8 @@ und Rauchbomben auf einmal verbraucht,</i>
 
 573
 00:52:58,800 --> 00:53:00,635
-<i>und alles, was ich tun konnte, war, mich zu verstecken.</i>
+<i>und alles, was ich tun konnte,</i>
+<i>war, mich zu verstecken.</i>
 
 574
 00:53:02,554 --> 00:53:03,972
@@ -2589,7 +2605,8 @@ noch in der Verteidigung eine Lücke …</i>
 
 594
 00:54:28,139 --> 00:54:31,017
-<i>Heh! Ich wette, sie ist eine gute Shogi-Spielerin.</i>
+<i>Heh! Ich wette,</i>
+<i>sie ist eine gute Shōgi-Spielerin.</i>
 
 595
 00:54:34,062 --> 00:54:36,555
@@ -2829,7 +2846,7 @@ Kagemane no Jutsu gebunden.
 647
 00:58:35,929 --> 00:58:38,932
 Die interessanteste Regel
-beim Shogi ist,
+beim Shōgi ist,
 
 648
 00:58:39,933 --> 00:58:44,395
@@ -2986,7 +3003,8 @@ als dieses Jutsu einzusetzen!</i>
 
 683
 01:01:10,917 --> 01:01:13,419
-<i>Ninpō: Kage Kubishibari no Jutsu! (Schattenwürgegriff)</i>
+<i>Ninpō: Kage Kubishibari no Jutsu!</i>
+<i>(Schattenwürgegriff)</i>
 
 684
 01:01:20,885 --> 01:01:23,388
@@ -3017,7 +3035,8 @@ unterliege ich dieser Kraft!</i>
 
 690
 01:01:38,242 --> 01:01:40,828
-<i>Mateki: Mugen Onsa! (Dämonenflöte: Kette des Traumklangs)</i>
+<i>Mateki: Mugen Onsa! (Dämonenflöte:</i>
+<i>Kette des Traumklangs)</i>
 
 691
 01:01:47,453 --> 01:01:48,413
@@ -3331,7 +3350,8 @@ Der wiedererstarkte …
 
 762
 01:08:41,700 --> 01:08:44,078
-schöne Teufel des Dorfes versteckt unter den Blättern …
+schöne Teufel
+des Dorfes versteckt unter den Blättern …
 
 763
 01:08:51,335 --> 01:08:52,628
@@ -3517,7 +3537,8 @@ Dieser Dummkopf … Er ist ihnen hinterher.
 
 805
 01:12:12,578 --> 01:12:14,302
-Er muss ganz schön durch den Wind gewesen sein …
+Er muss ganz schön
+durch den Wind gewesen sein …
 
 806
 01:12:14,500 --> 01:12:18,913
@@ -3783,7 +3804,8 @@ Und was ist das für eine Wunde …?
 
 868
 01:19:14,583 --> 01:19:17,627
-Sieht so aus, als wäre ich betrunken gewesen, was …?
+Sieht so aus,
+als wäre ich betrunken gewesen, was …?
 
 869
 01:19:20,130 --> 01:19:21,465
@@ -3863,8 +3885,8 @@ Ich wusste es …
 
 887
 01:21:31,511 --> 01:21:36,474
-Deinen eigenen Geruch hast du wohl nicht bemerkt,
-weil du so daran gewöhnt bist …
+Deinen eigenen Geruch hast du wohl nicht
+bemerkt, weil du so daran gewöhnt bist …
 
 888
 01:21:37,370 --> 01:21:40,415
@@ -4230,7 +4252,8 @@ Lass dir eins gesagt sein.
 
 971
 01:28:35,226 --> 01:28:39,439
-Wir Sanddorf-Ninja sind nicht so weich wie das Blätterdorf.
+Wir Sanddorf-Ninja sind nicht so weich
+wie das Blätterdorf.
 
 972
 01:28:39,731 --> 01:28:43,818
@@ -4253,8 +4276,8 @@ so zuverlässig ist.</i>
 
 976
 01:29:16,184 --> 01:29:20,813
-Au … Ich war unvorsichtig.
-Lass mich ein bisschen in deinem Körper ausruhen.
+Au … Ich war unvorsichtig. Lass mich ein
+bisschen in deinem Körper ausruhen.
 
 977
 01:29:21,189 --> 01:29:22,857
@@ -4293,8 +4316,8 @@ lasse ich mich nicht besiegen.
 
 985
 01:29:44,170 --> 01:29:48,966
-<i>Er ist schon geheilt.
-Was für eine unglaubliche Regenerationsfähigkeit …</i>
+<i>Er ist schon geheilt. Was für eine</i>
+<i>unglaubliche Regenerationsfähigkeit …</i>
 
 986
 01:29:52,387 --> 01:29:55,556
@@ -4316,7 +4339,8 @@ Wir sollten uns fürs Erste zurückziehen und …
 
 990
 01:30:05,191 --> 01:30:08,069
-Nach so viel Spott können wir nicht einfach kneifen.
+Nach so viel Spott können
+wir nicht einfach kneifen.
 
 991
 01:30:26,003 --> 01:30:28,798
@@ -4338,7 +4362,8 @@ dient ausschließlich dem Angriff.
 
 995
 01:30:56,784 --> 01:30:59,454
-<i>Kuro Higi: Kiki Ippatsu! (Schwarze Geheimtechnik: Eiserne Jungfrau)</i>
+<i>Kuro Higi: Kiki Ippatsu!</i>
+<i>(Schwarze Geheimtechnik: Eiserne Jungfrau)</i>
 
 996
 01:31:13,426 --> 01:31:15,261
@@ -4346,7 +4371,8 @@ Sie hat sich also versteckt …?
 
 997
 01:31:15,761 --> 01:31:18,514
-Ich hab dir gesagt, du sollst nur die Lage erklären.
+Ich hab dir gesagt,
+du sollst nur die Lage erklären.
 
 998
 01:31:20,349 --> 01:31:24,574
@@ -5002,8 +5028,8 @@ Du bist ein erbärmlicher Kerl.
 
 1150
 01:46:25,379 --> 01:46:29,174
-<i>Ich habe meine großen Techniken zu oft eingesetzt.
-Ich habe nicht mehr viel Chakra.</i>
+<i>Ich habe meine großen Techniken zu oft</i>
+<i>eingesetzt. Ich habe nicht mehr viel Chakra.</i>
 
 1151
 01:46:29,674 --> 01:46:30,926
@@ -5131,7 +5157,8 @@ Er ist nicht aufdringlich!
 
 1180
 01:49:14,916 --> 01:49:17,293
-Ich bin dir dankbar, dass du mich gerettet hast.
+Ich bin dir dankbar,
+dass du mich gerettet hast.
 
 1181
 01:49:18,004 --> 01:49:21,257
@@ -5191,11 +5218,13 @@ für irgendwen wichtig sein.
 
 1193
 01:50:04,943 --> 01:50:09,031
-Doch. Selbst wenn man weiß, dass sie böse sind …
+Doch. Selbst wenn man weiß,
+dass sie böse sind …
 
 1194
 01:50:11,146 --> 01:50:13,231
-Die Menschen können die Einsamkeit nicht überwinden …
+Die Menschen können
+die Einsamkeit nicht überwinden …
 
 1195
 01:50:21,489 --> 01:50:22,991

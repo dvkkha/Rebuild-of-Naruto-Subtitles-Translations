@@ -179,7 +179,8 @@ Echt jetzt …
 
 43
 00:03:40,035 --> 00:03:42,871
-erlange Wissen und warte auf deine Gelegenheit.“
+erlange Wissen und warte
+auf deine Gelegenheit.“
 
 44
 00:03:43,014 --> 00:03:44,265
@@ -326,7 +327,7 @@ des Blätterdorfs bekommen habe,
 
 75
 00:05:33,539 --> 00:05:36,833
-bin ich kein Schüler der Academy
+bin ich kein Schüler der Akademie
 mehr, dattebayo?!
 
 76
@@ -423,7 +424,8 @@ Ein abtrünniger Shinobi vom Rang S,
 
 97
 00:07:05,258 --> 00:07:08,010
-den nicht einmal die ANBU aufhalten konnten, oder?
+den nicht einmal die ANBU
+aufhalten konnten, oder?
 
 98
 00:07:09,095 --> 00:07:11,264
@@ -431,7 +433,8 @@ Ich habe gehört, er sei schon tot, aber …
 
 99
 00:07:11,540 --> 00:07:15,336
-Warum ist er gerade jetzt in dieses Dorf gekommen …?
+Warum ist er gerade jetzt
+in dieses Dorf gekommen …?
 
 100
 00:07:15,935 --> 00:07:17,311
@@ -495,8 +498,8 @@ bis hierher geschafft haben.</i>
 
 113
 00:08:06,861 --> 00:08:11,032
-<i>Ich sagte, ich halbiere die Zahl …
-aber eigentlich wollte ich in den einstelligen Bereich.</i>
+<i>Ich sagte, ich halbiere die Zahl …</i>
+<i>aber eigentlich wollte ich unter zehn kommen.</i>
 
 114
 00:08:24,712 --> 00:08:26,214
@@ -572,7 +575,8 @@ Genau das nervt so!</i>
 
 131
 00:09:18,056 --> 00:09:21,143
-<i>Optisch kann Guy-sensei da wirklich nicht mithalten …</i>
+<i>Optisch kann Guy-sensei</i>
+<i>da wirklich nicht mithalten …</i>
 
 132
 00:09:21,438 --> 00:09:25,273
@@ -612,8 +616,8 @@ Aber eigentlich …
 
 140
 00:09:47,128 --> 00:09:52,717
-Bitte lassen Sie mich, Hayate Gekko, den Aufseher
-dieser Prüfung, zuerst etwas sagen.
+Bitte lassen Sie mich, Hayate Gekko, den
+Aufseher dieser Prüfung, zuerst etwas sagen.
 
 141
 00:09:52,967 --> 00:09:54,302
@@ -826,7 +830,7 @@ Und seine Vorgeschichte?
 
 189
 00:12:33,269 --> 00:12:34,562
-Schon seit seiner Zeit an der Academy
+Schon seit seiner Zeit an der Akademie
 
 190
 00:12:34,587 --> 00:12:36,422
@@ -878,8 +882,8 @@ Ich erinnere mich.
 
 201
 00:13:06,243 --> 00:13:10,206
-Soweit ich weiß, wurde ein Junge, ein feindlicher
-Überlebender, auf dem Schlachtfeld gefunden
+Ich weiß noch: Ein Junge, ein feindlicher
+Überlebender, wurde im Kampfgebiet gefunden
 
 202
 00:13:10,542 --> 00:13:15,130
@@ -901,7 +905,8 @@ hat ihren Zweck erfüllt …</i>
 
 206
 00:13:24,178 --> 00:13:27,932
-<i>Den richtigen Spaß hebe ich mir für später auf …</i>
+<i>Den richtigen Spaß hebe</i>
+<i>ich mir für später auf …</i>
 
 207
 00:13:29,016 --> 00:13:30,267
@@ -1194,7 +1199,8 @@ nicht unnötig erhöhen,
 
 274
 00:17:22,754 --> 00:17:25,394
-also greife ich möglicherweise ein und beende den Kampf.
+also greife ich möglicherweise
+ein und beende den Kampf.
 
 275
 00:17:25,419 --> 00:17:28,297
@@ -1849,7 +1855,8 @@ aus seinem Körper hervor?!</i>
 
 427
 00:31:55,666 --> 00:31:57,668
-Diese Dinger heißen Kikaichū (Parasitäre Insekten).
+Diese Dinger heißen Kikaichū
+(Parasitäre Insekten).
 
 428
 00:31:57,969 --> 00:32:00,972
@@ -2168,7 +2175,8 @@ zusammengehalten.</i>
 
 500
 00:38:25,845 --> 00:38:29,432
-<i>Puh. Der jagt einem echt einen Schauer über den Rücken …</i>
+<i>Puh. Der jagt einem echt</i>
+<i>einen Schauer über den Rücken …</i>
 
 501
 00:38:29,776 --> 00:38:30,943
@@ -2220,15 +2228,16 @@ Sagen Sie nicht einfach „Yo“, Kakashi-sensei!
 
 512
 00:39:09,138 --> 00:39:12,058
-Was ist mit Sasuke? Geht's ihm gut?
+Was ist mit Sasuke? Geht’s ihm gut?
 
 513
 00:39:12,299 --> 00:39:13,801
-Na ja, ihm geht's gut.
+Na ja, ihm geht’s gut.
 
 514
 00:39:14,045 --> 00:39:15,755
-Er schläft tief und fest auf der Krankenstation.
+Er schläft tief und fest
+auf der Krankenstation.
 
 515
 00:39:18,397 --> 00:39:21,275
@@ -2410,7 +2419,7 @@ Ninja-Werkzeug wie Shuriken zu benutzen.
 
 556
 00:42:30,887 --> 00:42:34,390
-Also dann, weiter geht's
+Also dann, weiter geht’s
 mit dem vierten Kampf.
 
 557
@@ -2740,7 +2749,8 @@ weil ich genau wie du sein wollte.</i>
 
 632
 00:48:36,330 --> 00:48:39,333
-<i>Darum, Ino, will ich ernsthaft gegen dich kämpfen.</i>
+<i>Darum, Ino,</i>
+<i>will ich ernsthaft gegen dich kämpfen.</i>
 
 633
 00:49:04,855 --> 00:49:06,983
@@ -2806,7 +2816,7 @@ Ich verstehe … Sakura.
 647
 00:50:15,637 --> 00:50:18,223
 Das ist nicht die Abschlussprüfung
-der Ninja Academy!
+der Ninja Akademie!
 
 648
 00:50:18,682 --> 00:50:20,475
@@ -3022,7 +3032,8 @@ Unser Kampf ist schon vorbei.
 
 697
 00:54:04,076 --> 00:54:06,745
-Dass ich mit so einer wie dir unentschieden spiele …
+Dass ich mit so einer
+wie dir unentschieden spiele …
 
 698
 00:54:08,203 --> 00:54:09,203
@@ -3243,7 +3254,7 @@ Mist!
 
 750
 00:57:12,971 --> 00:57:13,971
-Ich bin's.
+Ich bin’s.
 
 751
 00:57:14,431 --> 00:57:16,391
@@ -3513,7 +3524,8 @@ Bitte lasst mich bloß nicht gegen den kämpfen.
 
 813
 01:00:16,404 --> 01:00:19,699
-Die Neulinge in diesem Jahr sind ganz schön beeindruckend …
+Die Neulinge in diesem Jahr
+sind ganz schön beeindruckend …
 
 814
 01:00:28,541 --> 01:00:30,710
@@ -3541,13 +3553,13 @@ Juhuu!
 
 820
 01:00:43,806 --> 01:00:46,076
-– Wenn ich nicht dran bin, ist Sakura so enttäuscht.
-– Ich mach's!
+– Bin ich nicht dran, ist Sakura enttäuscht.
+– Ich mach’s!
 
 821
 01:00:46,100 --> 01:00:48,478
 – Sie hält mich nur für „Mr. Augenbraue“.
-– Ich zieh's durch!
+– Ich zieh’s durch!
 
 822
 01:00:48,770 --> 01:00:51,731
@@ -3577,7 +3589,7 @@ Gib dein Bestes, Naruto.
 
 828
 01:01:13,127 --> 01:01:14,587
-Ich mach's!
+Ich mach’s!
 
 829
 01:01:16,172 --> 01:01:20,635
@@ -3603,7 +3615,7 @@ ist der Sieg sicher!
 
 834
 01:01:33,815 --> 01:01:34,815
-Stimmt's, Akamaru?
+Stimmt’s, Akamaru?
 
 835
 01:01:36,401 --> 01:01:38,403
@@ -3684,7 +3696,8 @@ Naruto! Verlier nicht gegen so einen!
 
 854
 01:02:23,906 --> 01:02:26,576
-<i>Tut mir leid, aber gegen Kiba hat er keine Chance …</i>
+<i>Tut mir leid,</i>
+<i>aber gegen Kiba hat er keine Chance …</i>
 
 855
 01:02:27,827 --> 01:02:28,827
@@ -3734,7 +3747,8 @@ Wie ich dachte.
 
 866
 01:03:07,573 --> 01:03:10,493
-Dieser Naruto kann Kiba nicht das Wasser reichen.
+Dieser Naruto kann Kiba
+nicht das Wasser reichen.
 
 867
 01:03:10,787 --> 01:03:11,787
@@ -3943,7 +3957,7 @@ das bedeutet rot.
 
 916
 01:06:12,885 --> 01:06:14,053
-Los geht's, Akamaru!
+Los geht’s, Akamaru!
 
 917
 01:06:16,555 --> 01:06:17,765
@@ -4184,7 +4198,7 @@ Mich so zu verarschen!
 
 973
 01:10:25,179 --> 01:10:26,179
-Er hat's geschafft!
+Er hat’s geschafft!
 
 974
 01:10:32,478 --> 01:10:33,562
@@ -4250,7 +4264,8 @@ Na dann … Ich beende das …
 
 988
 01:11:22,111 --> 01:11:26,573
-mit einer neuen Spezialtechnik, die ich mir aufgehoben habe!
+mit einer neuen Spezialtechnik,
+die ich mir aufgehoben habe!
 
 989
 01:11:26,697 --> 01:11:29,199
@@ -4437,7 +4452,8 @@ starker Gegner.</i>
 
 1033
 01:14:44,469 --> 01:14:48,682
-<i>Sie scheinen ziemlich sorglos zu sein, Lady Hinata …</i>
+<i>Sie scheinen ziemlich sorglos</i>
+<i>zu sein, Lady Hinata …</i>
 
 1034
 01:14:52,613 --> 01:14:55,407
@@ -4611,7 +4627,8 @@ Geben Sie auf!
 
 1073
 01:17:11,168 --> 01:17:13,211
-Sie sind nicht dafür geeignet, eine Shinobi zu sein.
+Sie sind nicht dafür geeignet,
+eine Shinobi zu sein.
 
 1074
 01:17:15,052 --> 01:17:16,428
@@ -4831,7 +4848,7 @@ du Idiot!
 
 1123
 01:20:05,175 --> 01:20:07,219
-Zeig's ihm, Hinata!
+Zeig’s ihm, Hinata!
 
 1124
 01:20:08,751 --> 01:20:10,753
@@ -4936,8 +4953,8 @@ Hä? Was meinen Sie?
 
 1148
 01:22:01,625 --> 01:22:06,087
-Die Hyuga haben einen einzigartigen Taijutsu-Stil,
-der über Generationen weitergegeben wird.
+Die Hyuga haben einen einzigartigen Taijutsu,
+der seit Generationen vererbt wird.
 
 1149
 01:22:06,880 --> 01:22:09,400
@@ -5094,8 +5111,8 @@ Das sind die Tenketsu.
 
 1184
 01:24:05,206 --> 01:24:11,838
-Theoretisch kann man durch einen direkten Treffer
-den Chakrafluss stoppen oder verstärken
+Theoretisch kann man durch einen direkten
+Treffer den Chakrafluss stoppen oder verstärken
 
 1185
 01:24:12,377 --> 01:24:15,755
@@ -5104,7 +5121,7 @@ den Chakrafluss des Gegners erlangen.
 
 1186
 01:24:17,052 --> 01:24:18,720
-Nur damit du's weißt:
+Nur damit du’s weißt:
 
 1187
 01:24:19,439 --> 01:24:23,527
@@ -5177,7 +5194,8 @@ Denn das ist … mein Weg des Ninja!
 
 1203
 01:25:20,031 --> 01:25:23,576
-Ich hatte keine Ahnung … dass Hinata so zäh ist.
+Ich hatte keine Ahnung …
+dass Hinata so zäh ist.
 
 1204
 01:25:23,701 --> 01:25:25,036
@@ -5492,7 +5510,8 @@ Naruto …
 
 1277
 01:30:20,965 --> 01:30:25,345
-<i>Habe ich … mich verändert, wenigstens ein bisschen?</i>
+<i>Habe ich … mich verändert,</i>
+<i>wenigstens ein bisschen?</i>
 
 1278
 01:30:28,097 --> 01:30:30,266
@@ -5575,7 +5594,8 @@ wäre besser genutzt,
 
 1296
 01:31:43,766 --> 01:31:45,893
-wenn du dich um sie kümmerst, statt mich anzustarren.
+wenn du dich um sie kümmerst,
+statt mich anzustarren.
 
 1297
 01:31:46,134 --> 01:31:47,031
@@ -5809,7 +5829,8 @@ Es hat geklappt!
 
 1351
 01:35:18,312 --> 01:35:20,606
-Wenn man sagt, man will der Letzte sein, ist man es nicht.
+Wenn man sagt, man will der Letzte sein,
+ist man es nicht.
 
 1352
 01:35:21,232 --> 01:35:23,234
@@ -5853,7 +5874,8 @@ Jawohl!
 
 1361
 01:35:46,340 --> 01:35:49,510
-Wahrscheinlich hat es noch niemand bemerkt, aber …
+Wahrscheinlich hat es noch
+niemand bemerkt, aber …
 
 1362
 01:35:50,427 --> 01:35:52,930
@@ -6042,8 +6064,8 @@ A-Aber Guy-sensei!
 
 1406
 01:39:32,007 --> 01:39:36,079
-Sie haben gesagt, ich soll sie nur abnehmen,
-um jemanden zu beschützen, der mir sehr wichtig ist!
+Sie sagten, ich soll sie nur abnehmen,
+um jemanden zu beschützen, der mir wichtig ist!
 
 1407
 01:39:36,779 --> 01:39:38,030
@@ -6299,7 +6321,7 @@ W-Was? Das kann nicht sein!
 
 1466
 01:44:38,230 --> 01:44:41,024
-Er hat's geschafft! Lee hat gewonnen!
+Er hat’s geschafft! Lee hat gewonnen!
 
 1467
 01:44:41,566 --> 01:44:44,194
@@ -6332,7 +6354,8 @@ Was?
 
 1474
 01:45:43,128 --> 01:45:45,797
-Der Typ mit dem Topfschnitt ist völlig erschöpft …
+Der Typ mit dem Topfschnitt
+ist völlig erschöpft …
 
 1475
 01:45:46,757 --> 01:45:48,592
@@ -6372,7 +6395,7 @@ als bei einem Durchschnittsmenschen,
 
 1483
 01:46:22,959 --> 01:46:26,338
-an dieser Ninja Academy ist,
+an dieser Ninja Akademie ist,
 das ist Unsinn!
 
 1484
@@ -6546,8 +6569,8 @@ Es stimmt, du bist anders als Neji.
 
 1523
 01:48:46,311 --> 01:48:50,482
-Du hast keine Fähigkeiten in Ninjutsu oder Genjutsu
-und bist auch kein Taijutsu-Genie …
+Du hast keine Fähigkeiten in Ninjutsu oder
+Genjutsu und bist auch kein Taijutsu-Genie …
 
 1524
 01:48:52,275 --> 01:48:53,275
@@ -6626,12 +6649,13 @@ Das wollte ich wissen,
 
 1542
 01:49:50,788 --> 01:49:53,374
-also habe ich Neji immer wieder herausgefordert,
-aber das Ergebnis war immer dasselbe …!
+also habe ich Neji immer wieder
+herausgefordert, aber es endete immer gleich …!
 
 1543
 01:49:55,130 --> 01:49:56,756
-Ich kann ihm überhaupt nicht das Wasser reichen!
+Ich kann ihm überhaupt
+nicht das Wasser reichen!
 
 1544
 01:49:58,216 --> 01:49:59,376
@@ -6648,7 +6672,8 @@ ich werde nie stärker …
 
 1547
 01:50:09,496 --> 01:50:12,457
-Ich habe solche Angst, dass ich es kaum aushalte!
+Ich habe solche Angst,
+dass ich es kaum aushalte!
 
 1548
 01:50:15,358 --> 01:50:17,902
@@ -6708,7 +6733,8 @@ Das ist ein gutes Ziel …
 
 1561
 01:51:02,238 --> 01:51:05,367
-Ein gutes Ziel, an dem es sich festzuhalten lohnt!
+Ein gutes Ziel,
+an dem es sich festzuhalten lohnt!
 
 1562
 01:51:09,120 --> 01:51:13,625
@@ -6717,8 +6743,8 @@ und geradeaus vorangehen!
 
 1563
 01:51:15,293 --> 01:51:19,422
-Werde ein so starker Mann, dass ich
-dir stolz und lächelnd beim Erfolg zusehen kann!
+Werde ein so starker Mann, dass ich dir stolz
+und lächelnd beim Erfolg zusehen kann!
 
 1564
 01:51:20,507 --> 01:51:22,092
@@ -6785,7 +6811,7 @@ Dieser Genin also …
 1579
 01:52:17,939 --> 01:52:21,735
 dieser Junge kann einige der Hachimon Tonkō
-(Acht Innere Tore) öffnen, um Ura Renge einzusetzen …
+(Acht Innere Tore) öffnen, für Ura Renge …
 
 1580
 01:52:22,902 --> 01:52:23,902
@@ -6875,7 +6901,8 @@ war sein Körper ein Wrack.
 
 1599
 01:53:27,050 --> 01:53:28,843
-Wenn er also eine Technik einsetzt, die darüber hinausgeht …
+Wenn er also eine Technik einsetzt,
+die darüber hinausgeht …
 
 1600
 01:53:29,360 --> 01:53:30,360
@@ -7070,7 +7097,7 @@ größtenteils abgeblättert …</i>
 
 1645
 01:56:32,932 --> 01:56:34,433
-Diesmal hat er's geschafft!
+Diesmal hat er’s geschafft!
 
 1646
 01:56:34,813 --> 01:56:35,564
@@ -7346,7 +7373,8 @@ gegen Sasuke und Neji kämpfen!
 
 1710
 02:02:24,487 --> 02:02:27,615
-Vielleicht … hat ihn genau dieser Wunsch zu Fall gebracht.
+Vielleicht … hat ihn genau
+dieser Wunsch zu Fall gebracht.
 
 1711
 02:02:28,758 --> 02:02:30,009
@@ -7388,11 +7416,13 @@ indem er Siege erringt</i>
 
 1720
 02:02:58,337 --> 02:03:02,466
-<i>mit Methoden, die die gegenseitige Zerstörung herbeiführen.</i>
+<i>mit Methoden, die die gegenseitige</i>
+<i>Zerstörung herbeiführen.</i>
 
 1721
 02:03:08,756 --> 02:03:11,967
-<i>Es ist also ohne Zwischenfall zu Ende gegangen …</i>
+<i>Es ist also ohne Zwischenfall</i>
+<i>zu Ende gegangen …</i>
 
 1722
 02:03:12,927 --> 02:03:14,553
@@ -7408,7 +7438,8 @@ Also …
 
 1725
 02:03:26,272 --> 02:03:28,190
-Ich habe vorhin vielleicht hart gesprochen, aber …
+Ich habe vorhin vielleicht
+hart gesprochen, aber …
 
 1726
 02:03:29,443 --> 02:03:33,197
@@ -7435,8 +7466,8 @@ In Ordnung …
 
 1731
 02:03:57,584 --> 02:04:01,963
-Dann bitte ich für den zehnten und letzten Kampf
-beide Teilnehmer vorzutreten!
+Dann bitte ich für den zehnten und letzten
+Kampf beide Teilnehmer vorzutreten!
 
 1732
 02:04:05,104 --> 02:04:06,939
@@ -7463,8 +7494,8 @@ Meister Orochimaru …</i>
 
 1737
 02:04:29,628 --> 02:04:32,668
-<i>Der Grund, warum Sie sich die Mühe gemacht haben,
-vor uns an Sasuke heranzukommen und …</i>
+<i>Der Grund, warum Sie sich die Mühe gemacht</i>
+<i>haben, vor uns an Sasuke heranzukommen und …</i>
 
 1738
 02:04:33,048 --> 02:04:35,885
@@ -7575,8 +7606,8 @@ Oh?!
 
 1763
 02:06:05,849 --> 02:06:12,231
-<i>Der menschliche Körper besteht zu 70 % aus Wasser,
-und Wasser kann Schallwellen übertragen.</i>
+<i>Der menschliche Körper besteht zu 70 %</i>
+<i>aus Wasser, und Wasser leitet Schallwellen.</i>
 
 1764
 02:06:13,232 --> 02:06:17,903

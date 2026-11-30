@@ -116,7 +116,8 @@ Pah … Zeit, alles zu verbrennen …
 
 29
 00:02:21,926 --> 00:02:24,511
-<i>Katon: Gōka Mekkyaku (Majestätische Zerstörung)!</i>
+<i>Katon: Gōka Mekkyaku</i>
+<i>(Majestätische Zerstörung)!</i>
 
 30
 00:02:30,316 --> 00:02:31,776
@@ -158,17 +159,18 @@ Hm?
 
 39
 00:04:52,688 --> 00:04:58,236
-Ich weiß nicht, ob das ein Symbol unseres Dorfes ist
-oder nicht, aber es ist nur ein ganz normaler Stein.
+Ich weiß nicht, ob das ein Symbol unseres
+Dorfes ist, aber es ist nur ein normaler Stein.
 
 40
 00:04:59,280 --> 00:05:02,691
-Wenn wir Felsgesichter wie das Blätterdorf meißeln würden,
-sähe das wirklich beeindruckend aus …
+Würden wir Felsgesichter wie das Blätterdorf
+meißeln, sähe das echt beeindruckend aus …
 
 41
 00:05:02,716 --> 00:05:05,511
-Aber unser Meister Tsuchikage ist so ein Geizkragen!
+Aber unser Meister Tsuchikage
+ist so ein Geizkragen!
 
 42
 00:05:05,995 --> 00:05:11,998
@@ -177,8 +179,8 @@ eines Steins schon an seinem Anblick.
 
 43
 00:05:13,021 --> 00:05:17,108
-Dieser Stein …
-symbolisiert den Willen des Steins unseres Dorfes!
+Dieser Stein … symbolisiert den Willen
+des Steins unseres Dorfes!
 
 44
 00:05:17,150 --> 00:05:18,901
@@ -324,7 +326,8 @@ Genkai Hakuri no Jutsu!</i>
 
 76
 00:08:30,843 --> 00:08:33,294
-Sieh mich an, wie ich mich über mein Alter beklage …
+Sieh mich an,
+wie ich mich über mein Alter beklage …
 
 77
 00:08:34,931 --> 00:08:39,143
@@ -767,8 +770,8 @@ wie man dich wiederbelebt …
 
 174
 00:14:59,815 --> 00:15:06,155
-Alles, was von dir übrig ist, ist die Lebenskraft
-deiner Zellen, die an mir haften.
+Alles, was von dir übrig ist, ist die
+Lebenskraft deiner Zellen, die an mir haften.
 
 175
 00:15:09,617 --> 00:15:12,202
@@ -836,8 +839,8 @@ Er ist gut gemacht …
 
 190
 00:16:21,689 --> 00:16:25,842
-Dank meines Dōjutsu war ich der einzige Shinobi,
-der die List durchschauen konnte …
+Dank meines Dōjutsu war ich der einzige
+Shinobi, der die List durchschauen konnte …
 
 191
 00:16:26,857 --> 00:16:28,696
@@ -934,8 +937,8 @@ Ich wollte eure Moral schwächen …
 
 212
 00:18:07,419 --> 00:18:10,798
-Aber anscheinend hatte es die gegenteilige Wirkung …
-Es hat eure Moral stattdessen gestärkt.
+Aber anscheinend hatte es die gegenteilige
+Wirkung … Es hat eure Moral gestärkt.
 
 213
 00:18:11,381 --> 00:18:13,092
@@ -1160,8 +1163,8 @@ wird nachlässig!
 
 264
 00:22:08,869 --> 00:22:11,859
-Es bringt dich vielleicht nicht um, aber wenn du so
-weiterkämpfst, erschöpfst du dich nur.
+Es bringt dich vielleicht nicht um, aber wenn
+du so weiterkämpfst, erschöpfst du dich nur.
 
 265
 00:22:11,884 --> 00:22:13,928
@@ -1483,7 +1486,8 @@ enthält genug Kraft,
 
 336
 00:28:25,406 --> 00:28:27,408
-um alle Dinge in diesem Universum zu zerschmettern.
+um alle Dinge in diesem
+Universum zu zerschmettern.
 
 337
 00:28:27,747 --> 00:28:30,500
@@ -1524,7 +1528,8 @@ Du bist so gut aussehend!
 
 346
 00:29:11,583 --> 00:29:15,587
-Aber wie kannst du es wagen, mich töten zu wollen!
+Aber wie kannst du es wagen,
+mich töten zu wollen!
 
 347
 00:29:15,587 --> 00:29:17,547
@@ -1962,8 +1967,8 @@ wie ich, komm zu mir.</i>
 
 446
 00:36:23,405 --> 00:36:27,326
-<i>Die Bilder, die sich in diese Augen eingebrannt haben …
-die einst meinem Bruder gehörten …</i>
+<i>Die Bilder, die sich in diese Augen eingebrannt</i>
+<i>haben … die einst meinem Bruder gehörten …</i>
 
 447
 00:36:27,351 --> 00:36:31,314
@@ -2070,7 +2075,8 @@ das Blätterdorf zu zerstören!
 
 470
 00:38:32,163 --> 00:38:34,582
-Ich habe es dir gesagt, als wir gekämpft haben …
+Ich habe es dir gesagt,
+als wir gekämpft haben …
 
 471
 00:38:36,355 --> 00:38:39,025
@@ -3097,7 +3103,8 @@ Ich bin jetzt ein Drache!
 
 699
 00:53:15,328 --> 00:53:17,830
-<i>Senpō: Hakugeki no Jutsu (Weißer Extremangriff)!</i>
+<i>Senpō: Hakugeki no Jutsu</i>
+<i>(Weißer Extremangriff)!</i>
 
 700
 00:53:34,294 --> 00:53:35,462
@@ -3119,8 +3126,8 @@ und Schall benutzt,</i>
 
 704
 00:53:42,135 --> 00:53:46,202
-<i>Ein Jutsu, das die Luft schwingen lässt …
-um die Sinne zu lähmen und die Bewegung erstarren zu lassen.</i>
+<i>Ein Jutsu, das die Luft schwingen lässt …</i>
+<i>um die Sinne zu lähmen und Bewegung zu stoppen.</i>
 
 705
 00:53:51,186 --> 00:53:54,314
@@ -3210,7 +3217,7 @@ was dein Ziel ist.
 724
 00:54:54,082 --> 00:54:56,876
 Ich bewege mich nur, um das zu schützen,
-was du meiner Meinung nach am liebsten angreifen willst.
+was du wohl am liebsten angreifen willst.
 
 725
 00:54:58,051 --> 00:55:01,638
@@ -3614,8 +3621,8 @@ sein kleiner Bruder Sasuke.
 
 814
 01:02:36,586 --> 01:02:40,423
-Wie ironisch … Sein eigener Bruder hat den getötet,
-der seine Familie abgeschlachtet hat.
+Wie ironisch … Sein eigener Bruder hat den
+getötet, der seine Familie abgeschlachtet hat.
 
 815
 01:02:40,792 --> 01:02:44,045
@@ -3625,7 +3632,7 @@ Nach den Gräueltaten, die er begangen hat!
 816
 01:02:44,761 --> 01:02:48,139
 Nicht nur das, er hat sich den Akatsuki
-angeschlossen und es auf das Blätterdorf abgesehen!
+angeschlossen, um das Blätterdorf anzugreifen!
 
 817
 01:02:48,514 --> 01:02:52,226
@@ -3748,7 +3755,8 @@ Wir sind nicht gleich.
 
 843
 01:04:09,136 --> 01:04:12,306
-Meine Zerstörung des Blätterdorfs gehört mir allein!
+Meine Zerstörung des Blätterdorfs
+gehört mir allein!
 
 844
 01:04:13,599 --> 01:04:16,936
@@ -3889,7 +3897,8 @@ im Dorf stecken,
 
 873
 01:05:50,112 --> 01:05:52,323
-ich bin immer noch Itachi Uchiha aus dem Blätterdorf!
+ich bin immer noch Itachi
+Uchiha aus dem Blätterdorf!
 
 874
 01:05:54,700 --> 01:05:59,622
@@ -3983,8 +3992,8 @@ der Uchiha nicht.
 
 894
 01:07:02,650 --> 01:07:06,678
-Die Uchiha haben ein Augen-Jutsu, das man
-bei einem Gegner ohne Sehvermögen einsetzen kann …
+Die Uchiha haben ein Augen-Jutsu, das man bei
+einem Gegner ohne Sehvermögen einsetzen kann …
 
 895
 01:07:07,565 --> 01:07:09,984
@@ -4001,7 +4010,8 @@ Du kennst Izanagi?
 
 898
 01:07:14,530 --> 01:07:17,700
-Danzo hat es eingesetzt, als ich gegen ihn gekämpft habe.
+Danzo hat es eingesetzt,
+als ich gegen ihn gekämpft habe.
 
 899
 01:07:18,117 --> 01:07:20,286
@@ -4300,8 +4310,8 @@ Nein.
 
 965
 01:11:12,878 --> 01:11:16,740
-Es heißt, sich selbst die Dinge verzeihen zu können,
-die man nicht allein schafft.
+Es heißt, sich selbst die Dinge verzeihen
+zu können, die man nicht allein schafft.
 
 966
 01:11:18,156 --> 01:11:20,283
@@ -4398,8 +4408,8 @@ Keine Sorge.
 
 987
 01:12:24,715 --> 01:12:27,760
-Man sieht es mir nicht an,
-aber ich kenne mich mit medizinischem Ninjutsu aus.
+Man sieht es mir nicht an, aber ich kenne
+mich mit medizinischem Ninjutsu aus.
 
 988
 01:12:29,227 --> 01:12:30,395
@@ -4868,7 +4878,8 @@ ins Felsendorf einschleust
 
 1094
 01:18:58,981 --> 01:19:01,732
-und die Richtigkeit dieser Informationen überprüfst.
+und die Richtigkeit dieser
+Informationen überprüfst.
 
 1095
 01:19:02,571 --> 01:19:05,073
@@ -5045,8 +5056,8 @@ Wie kannst du es wagen …!
 
 1132
 01:21:04,901 --> 01:21:10,156
-Außerdem habe ich bei der Beschaffung dieser
-Informationen schon einen Untergebenen verloren …
+Außerdem habe ich für diese Informationen
+schon einen Untergebenen verloren …
 
 1133
 01:21:10,198 --> 01:21:13,368
@@ -5386,7 +5397,8 @@ gegenseitig ausschaltet.
 
 1208
 01:27:51,266 --> 01:27:53,476
-Gleich nachdem du das Waisenhaus verlassen hattest,
+Gleich nachdem du das Waisenhaus
+verlassen hattest,
 
 1209
 01:27:53,518 --> 01:27:58,481
@@ -5395,8 +5407,8 @@ den wahren Grund für deinen Weggang.
 
 1210
 01:27:59,649 --> 01:28:04,404
-Dass du dich geopfert hast und der Ne beigetreten bist,
-um die Mittel für das Waisenhaus zu sichern.
+Dass du dich geopfert hast und der Ne
+beigetreten bist, um das Waisenhaus zu retten.
 
 1211
 01:28:05,456 --> 01:28:09,251
@@ -5846,7 +5858,8 @@ deine Belehrungen nicht.
 
 1308
 01:35:45,108 --> 01:35:47,527
-Ich brauche deine Fähigkeiten und Informationen.
+Ich brauche deine Fähigkeiten
+und Informationen.
 
 1309
 01:35:48,281 --> 01:35:52,644
@@ -5917,7 +5930,8 @@ Nein … Er hat eine Bedeutung.
 
 1323
 01:36:44,924 --> 01:36:47,551
-Bist du sicher, dass wir ihn nicht töten können?
+Bist du sicher,
+dass wir ihn nicht töten können?
 
 1324
 01:36:47,823 --> 01:36:49,324
@@ -6274,7 +6288,8 @@ Beenden wir diesen Kampf endlich.
 
 1405
 01:42:56,108 --> 01:42:58,652
-Dein Schicksal mag jetzt in meinen Händen liegen …
+Dein Schicksal mag jetzt
+in meinen Händen liegen …
 
 1406
 01:42:59,117 --> 01:43:01,994
@@ -6708,12 +6723,12 @@ und sie zu einem neuen Schicksal führen.
 1503
 01:50:41,977 --> 01:50:46,330
 Nach Belieben kann der Anwender die
-ursprüngliche Wirklichkeit in eine neue verwandeln.
+Wirklichkeit in eine neue verwandeln.
 
 1504
 01:50:47,121 --> 01:50:51,308
-Für den Feind steht ein besiegter Gegner
-wieder auf, also ist es ein furchterregendes Jutsu.
+Für den Feind steht ein besiegter Gegner wieder
+auf, also ist es ein furchterregendes Jutsu.
 
 1505
 01:50:52,437 --> 01:50:55,023
@@ -6761,8 +6776,8 @@ Ausweg eingebaut.
 
 1514
 01:51:24,844 --> 01:51:30,038
-Ursprünglich war es ein Jutsu, um Uchiha-Kameraden
-vor Arroganz und Nachlässigkeit zu retten.
+Ursprünglich sollte das Jutsu Uchiha-Kameraden
+vor Arroganz und Nachlässigkeit bewahren.
 
 1515
 01:51:30,684 --> 01:51:34,813
@@ -6771,8 +6786,8 @@ mit Jutsu leicht macht.
 
 1516
 01:51:35,271 --> 01:51:38,775
-Sobald man den ursprünglichen Ausgang akzeptiert
-und aufhört, vor ihm wegzulaufen,
+Sobald man den ursprünglichen Ausgang
+akzeptiert und aufhört, vor ihm wegzulaufen,
 
 1517
 01:51:38,775 --> 01:51:40,985
@@ -7112,7 +7127,7 @@ Nein …
 
 1591
 01:56:57,499 --> 01:57:01,806
-Ich wünschte nur, wir könnten das schnell beenden,
+Ich wünschte, wir könnten das schnell beenden,
 damit ich mal richtig ausschlafen kann.
 
 1592
@@ -7149,8 +7164,8 @@ vielleicht endlich nach Hause kommen.
 
 1599
 01:57:28,499 --> 01:57:31,210
-Ich beneide die, die
-ein Zuhause haben, in das sie zurückkehren können …
+Ich beneide die, die ein Zuhause haben,
+in das sie zurückkehren können …
 
 1600
 01:57:32,419 --> 01:57:35,297
@@ -7306,7 +7321,8 @@ die Wahrheit gesagt haben.
 
 1635
 02:00:08,949 --> 02:00:12,077
-Aber das war nicht alles, was ich herausgefunden habe.
+Aber das war nicht alles,
+was ich herausgefunden habe.
 
 1636
 02:00:14,335 --> 02:00:16,713
@@ -7333,8 +7349,8 @@ desto besser verstehe ich dich.
 
 1641
 02:00:37,063 --> 02:00:41,776
-Und desto mehr hasse ich das Blätterdorf
-dafür, dass es dir so viel Schmerz zugefügt hat!
+Und desto mehr hasse ich das Blätterdorf dafür,
+dass es dir so viel Schmerz zugefügt hat!
 
 1642
 02:00:42,026 --> 02:00:44,946
@@ -7456,7 +7472,7 @@ der Staatsstreich der Uchiha verhindern.
 
 1669
 02:03:50,256 --> 02:03:54,176
-Und wenn im Blätterdorf ein Bürgerkrieg ausbricht,
+Bricht im Blätterdorf ein Bürgerkrieg aus,
 werden andere Nationen sicher einfallen.
 
 1670
@@ -7631,8 +7647,8 @@ als entschlossen durchzugreifen.
 
 1707
 02:06:00,412 --> 02:06:04,249
-Ob es zum Krieg kommt oder nicht,
-in dem Moment, in dem der Staatsstreich geschieht,
+Ob es zum Krieg kommt oder nicht, in dem
+Moment, in dem der Staatsstreich geschieht,
 
 1708
 02:06:04,274 --> 02:06:07,361
@@ -7646,8 +7662,8 @@ kleinen Bruders.
 
 1710
 02:06:12,523 --> 02:06:16,610
-Allerdings gibt es eine Möglichkeit, vor dem Staatsstreich
-nur deinen kleinen Bruder zu verschonen.
+Aber es gibt eine Möglichkeit, vor dem
+Staatsstreich nur deinen Bruder zu retten.
 
 1711
 02:06:17,439 --> 02:06:18,774
@@ -7660,8 +7676,8 @@ die Wahrheit erfahren.
 
 1713
 02:06:22,032 --> 02:06:26,370
-Und wenn er mit ansieht, wie Shinobi des Blätterdorfs
-seinen ganzen Clan abschlachten,
+Und wenn er mit ansieht, wie Shinobi des
+Blätterdorfs seinen ganzen Clan abschlachten,
 
 1714
 02:06:26,412 --> 02:06:29,039
@@ -7684,7 +7700,8 @@ dass du eine Wahl triffst.
 
 1718
 02:06:43,429 --> 02:06:45,347
-Entweder du stellst dich auf die Seite der Uchiha,
+Entweder du stellst
+dich auf die Seite der Uchiha,
 
 1719
 02:06:45,347 --> 02:06:49,810
@@ -7693,7 +7710,8 @@ und stirbst mit deinem Clan …
 
 1720
 02:06:50,394 --> 02:06:52,229
-Oder du stellst dich auf die Seite des Blätterdorfs,
+Oder du stellst dich auf
+die Seite des Blätterdorfs,
 
 1721
 02:06:52,271 --> 02:06:54,982
@@ -7711,8 +7729,8 @@ Wie auch immer,
 
 1724
 02:07:00,716 --> 02:07:04,700
-die Dinge müssen unterdrückt werden, bevor ein Chaos
-entstehen kann, um das Dorf zu beschützen.
+die Dinge müssen unterdrückt werden, bevor
+Chaos ausbricht, um das Dorf zu beschützen.
 
 1725
 02:07:05,534 --> 02:07:08,495
@@ -7757,8 +7775,8 @@ Woher weißt du von mir?
 
 1734
 02:07:52,452 --> 02:07:55,872
-Du bist durch die extrem strengen
-Sicherheitsvorkehrungen des Blätterdorfs geschlüpft
+Du bist durch die strengen Sicherheits-
+maßnahmen des Blätterdorfs geschlüpft
 
 1735
 02:07:56,001 --> 02:07:58,671
@@ -7822,7 +7840,8 @@ Verstehe …
 
 1748
 02:08:50,704 --> 02:08:52,908
-Du hast dich also der anderen Seite angeschlossen?
+Du hast dich also der anderen
+Seite angeschlossen?
 
 1749
 02:08:54,476 --> 02:08:56,795
@@ -7863,8 +7882,8 @@ Schmerz in einem Augenblick vorbei.
 
 1758
 02:09:28,427 --> 02:09:32,473
-Auch wenn unsere Weltanschauungen sich unterscheiden,
-bin ich stolz auf dich.
+Auch wenn unsere Weltanschauungen
+sich unterscheiden, bin ich stolz auf dich.
 
 1759
 02:09:35,580 --> 02:09:38,291

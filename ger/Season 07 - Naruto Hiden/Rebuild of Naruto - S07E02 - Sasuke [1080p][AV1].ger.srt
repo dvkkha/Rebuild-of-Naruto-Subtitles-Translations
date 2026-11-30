@@ -85,7 +85,7 @@ Warte!
 
 21
 00:03:59,864 --> 00:04:02,909
-Ino? Shikamaru … Chōji?
+Ino? Shikamaru … Choji?
 
 22
 00:04:03,900 --> 00:04:04,985
@@ -218,7 +218,7 @@ Verdammt!
 
 53
 00:06:36,562 --> 00:06:37,605
-Chōji …
+Choji …
 
 54
 00:06:37,855 --> 00:06:39,774
@@ -700,7 +700,8 @@ die jetzt als Gaukler umherziehen.
 
 165
 00:15:34,745 --> 00:15:36,767
-Wir hatten gerade einen Auftritt in einem Kurort
+Wir hatten gerade
+einen Auftritt in einem Kurort
 
 166
 00:15:36,792 --> 00:15:38,711
@@ -1045,7 +1046,8 @@ Leute nach ihrem Aussehen
 
 244
 00:22:34,186 --> 00:22:36,128
-oder nach deinem Eindruck von ihnen zu beurteilen.
+oder nach deinem Eindruck
+von ihnen zu beurteilen.
 
 245
 00:22:38,247 --> 00:22:40,079
@@ -1410,7 +1412,8 @@ dass du Orochimaru kennst.
 
 327
 00:28:14,297 --> 00:28:15,892
-Ich erinnere mich nicht, es dir je erzählt zu haben.
+Ich erinnere mich nicht,
+es dir je erzählt zu haben.
 
 328
 00:28:19,760 --> 00:28:20,970
@@ -1465,7 +1468,8 @@ ein großes Maul hättest!
 
 340
 00:29:01,171 --> 00:29:03,485
-Das ist keine Entschuldigung dafür, so auszusehen wie …
+Das ist keine Entschuldigung dafür,
+so auszusehen wie …
 
 341
 00:29:03,593 --> 00:29:05,470
@@ -1853,8 +1857,8 @@ Sein Gegner …
 
 428
 00:34:58,928 --> 00:35:02,765
-Mit der Erkennungsmarke von Präsidentin Himeyuri
-von der Firma Himeyuri …
+Mit der Erkennungsmarke von Präsidentin
+Himeyuri von der Firma Himeyuri …
 
 429
 00:35:03,059 --> 00:35:06,131
@@ -1954,8 +1958,8 @@ ist nicht besser als der Täter.
 
 451
 00:36:34,218 --> 00:36:41,058
-Wenn du die Verliererin nur bemitleidest und nichts
-gegen die Dekadenz der Reichen tust …
+Wenn du die Verliererin nur bemitleidest und
+nichts gegen die Dekadenz der Reichen tust …
 
 452
 00:36:41,083 --> 00:36:44,461
@@ -2205,8 +2209,8 @@ Was ist?
 
 510
 00:41:40,260 --> 00:41:43,263
-Ich hätte nicht erwartet, dass du mich rettest …
-Sasuke.
+Ich hätte nicht erwartet,
+dass du mich rettest … Sasuke.
 
 511
 00:41:47,129 --> 00:41:48,172
@@ -2775,7 +2779,8 @@ dem Chinoike-Clan
 
 638
 00:49:14,242 --> 00:49:17,079
-und seiner einzigartigen Augenkraft aufnehmen konnte.
+und seiner einzigartigen
+Augenkraft aufnehmen konnte.
 
 639
 00:49:17,936 --> 00:49:21,620
@@ -3251,7 +3256,8 @@ Ob du mich wohl dazu bringen kannst?
 
 749
 00:59:06,543 --> 00:59:08,294
-<i>Taiton: Mōfū Daireppa (Schwere Sturmzerstörung)!</i>
+<i>Taiton: Mōfū Daireppa</i>
+<i>(Schwere Sturmzerstörung)!</i>
 
 750
 00:59:40,910 --> 00:59:42,495
@@ -3308,7 +3314,8 @@ Sieh genau hin.
 
 763
 01:03:30,940 --> 01:03:33,275
-Das ist der Beweis, dass hier Menschen gelebt haben.
+Das ist der Beweis,
+dass hier Menschen gelebt haben.
 
 764
 01:03:34,602 --> 01:03:36,687
@@ -3530,8 +3537,8 @@ Ist das zu glauben?!
 
 813
 01:08:01,878 --> 01:08:07,926
-Der einzigartige Fūshin hat gegen
-ein junges Mädchen in ihrem ersten Kampf verloren!
+Der einzigartige Fūshin hat gegen ein junges
+Mädchen in ihrem ersten Kampf verloren!
 
 814
 01:08:19,929 --> 01:08:21,555
@@ -3673,7 +3680,8 @@ meine Stärke zeigen.
 
 845
 01:10:11,578 --> 01:10:15,124
-Und trotzdem habe ich gegen so eine Göre verloren.
+Und trotzdem habe ich gegen
+so eine Göre verloren.
 
 846
 01:10:16,492 --> 01:10:18,119
@@ -4514,8 +4522,8 @@ Licht und Dunkelheit!
 
 1034
 01:24:05,880 --> 01:24:10,837
-Dein Clan wurde verbraucht und von den
-Wurzeln des Blätterdorfs als Nahrung aufgesaugt!
+Dein Clan wurde verbraucht und von den Wurzeln
+des Blätterdorfs als Nahrung aufgesaugt!
 
 1035
 01:24:11,285 --> 01:24:13,954
@@ -4535,8 +4543,8 @@ Ich habe einen Freund, der mich gerettet hat.
 
 1039
 01:24:22,375 --> 01:24:25,643
-Einen Freund, mit dem ich
-meinen Schmerz teilen kann, und er seinen mit mir.
+Einen Freund, mit dem ich meinen Schmerz
+teilen kann, und er seinen mit mir.
 
 1040
 01:24:27,646 --> 01:24:31,816
@@ -4626,8 +4634,8 @@ meiner Worte verstehen können.
 
 1060
 01:25:58,895 --> 01:26:02,482
-<i>Einen Freund, mit dem ich
-meinen Schmerz teilen kann, und er seinen mit mir.</i>
+<i>Einen Freund, mit dem ich meinen Schmerz</i>
+<i>teilen kann, und er seinen mit mir.</i>
 
 1061
 01:26:10,270 --> 01:26:13,189
@@ -4693,8 +4701,8 @@ ohne dich getan?
 
 1075
 01:27:46,334 --> 01:27:49,129
-Ich glaube, das ist alles
-deinem außergewöhnlichen Können zu verdanken, Sakura!
+Ich glaube, das ist alles deinem
+außergewöhnlichen Können zu verdanken, Sakura!
 
 1076
 01:27:51,210 --> 01:27:54,801
@@ -4716,7 +4724,7 @@ Ich dachte, er wäre dort.
 1080
 01:28:01,200 --> 01:28:04,776
 Aber sie baten die Shinobi aus dem Blätterdorf,
-ins Dampf-Reich zu kommen, um sie in Gewahrsam zu nehmen.
+ins Dampf-Reich zu kommen und sie festzunehmen.
 
 1081
 01:28:05,426 --> 01:28:08,471
@@ -4737,7 +4745,8 @@ Ich übernehme die volle Verantwortung.
 
 1085
 01:28:30,194 --> 01:28:33,906
-Also seid bitte nachsichtig mit den anderen beiden.
+Also seid bitte nachsichtig
+mit den anderen beiden.
 
 1086
 01:28:34,326 --> 01:28:37,469
@@ -5240,7 +5249,8 @@ hat er zu mir gesagt …
 
 1198
 01:35:49,559 --> 01:35:51,686
-<i>Das ist eine Reise, um für meine Sünden zu büßen.</i>
+<i>Das ist eine Reise,</i>
+<i>um für meine Sünden zu büßen.</i>
 
 1199
 01:35:52,612 --> 01:35:54,289
@@ -5273,7 +5283,8 @@ Wahrscheinlich von Kakashi.
 
 1206
 01:36:44,163 --> 01:36:46,874
-Das ist so unordentlich. Das ist Narutos Handschrift …
+Das ist so unordentlich.
+Das ist Narutos Handschrift …
 
 1207
 01:36:48,869 --> 01:36:49,978

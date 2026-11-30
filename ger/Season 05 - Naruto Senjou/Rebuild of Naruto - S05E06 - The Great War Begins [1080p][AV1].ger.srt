@@ -321,13 +321,13 @@ Gut!
 
 73
 00:05:06,306 --> 00:05:09,851
-Gib dich mit einem nicht zufrieden …
-Sonst wirst du nie fertig, ich sag’s dir ins Gesicht!
+Gib dich mit einem nicht zufrieden … Sonst
+wirst du nie fertig, ich sag’s dir ins Gesicht!
 
 74
 00:05:09,892 --> 00:05:12,687
-Der erste ist immer leicht … Der
-nächste ist der Schlüssel, und der ist nicht so seicht.
+Der erste ist immer leicht … Der nächste ist
+der Schlüssel, und der ist nicht so seicht.
 
 75
 00:05:12,941 --> 00:05:17,070
@@ -525,7 +525,8 @@ Hä?!
 
 118
 00:08:22,168 --> 00:08:23,586
-Das ist einer aus dem Dorf versteckt unter den Blättern!
+Das ist einer aus dem Dorf
+versteckt unter den Blättern!
 
 119
 00:08:23,725 --> 00:08:25,143
@@ -793,7 +794,8 @@ Wir, die Nachrichteneinheit, überwachen
 
 178
 00:11:26,602 --> 00:11:28,396
-die gesamte Kommunikation zwischen den Einheiten.
+die gesamte Kommunikation
+zwischen den Einheiten.
 
 179
 00:11:29,149 --> 00:11:32,987
@@ -960,7 +962,8 @@ wenn du bereit bist.
 
 215
 00:14:35,165 --> 00:14:37,480
-<i>Kuchiyose: Edo Tensei (Wiedergeburt aus schmutziger Erde)!</i>
+<i>Kuchiyose: Edo Tensei</i>
+<i>(Wiedergeburt aus schmutziger Erde)!</i>
 
 216
 00:14:57,058 --> 00:14:59,978
@@ -1186,8 +1189,8 @@ harte Zeiten.
 
 264
 00:19:52,588 --> 00:19:56,987
-Und nicht nur das, die einzigen Überlebenden sind Zetsu
-und Tobi, der mich ersetzt hat …
+Und nicht nur das, die einzigen Überlebenden
+sind Zetsu und Tobi, der mich ersetzt hat …
 
 265
 00:19:57,525 --> 00:20:00,611
@@ -1347,8 +1350,8 @@ Nun denn, zuerst …
 
 298
 00:21:50,017 --> 00:21:52,728
-– <i>Sen’ei Tajashu! (Viele versteckte Schattenschlangen)</i>
-– <i>Sen’ei Tajashu!</i>
+– Sen’ei Tajashu! (Viele Schattenschlangen)
+– Sen’ei Tajashu!
 
 299
 00:21:54,959 --> 00:21:56,456
@@ -1453,7 +1456,8 @@ aus dem Dampf-Reich
 
 322
 00:23:43,960 --> 00:23:45,545
-ins Gebiet des Dorfes versteckt unter den Blättern.
+ins Gebiet
+des Dorfes versteckt unter den Blättern.
 
 323
 00:23:46,383 --> 00:23:48,760
@@ -1534,8 +1538,8 @@ sie getäuscht hat,
 
 340
 00:24:56,650 --> 00:24:59,611
-steckte das Sanddorf hinter dem Plan,
-das Dorf versteckt unter den Blättern zu zerschlagen.
+steckte das Sanddorf hinter dem Plan, das Dorf
+versteckt unter den Blättern zu zerschlagen.
 
 341
 00:25:00,312 --> 00:25:03,418
@@ -1557,8 +1561,8 @@ Das weiß ich! Ich bin auch ein Shinobi!
 
 345
 00:25:18,108 --> 00:25:20,968
-Ich habe nicht vor, mich gegen das zu stellen,
-was unsere Nation und unser Dorf beschlossen haben …
+Ich stelle mich nicht gegen das, was unsere
+Nation und unser Dorf beschlossen haben …
 
 346
 00:25:22,270 --> 00:25:25,023
@@ -1572,7 +1576,7 @@ habt kein Recht …
 
 348
 00:25:29,219 --> 00:25:31,303
-Ein abtrünniger Ninja aus dem Dorf versteckt unter den Blättern
+Ein abtrünniger Ninja aus dem Blätterdorf
 hat Meister Killer Bee angegriffen
 
 349
@@ -1648,7 +1652,8 @@ Willst du kämpfen?
 
 365
 00:26:13,770 --> 00:26:17,158
-Klar! Ihr vom Sanddorf habt meinen Vater getötet!
+Klar! Ihr vom Sanddorf
+habt meinen Vater getötet!
 
 366
 00:26:17,284 --> 00:26:19,494
@@ -1708,8 +1713,8 @@ die Akatsuki jetzt.
 
 378
 00:27:11,293 --> 00:27:15,381
-Doch … ein einziger Shinobi aus
-dem Dorf versteckt unter den Blättern hat mich aufgehalten.
+Doch … ein einziger Shinobi
+aus dem Blätterdorf hat mich aufgehalten.
 
 379
 00:27:33,818 --> 00:27:37,656
@@ -2322,8 +2327,8 @@ Ittan, jetzt!
 
 517
 00:39:15,936 --> 00:39:19,482
-Das ist Kunst …
-Das Dorf versteckt unter den Blättern in Fetzen, hm.
+Das ist Kunst … Das Dorf versteckt
+unter den Blättern in Fetzen, hm.
 
 518
 00:39:19,607 --> 00:39:20,900
@@ -2590,7 +2595,8 @@ direkt auf mich zuschlagen,</i>
 
 580
 00:42:58,339 --> 00:43:00,550
-<i>hat aber in Wirklichkeit nach hinten geschnitten!</i>
+<i>hat aber in Wirklichkeit</i>
+<i>nach hinten geschnitten!</i>
 
 581
 00:43:01,565 --> 00:43:02,733
@@ -2691,8 +2697,8 @@ Er hat diesen Lehm im Bauch!
 
 603
 00:44:41,202 --> 00:44:44,682
-Ich habe mal gehört, dass Deidaras Explosionslehm
-gegen Raiton schwach ist.
+Ich habe mal gehört, dass Deidaras
+Explosionslehm gegen Raiton schwach ist.
 
 604
 00:44:44,893 --> 00:44:46,019
@@ -2717,7 +2723,8 @@ Kiri, konzentrier dich nur aufs Heilen!
 
 609
 00:45:03,793 --> 00:45:05,545
-<i>Kurohigi: Sanshōuo! (Schwarze Geheimtechnik: Salamander)</i>
+<i>Kurohigi: Sanshōuo!</i>
+<i>(Schwarze Geheimtechnik: Salamander)</i>
 
 610
 00:45:09,206 --> 00:45:10,207
@@ -2782,7 +2789,8 @@ an dieser Welt hängt,
 
 624
 00:45:59,757 --> 00:46:01,592
-kann ich ihn so oft wiederbeleben, wie ich will.
+kann ich ihn so oft wiederbeleben,
+wie ich will.
 
 625
 00:46:02,496 --> 00:46:04,665
@@ -2821,8 +2829,8 @@ wie Geschwister …
 
 633
 00:46:31,029 --> 00:46:33,766
-Und am Ende werdet ihr
-in einem Kampf auf Leben und Tod gegeneinander aufgehetzt.
+Und am Ende werdet ihr in einem Kampf
+auf Leben und Tod gegeneinander aufgehetzt.
 
 634
 00:46:33,791 --> 00:46:36,084
@@ -2910,7 +2918,8 @@ Hm!
 
 653
 00:47:48,740 --> 00:47:49,950
-<i>Kurohigi: Kiki Sanpatsu! (Dreifache Eiserne Jungfrau)</i>
+<i>Kurohigi: Kiki Sanpatsu!</i>
+<i>(Dreifache Eiserne Jungfrau)</i>
 
 654
 00:47:58,750 --> 00:47:59,751
@@ -3005,7 +3014,8 @@ lag in deiner Seele.
 
 675
 00:49:27,189 --> 00:49:28,857
-Du hast dich einst selbst in eine Puppe verwandelt
+Du hast dich einst
+selbst in eine Puppe verwandelt
 
 676
 00:49:28,882 --> 00:49:30,968
@@ -3244,7 +3254,8 @@ Madara, geh an die Front.
 
 729
 00:52:56,957 --> 00:52:59,725
-Ich verstecke mich und konzentriere mich auf das Jutsu.
+Ich verstecke mich und konzentriere
+mich auf das Jutsu.
 
 730
 00:53:02,512 --> 00:53:03,930
@@ -3273,8 +3284,8 @@ an unser Versteck herangekommen.</i>
 
 736
 00:53:18,862 --> 00:53:21,656
-<i>hat er geplant, dass sich die Vereinigte Shinobi-Streitmacht
-und wir gegenseitig vernichten.</i>
+<i>hat er geplant, dass sich die Vereinigte</i>
+<i>Streitmacht und wir gegenseitig vernichten.</i>
 
 737
 00:53:21,781 --> 00:53:23,241
@@ -3336,7 +3347,8 @@ Und noch etwas Entscheidendes …
 
 750
 00:54:15,543 --> 00:54:18,338
-Dieses Jutsu braucht einen lebenden menschlichen Körper.
+Dieses Jutsu braucht
+einen lebenden menschlichen Körper.
 
 751
 00:54:19,037 --> 00:54:21,915
@@ -3501,8 +3513,8 @@ nicht im Jenseits ist …
 
 787
 00:56:44,880 --> 00:56:49,906
-Das heißt, wenn die Seele woanders versiegelt wurde,
-kann man sie nicht wiederbeleben.
+Das heißt, wenn die Seele woanders versiegelt
+wurde, kann man sie nicht wiederbeleben.
 
 788
 00:56:52,033 --> 00:56:53,410
@@ -3510,8 +3522,8 @@ Früher
 
 789
 00:56:53,789 --> 00:56:56,912
-hat Meister Orochimaru versucht, den Vierten Hokage
-zurückzuholen, und ist gescheitert.
+hat Meister Orochimaru versucht, den Vierten
+Hokage zurückzuholen, und ist gescheitert.
 
 790
 00:56:57,664 --> 00:57:00,367
@@ -3566,7 +3578,8 @@ Im Grunde ist es nur Grabräuberei.
 
 801
 00:57:52,954 --> 00:57:55,248
-Verwesende Leichen sind schwer zu identifizieren …
+Verwesende Leichen sind
+schwer zu identifizieren …
 
 802
 00:57:55,993 --> 00:57:58,120
@@ -3611,7 +3624,8 @@ an die Welt!
 
 811
 00:58:45,939 --> 00:58:47,815
-Mit diesem Zettel steuere ich seine Persönlichkeit.
+Mit diesem Zettel steuere
+ich seine Persönlichkeit.
 
 812
 00:58:49,526 --> 00:58:51,819
@@ -3619,13 +3633,13 @@ Und sobald ich ihm seine Befehle gebe …
 
 813
 00:58:51,861 --> 00:58:55,365
-werden diesem verwesenden Mann alle Fähigkeiten,
-die er im Leben hatte, zurückgegeben.
+werden diesem verwesenden Mann alle Fähigkeiten
+zurückgegeben, die er im Leben hatte.
 
 814
 00:58:55,406 --> 00:58:58,952
-Und er wird zu meiner Puppe, die
-meinen Befehlen gehorcht und nicht sterben kann.
+Und er wird zu meiner Puppe, die meinen
+Befehlen gehorcht und nicht sterben kann.
 
 815
 00:59:00,078 --> 00:59:03,706
@@ -3849,8 +3863,8 @@ Natürlich.
 
 865
 01:01:42,448 --> 01:01:46,828
-Dann kannst du, schwarzer Zetsu, mit
-den Vorbereitungen für diese andere Sache beginnen.
+Dann kannst du, schwarzer Zetsu, mit den
+Vorbereitungen für diese andere Sache beginnen.
 
 866
 01:01:47,370 --> 01:01:48,913
@@ -4105,7 +4119,8 @@ Meister Zabuza?
 
 923
 01:05:48,778 --> 01:05:51,739
-Sieht aus, als hätten wir ein Jutsu verschwendet, Haku.
+Sieht aus,
+als hätten wir ein Jutsu verschwendet, Haku.
 
 924
 01:05:52,865 --> 01:05:56,827
@@ -4175,7 +4190,8 @@ Was? Das sind doch nur Kinder.
 
 939
 01:07:04,186 --> 01:07:07,815
-Wir können nicht sterben. Also greifen wir einfach an.
+Wir können nicht sterben.
+Also greifen wir einfach an.
 
 940
 01:07:08,524 --> 01:07:11,569
@@ -4240,7 +4256,8 @@ war ich am selben Ort wie Haku.
 
 954
 01:08:00,541 --> 01:08:03,878
-Das hier scheint weder Himmel noch Hölle zu sein.
+Das hier scheint weder
+Himmel noch Hölle zu sein.
 
 955
 01:08:05,372 --> 01:08:07,208
@@ -4264,7 +4281,8 @@ Zabuza … Haku …
 
 960
 01:08:19,073 --> 01:08:23,869
-Oh … Du bist erwachsen geworden, Kakashis Kunoichi.
+Oh … Du bist erwachsen geworden,
+Kakashis Kunoichi.
 
 961
 01:08:24,101 --> 01:08:26,229
@@ -4333,7 +4351,8 @@ seinen Weg des Ninja gefunden.
 
 976
 01:09:21,373 --> 01:09:24,250
-Und er hat an euren Gräbern einen Schwur geleistet
+Und er hat an euren Gräbern
+einen Schwur geleistet
 
 977
 01:09:24,702 --> 01:09:28,455
@@ -4346,7 +4365,8 @@ Dann wird er noch stärker.
 
 979
 01:09:33,967 --> 01:09:36,379
-Konntet ihr ein bisschen in Erinnerungen schwelgen?
+Konntet ihr ein bisschen
+in Erinnerungen schwelgen?
 
 980
 01:09:37,128 --> 01:09:38,921
@@ -4452,7 +4472,8 @@ nicht nur nicht beschützen,
 
 1004
 01:11:07,596 --> 01:11:11,141
-ich kann ihm jetzt nicht einmal als Werkzeug dienen.
+ich kann ihm jetzt nicht einmal
+als Werkzeug dienen.
 
 1005
 01:11:11,892 --> 01:11:14,812
@@ -4528,8 +4549,8 @@ Da kommen sie!
 
 1022
 01:12:23,693 --> 01:12:26,442
-Kapitän Kakashi!
-Der Shinobi aus dem Dorf versteckt unter den Felsen …
+Kapitän Kakashi! Der Shinobi aus dem
+Dorf versteckt unter den Felsen …
 
 1023
 01:12:26,766 --> 01:12:29,261
@@ -5064,8 +5085,8 @@ Jawohl!
 
 1143
 01:19:29,055 --> 01:19:32,267
-Sobald du Zabuza wahrnimmst,
-führst du mich, da ich unter dem Kagemane stehe,
+Sobald du Zabuza wahrnimmst, führst du mich,
+da ich unter dem Kagemane stehe,
 
 1144
 01:19:32,309 --> 01:19:35,061
@@ -5116,8 +5137,8 @@ und fesselst ihn!
 
 1154
 01:19:56,958 --> 01:20:02,214
-Dann, Maki, machst du Zabuza mit deinem
-Nunoshibari no Jutsu (Stofffessel-Jutsu) völlig bewegungsunfähig!
+Dann, Maki, fesselst du Zabuza mit deinem
+Nunoshibari no Jutsu (Stofffessel)!
 
 1155
 01:20:02,380 --> 01:20:03,381
@@ -5436,7 +5457,8 @@ Ensui! Fessel ihn!
 
 1228
 01:25:34,838 --> 01:25:37,173
-<i>Die Art, wie ihr gestorben seid, und eure Tränen …</i>
+<i>Die Art, wie ihr gestorben seid,</i>
+<i>und eure Tränen …</i>
 
 1229
 01:25:46,558 --> 01:25:49,102
@@ -5588,7 +5610,8 @@ Sie saugen also Chakra auf …
 
 1262
 01:28:19,460 --> 01:28:21,963
-<i>Jūkenhō Ichigekishin! (Sanfte Faust: Körpertreffer)</i>
+<i>Jūkenhō Ichigekishin!</i>
+<i>(Sanfte Faust: Körpertreffer)</i>
 
 1263
 01:28:33,391 --> 01:28:35,685
@@ -5815,7 +5838,8 @@ fünften Generation fortbestanden.
 
 1314
 01:32:16,239 --> 01:32:19,742
-Es fühlt sich seltsam an, in der Zukunft zu sein.
+Es fühlt sich seltsam an,
+in der Zukunft zu sein.
 
 1315
 01:32:19,784 --> 01:32:22,119
@@ -5846,7 +5870,8 @@ der uns wiederbelebt hat …
 
 1321
 01:32:40,676 --> 01:32:44,472
-Der Zweite Hokage war zu meiner Zeit schon lange tot.
+Der Zweite Hokage war
+zu meiner Zeit schon lange tot.
 
 1322
 01:32:45,226 --> 01:32:48,896

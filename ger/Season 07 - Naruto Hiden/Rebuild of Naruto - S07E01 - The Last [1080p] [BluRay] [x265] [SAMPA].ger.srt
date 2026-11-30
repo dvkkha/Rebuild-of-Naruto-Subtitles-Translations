@@ -91,7 +91,8 @@ Bist du blöd?
 
 21
 00:02:41,995 --> 00:02:44,487
-Passt auf! Kage Bunshin no Jutsu (Schattendoppelgänger)!
+Passt auf! Kage Bunshin no Jutsu
+(Schattendoppelgänger)!
 
 22
 00:02:49,920 --> 00:02:51,502
@@ -219,7 +220,8 @@ Tag auf der Erde verbringen wollt.
 
 51
 00:04:46,119 --> 00:04:49,987
-<i>Ich kenne weder meinen Vater … noch meine Mutter …</i>
+<i>Ich kenne weder meinen Vater …</i>
+<i>noch meine Mutter …</i>
 
 52
 00:04:50,749 --> 00:04:52,410
@@ -857,12 +859,12 @@ Na ja …
 
 201
 00:14:00,631 --> 00:14:02,292
-– Ein junges Mädchen kann man nicht allein nach Hause gehen lassen.
+– Ein Mädchen lässt man nicht allein heimgehen.
 – Bitte schön … Gyoza!
 
 202
 00:14:02,342 --> 00:14:03,332
-– Ein junges Mädchen kann man nicht allein nach Hause gehen lassen.
+– Ein Mädchen lässt man nicht allein heimgehen.
 – Danke!
 
 203
@@ -1071,7 +1073,8 @@ Wer bist du?
 
 252
 00:17:51,862 --> 00:17:55,355
-Ich bin Toneri. Ich bin gekommen, um dich zu holen …
+Ich bin Toneri. Ich bin gekommen,
+um dich zu holen …
 
 253
 00:17:56,325 --> 00:17:57,440
@@ -1089,7 +1092,8 @@ Was machst du mit Hinata?!
 
 256
 00:18:24,729 --> 00:18:26,345
-Tajū Kage Bunshin no Jutsu (Vielfacher Schattendoppelgänger)!
+Tajū Kage Bunshin no Jutsu
+(Vielfacher Schattendoppelgänger)!
 
 257
 00:18:37,908 --> 00:18:38,898
@@ -1553,8 +1557,8 @@ NINJA-AKADEMIE
 
 365
 00:27:36,738 --> 00:27:39,651
-<i>Ich habe immer geweint</i>
-<i>und aufgegeben, bevor ich es überhaupt versucht habe.</i>
+<i>Ich habe immer geweint und aufgegeben,</i>
+<i>bevor ich es überhaupt versucht habe.</i>
 
 366
 00:27:40,242 --> 00:27:42,483
@@ -1562,8 +1566,8 @@ NINJA-AKADEMIE
 
 367
 00:27:43,912 --> 00:27:47,655
-<i>Aber du hast mir geholfen, meinen Weg</i>
-<i>zu finden und den richtigen Pfad zu gehen, Naruto.</i>
+<i>Aber du hast mir geholfen, meinen Weg zu finden</i>
+<i>und den richtigen Pfad zu gehen, Naruto.</i>
 
 368
 00:27:49,251 --> 00:27:50,958
@@ -1755,7 +1759,8 @@ NARUTO UZUMAKI
 
 413
 00:30:11,351 --> 00:30:13,809
-<i>ist was völlig anderes, als einen Menschen zu lieben.</i>
+<i>ist was völlig anderes,</i>
+<i>als einen Menschen zu lieben.</i>
 
 414
 00:30:13,937 --> 00:30:15,894
@@ -2434,7 +2439,8 @@ Das hast du die ganze Zeit nicht vergessen?
 
 576
 00:40:59,082 --> 00:41:02,450
-Ehrlich gesagt … ist es mir … gerade erst wieder eingefallen …
+Ehrlich gesagt … ist es mir …
+gerade erst wieder eingefallen …
 
 577
 00:41:24,315 --> 00:41:25,305
@@ -2896,7 +2902,8 @@ Bitte bewahren Sie Ruhe!
 
 684
 00:52:33,275 --> 00:52:35,016
-Suiton: Suiryūdan no Jutsu (Wasserdrachengeschoss)!
+Suiton: Suiryūdan no Jutsu
+(Wasserdrachengeschoss)!
 
 685
 00:52:36,070 --> 00:52:37,856
@@ -3934,8 +3941,8 @@ Du bist so dumm.
 
 920
 01:10:13,501 --> 01:10:16,163
-Es ist doch offensichtlich, dass sie einen Grund
-hatte, den sie nicht verraten konnte.
+Es ist doch offensichtlich, dass sie einen
+Grund hatte, den sie nicht verraten konnte.
 
 921
 01:10:18,131 --> 01:10:20,919
@@ -4051,7 +4058,8 @@ Ich werde dafür sorgen …
 
 947
 01:12:45,319 --> 01:12:48,653
-<i>Dieser riesige Idiot hat es endlich verstanden …</i>
+<i>Dieser riesige Idiot</i>
+<i>hat es endlich verstanden …</i>
 
 948
 01:12:49,657 --> 01:12:55,653
@@ -4496,7 +4504,8 @@ Was?
 
 1052
 01:22:03,836 --> 01:22:06,294
-Hakke Sōjishi Hōgeki (Acht Trigramme: Zwillingslöwen-Wogenstoß)!
+Hakke Sōjishi Hōgeki (Acht Trigramme:
+Zwillingslöwen-Wogenstoß)!
 
 1053
 01:22:20,894 --> 01:22:22,430
@@ -4835,7 +4844,8 @@ Das ist Toneri!
 
 1132
 01:29:33,994 --> 01:29:35,405
-Ginrin Tensei Baku (Silberrad-Wiedergeburtsexplosion)!
+Ginrin Tensei Baku
+(Silberrad-Wiedergeburtsexplosion)!
 
 1133
 01:29:56,391 --> 01:29:56,846
@@ -5032,7 +5042,8 @@ die Erde als auch dich!
 
 1178
 01:33:00,450 --> 01:33:03,533
-Ich lasse nicht zu, dass die Erde zerstört wird!
+Ich lasse nicht zu,
+dass die Erde zerstört wird!
 
 1179
 01:33:14,172 --> 01:33:15,458
@@ -5040,7 +5051,8 @@ Rasenrangan (Rasen-Raserei)!
 
 1180
 01:33:34,109 --> 01:33:35,895
-Kinrin Tensei Baku (Goldrad-Wiedergeburtsexplosion)!
+Kinrin Tensei Baku
+(Goldrad-Wiedergeburtsexplosion)!
 
 1181
 01:33:38,363 --> 01:33:39,398
@@ -5298,11 +5310,13 @@ Was?!
 
 1243
 01:39:05,481 --> 01:39:08,564
-Sein Jutsu hat die Energie der Sonne aufgenommen …
+Sein Jutsu hat die Energie
+der Sonne aufgenommen …
 
 1244
 01:39:08,734 --> 01:39:10,941
-und jetzt hat er die Grenzen seines Chakras überschritten.
+und jetzt hat er die Grenzen
+seines Chakras überschritten.
 
 1245
 01:39:20,413 --> 01:39:21,448
@@ -5474,7 +5488,8 @@ Ach, der …
 
 1284
 01:41:44,390 --> 01:41:47,303
-Meine verstorbene Mutter hat ihn für mich gemacht.
+Meine verstorbene Mutter
+hat ihn für mich gemacht.
 
 1285
 01:41:47,518 --> 01:41:48,599

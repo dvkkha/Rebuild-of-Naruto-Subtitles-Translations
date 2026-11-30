@@ -74,7 +74,8 @@ Das Kinjutsu ist in dem Mädchen?
 
 18
 00:03:24,787 --> 00:03:26,331
-Freunde aus dem Dorf versteckt unter den Blättern …
+Freunde aus dem Dorf
+versteckt unter den Blättern …
 
 19
 00:03:26,784 --> 00:03:29,559
@@ -134,8 +135,8 @@ Lady Hotaru.
 
 32
 00:04:25,473 --> 00:04:29,185
-Freunde aus dem Dorf versteckt unter den Blättern …
-Herr Utakata …
+Freunde aus dem Dorf versteckt unter
+den Blättern … Herr Utakata …
 
 33
 00:04:29,310 --> 00:04:32,313
@@ -447,7 +448,8 @@ Das kann nicht dein Ernst sein!
 
 101
 00:09:01,407 --> 00:09:03,409
-Freunde aus dem Dorf versteckt unter den Blättern …
+Freunde aus dem Dorf
+versteckt unter den Blättern …
 
 102
 00:09:03,543 --> 00:09:06,754
@@ -701,8 +703,8 @@ war der erste Schüler meines Großvaters.
 
 160
 00:12:48,476 --> 00:12:53,230
-Ich habe gehört, er war brillant
-und hatte außergewöhnliche Ninjutsu-Fähigkeiten.
+Ich habe gehört, er war brillant und hatte
+außergewöhnliche Ninjutsu-Fähigkeiten.
 
 161
 00:12:53,981 --> 00:12:59,904
@@ -777,7 +779,8 @@ Eigentlich … Hotaru …
 
 177
 00:13:56,101 --> 00:13:59,271
-stecke ich in einer ähnlichen Zwickmühle wie du.
+stecke ich in einer ähnlichen
+Zwickmühle wie du.
 
 178
 00:13:59,713 --> 00:14:00,840
@@ -888,7 +891,8 @@ das Kinjutsu behalten
 
 202
 00:15:58,985 --> 00:16:01,446
-und das Mädchen im Blätterdorf beschützen wollen.
+und das Mädchen im Blätterdorf
+beschützen wollen.
 
 203
 00:16:03,156 --> 00:16:05,691
@@ -920,7 +924,8 @@ Hier hilft nur die Methode
 
 209
 00:16:23,392 --> 00:16:25,352
-<i>Tajū Kage Bunshin no Jutsu! (Vielfache Schattendoppelgänger)</i>
+<i>Tajū Kage Bunshin no Jutsu!</i>
+<i>(Vielfache Schattendoppelgänger)</i>
 
 210
 00:16:30,906 --> 00:16:31,949
@@ -1045,8 +1050,8 @@ Weißt du irgendwas?
 
 237
 00:18:31,110 --> 00:18:34,321
-Wenn du was rausfindest, sag es mir,
-Naruto aus dem Dorf versteckt unter den Blättern!
+Wenn du was rausfindest, sag es mir, Naruto
+aus dem Dorf versteckt unter den Blättern!
 
 238
 00:18:40,911 --> 00:18:42,496
@@ -1204,7 +1209,8 @@ Ich verstehe, dass Sie überrascht sind.
 
 274
 00:21:07,224 --> 00:21:10,394
-Ich bin gekommen, nachdem ich Narutos Geschichte gehört habe.
+Ich bin gekommen,
+nachdem ich Narutos Geschichte gehört habe.
 
 275
 00:21:11,228 --> 00:21:12,229
@@ -1256,7 +1262,8 @@ Herr Shiranami?
 
 286
 00:21:52,436 --> 00:21:54,521
-Mir wurde gesagt, Tonbei lebt und es geht ihm gut …
+Mir wurde gesagt,
+Tonbei lebt und es geht ihm gut …
 
 287
 00:21:55,391 --> 00:21:56,850
@@ -1406,7 +1413,8 @@ Ich muss ihm Bescheid geben.
 
 319
 00:23:44,714 --> 00:23:47,801
-<i>Wenigstens eine kurze Nachricht an Herrn Utakata …</i>
+<i>Wenigstens eine kurze</i>
+<i>Nachricht an Herrn Utakata …</i>
 
 320
 00:23:55,691 --> 00:23:56,692
@@ -1719,7 +1727,8 @@ in Wirklichkeit von mir getötet wurde!
 
 392
 00:28:27,789 --> 00:28:30,041
-Ich habe meinen Alten getötet, nachdem ich versucht hatte,
+Ich habe meinen Alten getötet,
+nachdem ich versucht hatte,
 
 393
 00:28:30,083 --> 00:28:32,210
@@ -1865,7 +1874,8 @@ Jawohl.
 
 425
 00:30:31,879 --> 00:30:33,714
-<i>Ninpō: Chōjū Giga! (Überdimensionale Tierbilder)</i>
+<i>Ninpō: Chōjū Giga!</i>
+<i>(Überdimensionale Tierbilder)</i>
 
 426
 00:30:34,958 --> 00:30:37,919
@@ -1938,7 +1948,8 @@ Schriftrolle aufzuspüren!</i>
 
 442
 00:31:23,948 --> 00:31:26,450
-<i>Wer hat gesagt, dass du sie zurückbringen sollst?!</i>
+<i>Wer hat gesagt,</i>
+<i>dass du sie zurückbringen sollst?!</i>
 
 443
 00:31:26,885 --> 00:31:30,680
@@ -2028,8 +2039,8 @@ nicht viel von Hotaru gehalten.
 
 463
 00:32:46,756 --> 00:32:51,511
-Es ist ziemlich offensichtlich, dass das Kinjutsu
-in diesem Dorf gemieden wurde.
+Es ist ziemlich offensichtlich, dass das
+Kinjutsu in diesem Dorf gemieden wurde.
 
 464
 00:32:52,345 --> 00:32:52,959
@@ -2442,7 +2453,8 @@ der dieses Jutsu gemeistert hat.
 
 558
 00:39:52,848 --> 00:39:54,725
-Was für ein glücklicher Zufall, nicht wahr, Hotaru?
+Was für ein glücklicher Zufall,
+nicht wahr, Hotaru?
 
 559
 00:39:54,850 --> 00:39:57,728
@@ -2729,8 +2741,8 @@ Ich war noch nie ernster.
 
 624
 00:45:06,829 --> 00:45:10,457
-Jetzt, wo ich so weit gekommen bin,
-kann ich es mit den fünf großen Nationen aufnehmen.
+Jetzt, wo ich so weit gekommen bin, kann
+ich es mit den fünf großen Nationen aufnehmen.
 
 625
 00:45:10,749 --> 00:45:12,126
@@ -2825,8 +2837,8 @@ dem sein Dorf egal ist!
 
 645
 00:46:20,903 --> 00:46:27,217
-Ich merke doch, dass wir uns ähneln, du und ich.
-Wir haben denselben Geruch!
+Ich merke doch, dass wir uns ähneln,
+du und ich. Wir haben denselben Geruch!
 
 646
 00:46:29,052 --> 00:46:30,804
@@ -2860,7 +2872,8 @@ und helfe, ihm wieder zu Ruhm zu verhelfen.
 
 653
 00:46:52,292 --> 00:46:54,377
-Ich würde sagen, ich bin ein ziemlich bewundernswerter Mensch!
+Ich würde sagen, ich bin
+ein ziemlich bewundernswerter Mensch!
 
 654
 00:46:54,577 --> 00:46:55,662
@@ -2914,7 +2927,8 @@ Halt die Klappe!
 
 666
 00:47:46,196 --> 00:47:50,409
-Schade. Du kannst dich mir nicht mehr widersetzen.
+Schade. Du kannst dich
+mir nicht mehr widersetzen.
 
 667
 00:47:50,957 --> 00:47:52,375
@@ -3022,7 +3036,8 @@ Tsuchigumo-Dorf im Nu verschwindet.
 
 691
 00:50:25,831 --> 00:50:29,687
-Hm … Du hast immer noch den Willen, dich zu wehren.
+Hm … Du hast immer noch den Willen,
+dich zu wehren.
 
 692
 00:50:33,572 --> 00:50:34,865
@@ -3190,7 +3205,8 @@ Das lasse ich nicht zu!
 
 730
 00:54:15,835 --> 00:54:17,504
-<i>Tajū Kage Bunshin no Jutsu! (Vielfache Schattendoppelgänger)</i>
+<i>Tajū Kage Bunshin no Jutsu!</i>
+<i>(Vielfache Schattendoppelgänger)</i>
 
 731
 00:54:19,631 --> 00:54:20,799
@@ -3698,7 +3714,8 @@ ohne zu zögern opfern.
 
 849
 01:03:00,176 --> 01:03:01,719
-Und sagen, das sei es, was ein Ninja tun würde …
+Und sagen, das sei es,
+was ein Ninja tun würde …
 
 850
 01:03:02,442 --> 01:03:04,068
@@ -3786,8 +3803,8 @@ Sie sind tief in ihrem Herzen!
 
 869
 01:03:56,082 --> 01:03:59,794
-Selbst jetzt sehnt sie sich nach ihrem Gefährten,
-nach ihrem Meister …
+Selbst jetzt sehnt sie sich nach ihrem
+Gefährten, nach ihrem Meister …
 
 870
 01:04:00,040 --> 01:04:02,042
@@ -3819,8 +3836,8 @@ Danke …
 
 877
 01:04:21,490 --> 01:04:24,868
-Das sieht übel aus … Ich sollte mich zurückziehen,
-bevor das Gefäß explodiert!
+Das sieht übel aus … Ich sollte
+mich zurückziehen, bevor das Gefäß explodiert!
 
 878
 01:04:33,304 --> 01:04:34,044
@@ -4111,8 +4128,8 @@ Es scheint verschwunden zu sein.
 
 946
 01:10:45,040 --> 01:10:48,905
-Verschwunden? Aber Hotaru ist in Sicherheit, oder?
-Gott sei Dank.
+Verschwunden? Aber Hotaru ist
+in Sicherheit, oder? Gott sei Dank.
 
 947
 01:10:48,930 --> 01:10:49,931
@@ -4129,7 +4146,7 @@ dem Tsuchigumo-Clan
 
 950
 01:11:07,930 --> 01:11:10,849
-und dem Dorf versteckt unter den Blättern vereinbart wurde,
+und dem Blätterdorf vereinbart wurde,
 ist erfolgreich abgeschlossen.
 
 951
@@ -4222,7 +4239,8 @@ auch den notgeilen Eremiten!
 
 971
 01:12:33,512 --> 01:12:36,515
-Hier habe ich Sie zum ersten Mal getroffen, Meister.
+Hier habe ich Sie zum ersten
+Mal getroffen, Meister.
 
 972
 01:12:40,174 --> 01:12:43,511
@@ -4405,8 +4423,8 @@ besteht die Möglichkeit,
 
 1013
 01:20:59,479 --> 01:21:02,065
-dass du seinen Wunsch erfüllst
-und das Dorf versteckt unter den Blättern beschützt.
+dass du seinen Wunsch erfüllst und das
+Dorf versteckt unter den Blättern beschützt.
 
 1014
 01:21:02,987 --> 01:21:06,073
@@ -4448,7 +4466,8 @@ in Itachis Fußstapfen
 
 1022
 01:21:33,145 --> 01:21:35,314
-das Dorf versteckt unter den Blättern zu beschützen.
+das Dorf versteckt unter
+den Blättern zu beschützen.
 
 1023
 01:21:35,974 --> 01:21:39,769
@@ -4457,8 +4476,8 @@ niemals verzeihen.
 
 1024
 01:21:40,186 --> 01:21:43,523
-Und ich glaube, dass alle im
-Dorf versteckt unter den Blättern, die den Frieden genießen,
+Und ich glaube, dass alle im Dorf versteckt
+unter den Blättern, die den Frieden genießen,
 
 1025
 01:21:43,565 --> 01:21:45,942
@@ -4541,8 +4560,8 @@ und seinen Tod besiegelt haben!
 
 1042
 01:22:39,537 --> 01:22:42,415
-Und der Rest des Dorfes versteckt unter den Blättern,
-der sich dem Senju-Clan unterwirft!
+Und der Rest des Dorfes versteckt unter den
+Blättern, der sich dem Senju-Clan unterwirft!
 
 1043
 01:22:42,734 --> 01:22:44,694

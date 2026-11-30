@@ -280,8 +280,8 @@ jedes Landes
 
 64
 00:05:19,852 --> 00:05:23,648
-braucht es Vorbereitungszeit, um die Einladungen
-zur Endrunde fertigzumachen …
+braucht es Vorbereitungszeit, um die
+Einladungen zur Endrunde fertigzumachen …
 
 65
 00:05:23,781 --> 00:05:29,245
@@ -314,12 +314,13 @@ braucht ihr Zeit.
 
 71
 00:05:41,591 --> 00:05:44,570
-Zeit, um zu analysieren, was ihr in der Vorrunde
-über eure Gegner erfahren habt …
+Zeit, um zu analysieren, was ihr in der
+Vorrunde über eure Gegner erfahren habt …
 
 72
 00:05:44,594 --> 00:05:47,096
-und Zeit, um über eure eigene Leistung nachzudenken.
+und Zeit, um über eure
+eigene Leistung nachzudenken.
 
 73
 00:05:47,402 --> 00:05:50,071
@@ -409,7 +410,8 @@ Ich muss es dir lassen, Kakashi …
 
 92
 00:07:24,068 --> 00:07:26,612
-Meinen Angriff aus deinem toten Winkel abzufangen …
+Meinen Angriff aus deinem
+toten Winkel abzufangen …
 
 93
 00:07:27,488 --> 00:07:32,660
@@ -539,7 +541,8 @@ Die Umstände sprechen für mich …
 
 122
 00:09:52,842 --> 00:09:54,093
-<i>Das ist Shikon no Jutsu (Jutsu der toten Seele),</i>
+<i>Das ist Shikon no Jutsu</i>
+<i>(Jutsu der toten Seele),</i>
 
 123
 00:09:54,176 --> 00:09:57,096
@@ -552,8 +555,8 @@ wiederbelebt, indem man ihr Herz steuert.</i>
 
 125
 00:10:01,851 --> 00:10:06,022
-<i>Er hat sogar seinen eigenen Herzschlag angehalten
-und jede Spur seines Geruchs beseitigt …</i>
+<i>Er hat sogar seinen Herzschlag angehalten</i>
+<i>und jede Spur seines Geruchs beseitigt …</i>
 
 126
 00:10:06,188 --> 00:10:10,901
@@ -797,8 +800,8 @@ Chunin werden?
 
 180
 00:13:00,184 --> 00:13:04,647
-Richtig, aber umgekehrt besteht auch die Möglichkeit,
-dass keiner von euch es wird.
+Richtig, aber umgekehrt besteht auch die
+Möglichkeit, dass keiner von euch es wird.
 
 181
 00:13:05,075 --> 00:13:07,828
@@ -827,8 +830,8 @@ Wir vertagen uns bis nächsten Monat.
 
 187
 00:13:25,121 --> 00:13:29,177
-<i>Mein zweiter Kampf ist also gegen den Augenbrauenlosen
-aus dem Sanddorf oder gegen Sasuke?</i>
+<i>Mein zweiter Kampf ist also gegen den</i>
+<i>Augenbrauenlosen aus dem Sanddorf oder Sasuke?</i>
 
 188
 00:13:29,517 --> 00:13:31,852
@@ -968,7 +971,8 @@ Du musst es nicht aussprechen.
 
 219
 00:15:25,108 --> 00:15:27,273
-Na ja, ich dachte mir schon, dass das passiert, also …
+Na ja, ich dachte mir schon,
+dass das passiert, also …
 
 220
 00:15:27,675 --> 00:15:30,594
@@ -977,7 +981,8 @@ der dein Training übernimmt.
 
 221
 00:15:30,847 --> 00:15:34,183
-Warum?! Ich will, dass Sie das machen, Kakashi-sensei!
+Warum?! Ich will,
+dass Sie das machen, Kakashi-sensei!
 
 222
 00:15:34,516 --> 00:15:36,602
@@ -1089,12 +1094,12 @@ Ganz meinerseits.
 
 248
 00:16:39,338 --> 00:16:42,943
-Hätte Kakashi mich nicht gebeten, würde ich
-meine Zeit nicht damit verschwenden, so einen wie dich zu unterrichten.
+Hätte Kakashi nicht gefragt, würde ich meine
+Zeit nicht mit so einem wie dir verschwenden.
 
 249
 00:16:43,137 --> 00:16:44,114
-Dann lassen Sie's.
+Dann lassen Sie’s.
 
 250
 00:16:44,165 --> 00:16:45,625
@@ -1275,7 +1280,7 @@ dann werden nicht nur du,
 290
 00:19:15,195 --> 00:19:18,532
 sondern auch Ino und Shikamaru
-zurück an die Academy geschickt.
+zurück an die Akademie geschickt.
 
 291
 00:19:18,631 --> 00:19:20,841
@@ -1467,7 +1472,7 @@ als Sakura und Sasuke …
 332
 00:21:46,622 --> 00:21:49,791
 … und schaffst mit Mühe
-höchstens einen Doppelgänger.
+höchstens zwei Doppelgänger.
 
 333
 00:21:51,014 --> 00:21:51,681
@@ -1718,11 +1723,12 @@ einer konstanten Menge
 
 389
 00:24:50,989 --> 00:24:52,991
-Chakra für Jutsu und dergleichen zu kontrollieren.
+Chakra für Jutsu
+und dergleichen zu kontrollieren.
 
 390
 00:24:53,325 --> 00:24:55,994
-Hmm, ich kapier's echt nicht!
+Hmm, ich kapier’s echt nicht!
 
 391
 00:24:56,411 --> 00:24:59,498
@@ -1754,7 +1760,7 @@ na ja, so geht das.
 397
 00:25:17,349 --> 00:25:21,645
 Oh! Okay!
-Ich versuch's!
+Ich versuch’s!
 
 398
 00:25:22,145 --> 00:25:23,980
@@ -1775,7 +1781,7 @@ Oh!
 
 402
 00:25:30,904 --> 00:25:31,904
-Hab ich's mir doch gedacht.
+Hab ich’s mir doch gedacht.
 
 403
 00:25:31,985 --> 00:25:33,886
@@ -1819,7 +1825,8 @@ Zeit, einen</i>
 
 412
 00:26:15,392 --> 00:26:17,269
-<i>Überraschungsangriff auf den Meister Hokage zu starten.</i>
+<i>Überraschungsangriff auf den</i>
+<i>Meister Hokage zu starten.</i>
 
 413
 00:26:17,671 --> 00:26:19,891
@@ -2058,7 +2065,8 @@ Du Perversling.
 
 467
 00:30:04,969 --> 00:30:08,515
-N-Narr! Ich bin nicht einfach nur ein Perversling.
+N-Narr! Ich bin nicht einfach
+nur ein Perversling.
 
 468
 00:30:08,973 --> 00:30:13,144
@@ -2102,7 +2110,8 @@ Mach bei meinem Training mit, hey!
 
 477
 00:30:40,797 --> 00:30:45,885
-Halt die Klappe! Ich hasse respektlose kleine Gören …
+Halt die Klappe!
+Ich hasse respektlose kleine Gören …
 
 478
 00:30:47,512 --> 00:30:49,138
@@ -2186,7 +2195,7 @@ bleibt uns keine Wahl.
 
 496
 00:32:06,925 --> 00:32:10,178
-Hey, Choji! Jetzt reicht's,
+Hey, Choji! Jetzt reicht’s,
 du Fettsack!
 
 497
@@ -2242,7 +2251,7 @@ Ich kann Sie doch nicht schlagen, Sensei.
 509
 00:33:05,316 --> 00:33:10,380
 Aber … aber bitte schicken Sie nur mich
-zurück an die Academy.
+zurück an die Akademie.
 
 510
 00:33:10,744 --> 00:33:13,728
@@ -2560,12 +2569,13 @@ wenn du vor mir stehst!
 
 582
 00:39:02,882 --> 00:39:06,552
-Hey! Du bist also wirklich nur ein
-ganz gewöhnlicher Perversling! Du notgeiler Eremit!
+Hey! Du bist also wirklich nur ein ganz
+gewöhnlicher Perversling! Du notgeiler Eremit!
 
 583
 00:39:06,761 --> 00:39:09,388
-Nein! Ich bin nicht einfach nur ein Perversling!
+Nein! Ich bin nicht einfach
+nur ein Perversling!
 
 584
 00:39:09,472 --> 00:39:11,831
@@ -2644,8 +2654,8 @@ Das ist also die Siegelformel.</i>
 
 602
 00:40:38,352 --> 00:40:42,231
-<i>Zwei Shishō Fūin (Vier-Symbole-Siegel),
-die ein Hakke no Fūin Shiki (Acht-Trigramme-Siegel) bilden …</i>
+<i>Zwei Shishō Fūin (Vier-Symbole-Siegel) bilden</i>
+<i>ein Hakke no Fūin Shiki (Acht-Trigramme-Siegel)</i>
 
 603
 00:40:42,606 --> 00:40:44,275
@@ -2683,7 +2693,8 @@ Kyūbi vermischen sich ungleichmäßig</i>
 
 610
 00:41:07,465 --> 00:41:11,135
-<i>Kein Wunder, dass er sein Chakra nicht richtig schmieden kann.</i>
+<i>Kein Wunder, dass er sein Chakra</i>
+<i>nicht richtig schmieden kann.</i>
 
 611
 00:41:15,014 --> 00:41:17,475
@@ -2798,11 +2809,11 @@ Besonders? Hmm …
 
 637
 00:43:18,512 --> 00:43:19,930
-Jetzt wo du's sagst …
+Jetzt wo du’s sagst …
 
 638
 00:43:21,025 --> 00:43:24,529
-Jetzt wo du's sagst,
+Jetzt wo du’s sagst,
 hab ich das Gefühl, es gab Momente …
 
 639
@@ -2843,7 +2854,7 @@ irgendwie rot an.
 
 647
 00:43:51,754 --> 00:43:55,257
-Okay. Das war's für heute mit dem Training.
+Okay. Das war’s für heute mit dem Training.
 
 648
 00:43:55,341 --> 00:43:56,842
@@ -2978,7 +2989,8 @@ einen der drei legendären Sannin,
 
 678
 00:46:02,023 --> 00:46:04,358
-kann nur die Kraft eines anderen Sannin aufhalten!
+kann nur die Kraft
+eines anderen Sannin aufhalten!
 
 679
 00:46:05,917 --> 00:46:06,997
@@ -3050,8 +3062,8 @@ verwandelt und sein
 
 695
 00:47:47,737 --> 00:47:50,790
-Tanuki Neiri no Jutsu (Schlaf des Tanuki) aktiviert,
-ist er nicht mehr aufzuhalten.
+Tanuki Neiri no Jutsu (Schlaf des Tanuki)
+aktiviert, ist er nicht mehr aufzuhalten.
 
 696
 00:47:51,220 --> 00:47:54,916
@@ -3220,7 +3232,8 @@ im Wind-Reich
 
 733
 00:49:55,086 --> 00:49:58,548
-muss ich für meine Verbündeten tun, was ich kann …
+muss ich für meine Verbündeten tun,
+was ich kann …
 
 734
 00:49:59,273 --> 00:50:02,443
@@ -3341,7 +3354,7 @@ Hmm. Auch wenn du das sagst …
 
 761
 00:53:10,476 --> 00:53:12,087
-Ich versuch's mal, aber …
+Ich versuch’s mal, aber …
 
 762
 00:53:21,348 --> 00:53:22,348
@@ -3484,7 +3497,8 @@ Größte Waffe?
 
 794
 00:55:05,909 --> 00:55:09,329
-Es nicht zu nutzen wäre, als würde man einen Schatz verschwenden.
+Es nicht zu nutzen wäre,
+als würde man einen Schatz verschwenden.
 
 795
 00:55:09,826 --> 00:55:12,996
@@ -3656,7 +3670,8 @@ herbeirufen willst, Chakra auf
 
 832
 00:58:13,429 --> 00:58:15,598
-und legst die Hand auf, mit der du den Vertrag geschlossen hast.
+und legst die Hand auf,
+mit der du den Vertrag geschlossen hast.
 
 833
 00:58:16,641 --> 00:58:20,228
@@ -3731,8 +3746,8 @@ Mach es selbst!
 
 850
 01:00:07,543 --> 01:00:11,506
-Na gut, dann rufe ich einen Frosch,
-einen so großen Frosch, dass du schockiert bist!
+Na gut, dann rufe ich einen Frosch, einen
+so großen Frosch, dass du schockiert bist!
 
 851
 01:00:15,235 --> 01:00:16,645
@@ -3920,8 +3935,8 @@ Wenn die Zeit gekommen ist,
 
 892
 01:02:27,083 --> 01:02:30,878
-vereinen wir alle Kräfte des
-Dorfes versteckt unter den Blättern und kämpfen!
+vereinen wir alle Kräfte des Dorfes
+versteckt unter den Blättern und kämpfen!
 
 893
 01:02:36,187 --> 01:02:37,187
@@ -4044,7 +4059,8 @@ Du weißt ja ziemlich viel.
 
 920
 01:04:06,375 --> 01:04:08,293
-Ich hab doch gesagt, ich verliere nicht gegen dich!
+Ich hab doch gesagt,
+ich verliere nicht gegen dich!
 
 921
 01:04:08,498 --> 01:04:11,668
@@ -4204,7 +4220,8 @@ Wie auch immer die Umstände sind,
 
 957
 01:05:58,710 --> 01:06:00,670
-wir haben die menschlichen Grenzen überschritten.
+wir haben die menschlichen
+Grenzen überschritten.
 
 958
 01:06:00,919 --> 01:06:03,044
@@ -4720,8 +4737,8 @@ Wichtige Menschen?
 
 1076
 01:14:53,730 --> 01:14:58,985
-Die ihr anerkennt …
-denen ihr vertraut und die ihr von Herzen liebt.
+Die ihr anerkennt … denen ihr vertraut
+und die ihr von Herzen liebt.
 
 1077
 01:14:59,101 --> 01:15:01,311
@@ -4869,7 +4886,8 @@ Na dann, folge mir.
 
 1110
 01:17:07,437 --> 01:17:10,398
-Hey, wenn ich das mache, krieg ich wirklich einen Frosch?
+Hey, wenn ich das mache,
+krieg ich wirklich einen Frosch?
 
 1111
 01:17:10,528 --> 01:17:13,322
@@ -4912,7 +4930,8 @@ ein zu kleines Gefäß,</i>
 
 1120
 01:17:42,430 --> 01:17:44,766
-<i>um das Chakra des Neunschwänzigen Fuchses aufzunehmen …</i>
+<i>um das Chakra des Neunschwänzigen</i>
+<i>Fuchses aufzunehmen …</i>
 
 1121
 01:17:45,600 --> 01:17:47,495
@@ -4936,8 +4955,8 @@ Neunschwänzigen Fuchses hervorzuholen …</i>
 
 1125
 01:17:58,551 --> 01:18:02,221
-<i>muss er es mit dem Körper lernen, bis
-das Benutzen dieses Schlüssels zum Instinkt wird.</i>
+<i>muss er es mit dem Körper lernen, bis das</i>
+<i>Benutzen dieses Schlüssels zum Instinkt wird.</i>
 
 1126
 01:18:03,076 --> 01:18:05,996
@@ -4998,7 +5017,8 @@ die dir gegeben wurde, wirklich deine ist.</i>
 
 1139
 01:19:10,814 --> 01:19:13,316
-<i>Wenn ich mich hier nicht festhalte … sterbe ich!</i>
+<i>Wenn ich mich hier nicht festhalte …</i>
+<i>sterbe ich!</i>
 
 1140
 01:19:17,942 --> 01:19:18,942
@@ -5101,8 +5121,8 @@ Hey! Du dummer Fuchs!
 
 1163
 01:22:09,906 --> 01:22:15,912
-Du wohnst in meinem Körper,
-also kannst du mir mit deinem Chakra Miete zahlen!
+Du wohnst in meinem Körper, also kannst
+du mir mit deinem Chakra Miete zahlen!
 
 1164
 01:22:22,255 --> 01:22:26,676
@@ -5118,8 +5138,8 @@ Na schön …
 
 1167
 01:22:36,246 --> 01:22:40,416
-Als Belohnung dafür, dass du es so weit geschafft hast …
-gebe ich es dir!
+Als Belohnung dafür, dass du es so weit
+geschafft hast … gebe ich es dir!
 
 1168
 01:22:46,359 --> 01:22:47,694
@@ -5437,7 +5457,8 @@ was du willst!
 
 1241
 01:27:17,964 --> 01:27:23,970
-Weil ich dich gerufen habe, bin ich dein Meister!
+Weil ich dich gerufen habe,
+bin ich dein Meister!
 
 1242
 01:27:24,326 --> 01:27:27,621
@@ -5563,8 +5584,8 @@ Rücken falle, dann …
 
 1269
 01:29:34,250 --> 01:29:39,380
-Dann bleibe ich den ganzen Tag auf deinem Rücken,
-egal was passiert!
+Dann bleibe ich den ganzen Tag
+auf deinem Rücken, egal was passiert!
 
 1270
 01:29:39,730 --> 01:29:40,898
@@ -5628,12 +5649,13 @@ schon wieder Grillfleisch, was?
 
 1284
 01:30:36,495 --> 01:30:39,498
-Eine Belohnung fürs harte Training … vielleicht?
+Eine Belohnung fürs harte
+Training … vielleicht?
 
 1285
 01:30:39,874 --> 01:30:44,045
-Ich dachte, man hat dir gesagt,
-dass du Gaara nicht aus den Augen lassen sollst …
+Ich dachte, man hat dir gesagt, dass du Gaara
+nicht aus den Augen lassen sollst …
 
 1286
 01:30:44,337 --> 01:30:47,089
@@ -5776,8 +5798,8 @@ Uns blieb nur noch übrig, die Qualität
 
 1317
 01:32:25,204 --> 01:32:28,957
-jedes einzelnen Shinobi zu verbessern,
-um die militärische Stärke unseres Landes zu erhalten …
+jedes einzelnen Shinobi zu verbessern, um die
+Militärmacht unseres Landes zu erhalten …
 
 1318
 01:32:29,775 --> 01:32:34,029
@@ -6009,7 +6031,8 @@ harten Gegner wie Gamabunta halten konnte …</i>
 
 1369
 01:36:23,773 --> 01:36:26,818
-<i>dieser Junge mich ganz allein herbeigerufen hat.</i>
+<i>dieser Junge mich ganz allein</i>
+<i>herbeigerufen hat.</i>
 
 1370
 01:36:27,346 --> 01:36:30,651
@@ -6075,7 +6098,8 @@ Genesungsgeschenk für Choji gekauft.
 
 1384
 01:37:25,946 --> 01:37:27,781
-Aber der Arzt hat gesagt, er darf ihn nicht haben.
+Aber der Arzt hat gesagt,
+er darf ihn nicht haben.
 
 1385
 01:37:27,882 --> 01:37:29,096
@@ -6169,7 +6193,7 @@ Sorry! Shikamaru.
 
 1406
 01:39:56,858 --> 01:39:58,985
-Choji, geht's dir besser?
+Choji, geht’s dir besser?
 
 1407
 01:39:59,266 --> 01:40:00,726
@@ -6263,7 +6287,8 @@ Hey, Naruto, warte!
 
 1427
 01:41:14,049 --> 01:41:16,551
-<i>Soll ich versuchen, ihm mit einem Bluff Angst zu machen?</i>
+<i>Soll ich versuchen,</i>
+<i>ihm mit einem Bluff Angst zu machen?</i>
 
 1428
 01:41:17,803 --> 01:41:21,223
@@ -6404,7 +6429,8 @@ Bande der Mordlust …
 
 1458
 01:43:10,320 --> 01:43:12,239
-Meine Familie ist für mich nur ein Klumpen Fleisch.
+Meine Familie ist
+für mich nur ein Klumpen Fleisch.
 
 1459
 01:43:13,707 --> 01:43:16,376
@@ -6468,8 +6494,8 @@ furchterregende Existenz.
 
 1472
 01:43:56,753 --> 01:44:02,008
-Es scheint, ich wurde als gefährlich eingestuft,
-sobald ich sechs wurde.
+Es scheint, ich wurde als gefährlich
+eingestuft, sobald ich sechs wurde.
 
 1473
 01:44:02,554 --> 01:44:07,184
@@ -6477,8 +6503,8 @@ Die Leute waren nur aus Angst höflich zu mir.
 
 1474
 01:44:07,782 --> 01:44:11,703
-Für sie bin ich jetzt nur noch ein Relikt der Vergangenheit,
-das sie verschwinden sehen wollen.
+Für sie bin ich nur noch ein Relikt
+der Vergangenheit, das verschwinden soll.
 
 1475
 01:44:13,311 --> 01:44:17,149

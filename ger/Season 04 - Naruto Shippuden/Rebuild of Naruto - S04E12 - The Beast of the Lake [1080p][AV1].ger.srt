@@ -289,7 +289,8 @@ Was?! Ich greife nicht an?
 
 68
 00:06:28,137 --> 00:06:30,139
-Unsere Hauptmission ist, den See zu untersuchen.
+Unsere Hauptmission ist,
+den See zu untersuchen.
 
 69
 00:06:30,556 --> 00:06:32,016
@@ -318,7 +319,8 @@ Zeigen wir ihm ein bisschen Vertrauen.
 
 75
 00:06:47,281 --> 00:06:51,285
-Niemand ist ein besserer Überlebenskünstler als Naruto.
+Niemand ist ein besserer
+Überlebenskünstler als Naruto.
 
 76
 00:06:52,120 --> 00:06:53,538
@@ -326,7 +328,8 @@ Viel Glück, Naruto.
 
 77
 00:06:54,038 --> 00:06:56,874
-Du bist der Ninja Nummer eins des Dorfes versteckt unter den Blättern …
+Du bist der Ninja Nummer eins
+des Dorfes versteckt unter den Blättern …
 
 78
 00:06:56,874 --> 00:06:58,584
@@ -422,7 +425,8 @@ Yūkimaru!
 
 100
 00:09:00,624 --> 00:09:03,335
-Verdammt! Wenn er seine Kraft weiter einsetzt …!
+Verdammt!
+Wenn er seine Kraft weiter einsetzt …!
 
 101
 00:09:04,253 --> 00:09:06,505
@@ -474,7 +478,8 @@ Beeilung!
 
 112
 00:10:34,676 --> 00:10:37,304
-<i>Shōton: Omiwatari no Jutsu (Göttlicher-Pfad-Jutsu)!</i>
+<i>Shōton: Omiwatari no Jutsu</i>
+<i>(Göttlicher-Pfad-Jutsu)!</i>
 
 113
 00:10:42,267 --> 00:10:43,268
@@ -486,7 +491,8 @@ Mein Kristall ist zersplittert?!
 
 115
 00:10:55,905 --> 00:10:59,200
-<i>Kesshō: Kyodai Rokkaku Shuriken (Riesen-Kristall-Sechseck-Shuriken)!</i>
+<i>Kesshō: Kyodai Rokkaku Shuriken</i>
+<i>(Riesen-Kristall-Sechseck-Shuriken)!</i>
 
 116
 00:11:06,207 --> 00:11:07,625
@@ -523,8 +529,8 @@ Beeil dich …
 
 124
 00:11:47,875 --> 00:11:51,128
-<i>Shōton:
-Suishōheki Hachi no Jin (Kristallwand, achte Formation)!</i>
+<i>Shōton: Suishōheki Hachi no Jin</i>
+<i>(Kristallwand, achte Formation)!</i>
 
 125
 00:11:51,420 --> 00:11:53,422
@@ -545,7 +551,8 @@ so viel draufhat …</i>
 
 129
 00:12:17,154 --> 00:12:20,324
-Ich habe ein bisschen zu viel … Chakra verbraucht …
+Ich habe ein bisschen zu viel …
+Chakra verbraucht …
 
 130
 00:12:26,830 --> 00:12:29,500
@@ -664,7 +671,8 @@ Der Dreischwänzige …?
 
 157
 00:14:43,799 --> 00:14:46,135
-<i>Nicht einmal dieses riesige Jutsu konnte ihn aufhalten?!</i>
+<i>Nicht einmal dieses riesige</i>
+<i>Jutsu konnte ihn aufhalten?!</i>
 
 158
 00:14:47,011 --> 00:14:49,305
@@ -861,7 +869,8 @@ Aber ich verstehe die Lage nicht.
 
 204
 00:20:40,864 --> 00:20:43,825
-Sag mal, was war das eben für eine riesige Welle?
+Sag mal, was war das eben
+für eine riesige Welle?
 
 205
 00:20:44,534 --> 00:20:46,536
@@ -895,8 +904,8 @@ Ihr müsstet sie doch finden können!
 
 212
 00:21:09,309 --> 00:21:14,439
-Nichts lieber als das,
-aber plötzlich reagieren die Fledermäuse nicht mehr.
+Nichts lieber als das, aber plötzlich
+reagieren die Fledermäuse nicht mehr.
 
 213
 00:21:15,274 --> 00:21:16,733
@@ -1102,8 +1111,8 @@ Sie verhalten sich seltsam.
 
 261
 00:24:22,421 --> 00:24:26,800
-Sie haben die Orientierung verloren.
-Für die Aufklärung können wir sie nicht einsetzen.
+Sie haben die Orientierung verloren. Für die
+Aufklärung können wir sie nicht einsetzen.
 
 262
 00:24:27,259 --> 00:24:28,844
@@ -1131,7 +1140,8 @@ Hä?
 
 268
 00:24:46,443 --> 00:24:50,280
-Da war … diese riesige wild gewordene Schildkröte.
+Da war … diese riesige
+wild gewordene Schildkröte.
 
 269
 00:24:50,782 --> 00:24:53,326
@@ -1191,7 +1201,7 @@ noch ein Rätsel …
 
 281
 00:25:32,616 --> 00:25:36,036
-Jedenfalls müssen wir uns irgendwohin zurückziehen,
+Jedenfalls müssen wir uns dorthin zurückziehen,
 wo dieser Nebel uns nicht erreicht.
 
 282
@@ -1232,7 +1242,8 @@ wohl den Rest verschluckt.</i>
 
 290
 00:27:06,625 --> 00:27:08,376
-<i>Wenn das Dorf versteckt unter den Blättern unterwegs ist,</i>
+<i>Wenn das Dorf versteckt unter</i>
+<i>den Blättern unterwegs ist,</i>
 
 291
 00:27:08,543 --> 00:27:12,339
@@ -1343,8 +1354,8 @@ Das ist eine beträchtliche Menge Chakra.
 
 316
 00:28:51,062 --> 00:28:55,442
-Wir liegen wohl richtig mit dem Schluss,
-dass der Nebel vom Dreischwänzigen erzeugt wurde.
+Wir liegen wohl richtig mit dem Schluss, dass
+der Nebel vom Dreischwänzigen erzeugt wurde.
 
 317
 00:28:55,736 --> 00:28:56,696
@@ -1459,8 +1470,8 @@ dass ich das nicht mehr entscheiden darf.
 
 342
 00:30:09,307 --> 00:30:13,228
-Deshalb habe ich Pakkun schon
-ins Dorf versteckt unter den Blättern zurückgeschickt.
+Deshalb habe ich Pakkun schon ins Dorf
+versteckt unter den Blättern zurückgeschickt.
 
 343
 00:30:14,229 --> 00:30:17,482
@@ -1516,7 +1527,8 @@ dass wir ihn zuerst entdeckt haben.
 
 354
 00:30:57,149 --> 00:31:00,694
-Ja … Aber wenn die Akatsuki davon Wind bekommen,
+Ja … Aber wenn die Akatsuki
+davon Wind bekommen,
 
 355
 00:31:01,069 --> 00:31:03,780
@@ -1547,8 +1559,8 @@ unseren vorhandenen Unterlagen nach.
 
 361
 00:31:23,006 --> 00:31:26,885
-Ich will, dass du
-die Mitglieder rufst, die ich hier aufgeschrieben habe.
+Ich will, dass du die Mitglieder rufst,
+die ich hier aufgeschrieben habe.
 
 362
 00:31:27,760 --> 00:31:28,803
@@ -1743,8 +1755,8 @@ den Dreischwänzigen zu versiegeln.
 
 405
 00:33:51,821 --> 00:33:55,533
-Um den Dreischwänzigen zu versiegeln, braucht man
-äußerst feinfühlige Chakrakontrolle.
+Um den Dreischwänzigen zu versiegeln, braucht
+man äußerst feinfühlige Chakrakontrolle.
 
 406
 00:33:56,367 --> 00:33:58,494
@@ -1825,8 +1837,8 @@ He, Yūkimaru. Wach auf.
 
 423
 00:35:12,529 --> 00:35:18,910
-Weißt du …
-Der Ort, an den ich zurückkehren kann … ist bei dir.
+Weißt du … Der Ort,
+an den ich zurückkehren kann … ist bei dir.
 
 424
 00:35:19,453 --> 00:35:20,204
@@ -1917,8 +1929,8 @@ Das ist traurig.
 
 444
 00:37:12,063 --> 00:37:18,486
-Ja. Wenn wir aufgeben, gibt es
-wirklich keinen Ort mehr, an den er zurückkehren kann.
+Ja. Wenn wir aufgeben, gibt es wirklich
+keinen Ort mehr, an den er zurückkehren kann.
 
 445
 00:37:18,947 --> 00:37:19,948
@@ -1985,11 +1997,13 @@ einfach weiter an ihn denken.</i>
 
 459
 00:38:14,336 --> 00:38:18,506
-<i>Aber … wenn er wirklich keinen Ort hat, an den er gehen kann …</i>
+<i>Aber … wenn er wirklich keinen Ort hat,</i>
+<i>an den er gehen kann …</i>
 
 460
 00:38:18,838 --> 00:38:21,090
-<i>dann bin ich derjenige, zu dem er heimkommen kann.</i>
+<i>dann bin ich derjenige,</i>
+<i>zu dem er heimkommen kann.</i>
 
 461
 00:38:28,639 --> 00:38:30,224
@@ -2200,7 +2214,8 @@ Wo er wohl hin ist.
 
 507
 00:42:03,145 --> 00:42:05,523
-Er ist aus dem Dorf versteckt unter den Blättern …
+Er ist aus dem Dorf versteckt
+unter den Blättern …
 
 508
 00:42:07,733 --> 00:42:10,611
@@ -2345,7 +2360,8 @@ keine verdächtige Witterung aufgenommen.
 
 541
 00:44:26,374 --> 00:44:29,669
-Ich glaube, er ist einfach auf eigene Faust losgezogen.
+Ich glaube, er ist einfach
+auf eigene Faust losgezogen.
 
 542
 00:44:30,125 --> 00:44:33,295
@@ -2541,8 +2557,8 @@ Naruto …
 
 586
 00:46:43,801 --> 00:46:47,679
-Yūkimaru, du kommst mit mir
-nach Hause ins Dorf versteckt unter den Blättern.
+Yūkimaru, du kommst mit mir nach Hause
+ins Dorf versteckt unter den Blättern.
 
 587
 00:46:48,430 --> 00:46:49,348
@@ -2722,7 +2738,8 @@ weil du deinen Gefühlen nachgegeben hast.
 
 629
 00:49:35,431 --> 00:49:37,394
-Wie willst du Meisterin Tsunade unter die Augen treten,
+Wie willst du Meisterin
+Tsunade unter die Augen treten,
 
 630
 00:49:37,432 --> 00:49:40,560
@@ -2811,13 +2828,13 @@ Leider …
 
 649
 00:51:08,662 --> 00:51:11,665
-glaube ich nicht, dass wir es uns leisten können,
-hier herumzuhängen.
+glaube ich nicht, dass wir es uns leisten
+können, hier herumzuhängen.
 
 650
 00:51:28,005 --> 00:51:32,384
-Ich kann mir einfach nicht vorstellen, warum diese Kerle
-ein gewöhnliches Kind mitnehmen,
+Ich kann mir einfach nicht vorstellen, warum
+diese Kerle ein gewöhnliches Kind mitnehmen,
 
 651
 00:51:32,672 --> 00:51:35,842
@@ -2857,8 +2874,8 @@ hat einen Biju gesteuert?
 
 659
 00:52:04,496 --> 00:52:08,625
-Ich weiß nicht, welchen Trick sie angewandt haben,
-aber wir haben es mit Orochimaru zu tun …
+Ich weiß nicht, welchen Trick sie angewandt
+haben, aber es ist Orochimaru …
 
 660
 00:52:09,505 --> 00:52:11,548
@@ -2978,7 +2995,8 @@ Es gibt gute Nachrichten!
 
 686
 00:53:44,493 --> 00:53:45,911
-Verstärkung aus dem Dorf versteckt unter den Blättern?
+Verstärkung aus dem Dorf
+versteckt unter den Blättern?
 
 687
 00:53:46,358 --> 00:53:48,235
@@ -3040,8 +3058,8 @@ Sieh mich nicht so an.
 
 700
 00:54:36,523 --> 00:54:42,070
-Du solltest wissen, dass Yūkimaru
-nur ein Werkzeug ist, um den Dreischwänzigen zu fangen.
+Du solltest wissen, dass Yūkimaru nur ein
+Werkzeug ist, um den Dreischwänzigen zu fangen.
 
 701
 00:54:42,824 --> 00:54:45,977
@@ -3050,7 +3068,8 @@ hat seine Existenz keinen Sinn.
 
 702
 00:54:47,454 --> 00:54:51,417
-Aber wenn er zusammenbricht und der Plan scheitert …
+Aber wenn er zusammenbricht
+und der Plan scheitert …
 
 703
 00:54:51,834 --> 00:54:53,961
@@ -3097,7 +3116,8 @@ Gestritten?
 
 713
 00:55:33,083 --> 00:55:37,045
-Ich kann diesen bebrillten Mistkerl nicht ausstehen!
+Ich kann diesen bebrillten
+Mistkerl nicht ausstehen!
 
 714
 00:55:37,963 --> 00:55:39,590
@@ -3135,7 +3155,8 @@ Wart’s ab.
 
 722
 00:56:06,909 --> 00:56:10,287
-Mir reicht’s … Ich kann nicht mehr weiterlaufen.
+Mir reicht’s … Ich kann
+nicht mehr weiterlaufen.
 
 723
 00:56:10,495 --> 00:56:12,622
@@ -3191,8 +3212,8 @@ die Grundlagen des Medizin-Ninjutsu drauf?
 
 735
 00:56:50,994 --> 00:56:54,372
-Was?! Für jemanden, der nur ein kleines bisschen
-vor mir mit Medizin-Ninjutsu angefangen hat,
+Was?! Für jemanden, der nur kurz vor
+mir mit Medizin-Ninjutsu angefangen hat,
 
 736
 00:56:54,397 --> 00:56:55,856
@@ -3236,7 +3257,8 @@ Was … habe … ich …?
 
 745
 00:57:28,949 --> 00:57:31,744
-Meisterin Tsunade hat uns über das Wesentliche informiert.
+Meisterin Tsunade hat
+uns über das Wesentliche informiert.
 
 746
 00:57:32,244 --> 00:57:34,621
@@ -3272,8 +3294,8 @@ in einem Rauchvorhang frei bewegen können.
 
 753
 00:58:06,820 --> 00:58:10,740
-Außerdem den Großen, gegen den ich gekämpft habe,
-und dann ist da noch eine Shōton-Anwenderin …
+Außerdem der Große, gegen den ich kämpfte,
+und dann noch eine Shōton-Anwenderin …
 
 754
 00:58:11,405 --> 00:58:13,056
@@ -3282,7 +3304,8 @@ mit einem Biju zu tun,
 
 755
 00:58:13,076 --> 00:58:15,537
-von dem wir glauben, dass es ein Dreischwänziger ist.
+von dem wir glauben,
+dass es ein Dreischwänziger ist.
 
 756
 00:58:16,079 --> 00:58:18,915
@@ -3477,8 +3500,8 @@ Um sie zu beschützen, brauche ich Geld.
 
 798
 01:01:05,578 --> 01:01:09,791
-Deshalb …
-kann ich es mir nicht leisten, hier mein Leben zu verlieren.
+Deshalb … kann ich es mir nicht leisten,
+hier mein Leben zu verlieren.
 
 799
 01:01:10,500 --> 01:01:13,878
@@ -3627,7 +3650,8 @@ weiter genau beobachtest …
 
 831
 01:03:46,673 --> 01:03:48,810
-und sicherstellst, dass sie nichts im Schilde führt.
+und sicherstellst,
+dass sie nichts im Schilde führt.
 
 832
 01:03:49,400 --> 01:03:51,402
@@ -3649,8 +3673,8 @@ vieles für dich getan.
 
 836
 01:04:04,720 --> 01:04:09,684
-Ich habe mich in diesem Gefängnis als Häftling ausgegeben
-und wurde von den umgebauten Männern akzeptiert
+Ich gab mich in diesem Gefängnis als Häftling
+aus und wurde von den Umgebauten akzeptiert
 
 837
 01:04:09,720 --> 01:04:14,016
@@ -3721,8 +3745,8 @@ Ich habe mehr Kampfkraft als du.
 
 852
 01:05:03,817 --> 01:05:09,493
-Ich meine, wenn du derjenige bist, der zuerst
-vom Dorf versteckt unter den Blättern getötet wird,
+Ich meine, wenn du derjenige bist,
+der zuerst vom Blätterdorf getötet wird,
 
 853
 01:05:10,035 --> 01:05:13,505
@@ -3776,7 +3800,8 @@ Du musst ganz gesund werden.
 
 864
 01:05:50,913 --> 01:05:53,457
-Ähm … Ich möchte dich um einen Gefallen bitten …
+Ähm … Ich möchte dich
+um einen Gefallen bitten …
 
 865
 01:05:56,623 --> 01:05:59,043
@@ -3801,8 +3826,8 @@ Was ist los?
 
 870
 01:06:11,817 --> 01:06:16,238
-Ich will die hier behalten.
-Das ist die erste Blume, die du mir gegeben hast …
+Ich will die hier behalten. Das ist die erste
+Blume, die du mir gegeben hast …
 
 871
 01:06:18,016 --> 01:06:19,075
@@ -4001,7 +4026,8 @@ einen Biju ohne Jinchuriki gibt,
 
 915
 01:09:19,826 --> 01:09:22,746
-werden sich sicher andere Länder der Jagd anschließen.
+werden sich sicher andere
+Länder der Jagd anschließen.
 
 916
 01:09:23,284 --> 01:09:26,996
@@ -4032,7 +4058,8 @@ Du sagst immer Dinge, ohne nachzudenken.
 
 922
 01:09:43,429 --> 01:09:46,265
-Trotzdem hast du mit dem, was du gesagt hast, recht.
+Trotzdem hast du mit dem,
+was du gesagt hast, recht.
 
 923
 01:09:46,770 --> 01:09:49,648
@@ -4078,7 +4105,8 @@ eine riesige Menge Chakra, oder?
 
 932
 01:10:14,877 --> 01:10:16,962
-Ich verstehe nicht, wie wir ihn versiegeln sollen.
+Ich verstehe nicht,
+wie wir ihn versiegeln sollen.
 
 933
 01:10:17,546 --> 01:10:20,341
@@ -4123,8 +4151,8 @@ aber deine Beherrschung des Jūken
 
 942
 01:10:44,198 --> 01:10:47,618
-und dein Byakugan, das
-den Chakrafluss sehen kann, werden nützlich sein.
+und dein Byakugan, das den Chakrafluss
+sehen kann, werden nützlich sein.
 
 943
 01:10:48,035 --> 01:10:49,203
@@ -4179,8 +4207,8 @@ darüber nachgedacht …
 
 955
 01:11:34,890 --> 01:11:38,978
-Aber die Kerle, die hinter
-dem Dreischwänzigen her sind, sehen nicht tatenlos zu,
+Aber die Kerle, die hinter dem Dreischwänzigen
+her sind, sehen nicht tatenlos zu,
 
 956
 01:11:39,003 --> 01:11:40,549
@@ -4336,7 +4364,8 @@ des Dreischwänzigen verhindern,</i>
 
 991
 01:13:33,992 --> 01:13:35,702
-<i>und das Dorf versteckt unter den Blättern vernichten.</i>
+<i>und das Dorf versteckt unter</i>
+<i>den Blättern vernichten.</i>
 
 992
 01:13:35,869 --> 01:13:37,871
@@ -4436,7 +4465,8 @@ die Meisterin Tsunade eigens
 
 1013
 01:15:18,639 --> 01:15:20,807
-für die Versiegelung des Dreischwänzigen vorbereitet hat!
+für die Versiegelung
+des Dreischwänzigen vorbereitet hat!
 
 1014
 01:15:21,271 --> 01:15:22,401
@@ -4531,7 +4561,8 @@ gegen jemand Starkes kämpfen willst,
 
 1035
 01:16:48,103 --> 01:16:49,896
-aber jetzt ist nicht die Zeit, egoistisch zu sein.
+aber jetzt ist nicht die Zeit,
+egoistisch zu sein.
 
 1036
 01:16:50,480 --> 01:16:55,944
@@ -4645,8 +4676,8 @@ zahlreichen Missionen teilgenommen,
 
 1062
 01:18:06,807 --> 01:18:09,768
-bei denen du dich auf dein Können im Kampf,
-als Leibwächter und bei Suche und Festnahme verlassen hast.
+bei denen du dich auf dein Können im Kampf, als
+Leibwächter und bei Fahndungen verlassen hast.
 
 1063
 01:18:09,898 --> 01:18:14,235
@@ -4797,7 +4828,8 @@ Verdammt! Ich bin klatschnass!
 
 1096
 01:20:47,843 --> 01:20:49,970
-Du hast Glück, dass du nicht nass wirst, Nurari!
+Du hast Glück,
+dass du nicht nass wirst, Nurari!
 
 1097
 01:20:51,221 --> 01:20:53,640
@@ -4826,8 +4858,8 @@ Ja … Machen wir es wie üblich.
 
 1103
 01:21:22,841 --> 01:21:26,303
-Wir gehen mit
-der Kekkai Shihō Fūjin (Vier-Ecken-Siegelbarriere) vor.
+Wir gehen mit der Kekkai Shihō Fūjin
+(Vier-Ecken-Siegelbarriere) vor.
 
 1104
 01:21:26,845 --> 01:21:30,849
@@ -4941,7 +4973,8 @@ Sakura …
 
 1129
 01:23:06,982 --> 01:23:10,402
-Chakrakontrolle ist doch Grundlage für uns, oder?
+Chakrakontrolle ist doch
+Grundlage für uns, oder?
 
 1130
 01:23:17,956 --> 01:23:19,624
@@ -5033,7 +5066,8 @@ ihn zu besiegen.
 
 1150
 01:24:26,394 --> 01:24:28,229
-Deshalb habe ich ja gesagt, dass sie eine Plage sind …
+Deshalb habe ich ja gesagt,
+dass sie eine Plage sind …
 
 1151
 01:24:28,229 --> 01:24:30,982
@@ -5309,8 +5343,8 @@ Was?
 
 1214
 01:28:17,339 --> 01:28:19,758
-Friss das!
-<i>Messhū Enrō (Gefängnis aus verschwindendem Rauch)!</i>
+Friss das! <i>Messhū Enrō (Gefängnis</i>
+<i>aus verschwindendem Rauch)!</i>
 
 1215
 01:28:20,628 --> 01:28:22,422
@@ -5372,8 +5406,8 @@ Sind alle anderen auch darin gefangen?</i>
 
 1228
 01:29:12,603 --> 01:29:17,983
-<i>Ein Ninja gibt niemals auf,
-selbst wenn alle seine Sinne ausgeschaltet sind.</i>
+<i>Ein Ninja gibt niemals auf, selbst wenn alle</i>
+<i>seine Sinne ausgeschaltet sind.</i>
 
 1229
 01:29:18,108 --> 01:29:19,526
@@ -5485,8 +5519,8 @@ Was ist hier los?!
 
 1254
 01:30:52,536 --> 01:30:55,789
-Verdammt!
-Unsere Positionen haben sich komplett umgedreht!
+Verdammt! Unsere Positionen haben
+sich komplett umgedreht!
 
 1255
 01:30:56,206 --> 01:30:58,708
@@ -5561,11 +5595,13 @@ Woher wusstest du unsere Position?!
 
 1271
 01:32:05,567 --> 01:32:08,570
-Akamarus Dynamische Markierung ist etwas Besonderes.
+Akamarus Dynamische Markierung
+ist etwas Besonderes.
 
 1272
 01:32:08,940 --> 01:32:11,338
-Selbst euer Gas kann den Geruch nicht auslöschen.
+Selbst euer Gas kann
+den Geruch nicht auslöschen.
 
 1273
 01:32:12,699 --> 01:32:14,868
@@ -5970,7 +6006,8 @@ Verdammt! Das nimmt kein Ende!
 
 1367
 01:41:26,003 --> 01:41:28,213
-Konzentriert den Angriff der Insekten auf eine Stelle.
+Konzentriert den Angriff
+der Insekten auf eine Stelle.
 
 1368
 01:41:41,310 --> 01:41:42,311
@@ -6211,7 +6248,8 @@ und sind hergeeilt.
 
 1423
 01:45:25,089 --> 01:45:26,382
-Ich bin froh, dass wir es rechtzeitig geschafft haben!
+Ich bin froh,
+dass wir es rechtzeitig geschafft haben!
 
 1424
 01:45:26,869 --> 01:45:28,078
@@ -6224,7 +6262,8 @@ auch nur anrührst!
 
 1426
 01:45:31,039 --> 01:45:33,250
-Eigentlich hätten andere euch aufhalten sollen …
+Eigentlich hätten andere
+euch aufhalten sollen …
 
 1427
 01:45:33,458 --> 01:45:37,337
@@ -6246,13 +6285,13 @@ Was? Du läufst weg?!
 
 1431
 01:45:51,560 --> 01:45:55,230
-<i>Pah …
-Die sind alle nutzlos, jeder Einzelne von ihnen.</i>
+<i>Pah … Die sind alle nutzlos,</i>
+<i>jeder Einzelne von ihnen.</i>
 
 1432
 01:45:56,231 --> 01:45:58,733
-<i>Das Ritual des Dorfes versteckt unter den Blättern soll
-den Dreischwänzigen versiegeln.</i>
+<i>Das Ritual des Dorfes versteckt unter den</i>
+<i>Blättern soll den Dreischwänzigen versiegeln.</i>
 
 1433
 01:45:59,067 --> 01:46:02,221
@@ -6327,8 +6366,8 @@ Es gibt Dringenderes.
 
 1450
 01:48:03,468 --> 01:48:06,346
-Das Dorf versteckt unter den Blättern hat begonnen,
-den Dreischwänzigen zu versiegeln.
+Das Dorf versteckt unter den Blättern hat
+begonnen, den Dreischwänzigen zu versiegeln.
 
 1451
 01:48:06,570 --> 01:48:07,571
@@ -6421,7 +6460,8 @@ Daran ist nichts Ungewöhnliches.
 
 1472
 01:49:02,459 --> 01:49:04,836
-Es ist, wie Meister Orochimaru vorausgesagt hat.
+Es ist, wie Meister
+Orochimaru vorausgesagt hat.
 
 1473
 01:49:05,337 --> 01:49:07,923
@@ -6608,7 +6648,8 @@ höllische Lager überlebt haben.
 
 1515
 01:52:40,023 --> 01:52:42,317
-Das ist das Siegel, um den Dreischwänzigen zu fangen.
+Das ist das Siegel,
+um den Dreischwänzigen zu fangen.
 
 1516
 01:52:43,443 --> 01:52:47,322
@@ -6680,7 +6721,8 @@ Das ist …
 
 1532
 01:53:40,917 --> 01:53:43,587
-Das Mindeste, was du in diesem Zustand tun kannst, ist …
+Das Mindeste, was du in diesem
+Zustand tun kannst, ist …
 
 1533
 01:53:45,046 --> 01:53:49,342
@@ -6793,8 +6835,8 @@ Verstehe.
 
 1558
 01:55:31,987 --> 01:55:35,532
-Mit anderen Worten, um ihre Aufmerksamkeit zu erregen,
-braucht es ein auffälliges Ablenkungsmanöver.
+Um ihre Aufmerksamkeit zu erregen, braucht
+es also ein auffälliges Ablenkungsmanöver.
 
 1559
 01:55:36,324 --> 01:55:38,368
@@ -6818,8 +6860,8 @@ Ich habe genug Chakra, um ein Köder zu sein.
 
 1564
 01:55:52,007 --> 01:55:55,635
-Konzentrier du dich darauf,
-den richtigen Moment zum Brechen des Siegels zu finden.
+Konzentrier du dich darauf, den richtigen
+Moment zum Brechen des Siegels zu finden.
 
 1565
 01:56:02,100 --> 01:56:04,811
@@ -6852,8 +6894,8 @@ Wer ist da?!
 
 1571
 01:56:23,204 --> 01:56:27,626
-Zwei Kinder, die das kostbare Siegel beschützen?
-Zum Lachen.
+Zwei Kinder, die das kostbare
+Siegel beschützen? Zum Lachen.
 
 1572
 01:56:29,502 --> 01:56:30,921
@@ -6889,8 +6931,8 @@ von der alle reden!
 
 1579
 01:56:43,310 --> 01:56:46,438
-Ganz schön selbstbewusst …
-für ein Kind aus dem Dorf versteckt unter den Blättern!
+Ganz schön selbstbewusst … für ein Kind
+aus dem Dorf versteckt unter den Blättern!
 
 1580
 01:56:49,522 --> 01:56:51,024
@@ -6979,7 +7021,8 @@ Es tut mir leid!
 
 1600
 01:58:55,523 --> 01:58:58,526
-Das Netz ist noch nicht gerissen! Synchronisiert euch!
+Das Netz ist noch nicht gerissen!
+Synchronisiert euch!
 
 1601
 01:58:58,639 --> 01:59:00,641
@@ -7025,7 +7068,8 @@ So muss das sein!
 
 1611
 01:59:37,979 --> 01:59:40,440
-Endlich habe ich dich gefunden, Shōton-Anwenderin!
+Endlich habe ich dich gefunden,
+Shōton-Anwenderin!
 
 1612
 01:59:40,764 --> 01:59:41,974
@@ -7067,7 +7111,8 @@ auf das Ablenkungsteam des Feindes gestoßen.
 
 1621
 02:00:33,436 --> 02:00:37,815
-Aber sie waren nicht sehr stark und sind abgehauen.
+Aber sie waren nicht sehr stark
+und sind abgehauen.
 
 1622
 02:00:38,071 --> 02:00:39,740
@@ -7126,7 +7171,8 @@ Oh nein!
 
 1635
 02:01:36,380 --> 02:01:39,591
-Was für ein Chakra! Das ist der Dreischwänzige …!
+Was für ein Chakra!
+Das ist der Dreischwänzige …!
 
 1636
 02:01:40,939 --> 02:01:42,440
@@ -7712,7 +7758,8 @@ Komm nicht! Geh weg! Guren ist …
 
 1774
 02:18:23,690 --> 02:18:26,777
-Guren ist der Ort, an den ich zurückkehren kann!
+Guren ist der Ort,
+an den ich zurückkehren kann!
 
 1775
 02:18:35,494 --> 02:18:36,495
@@ -7910,7 +7957,8 @@ Du redest nur! Verdammt!
 
 1822
 02:22:59,925 --> 02:23:01,635
-<i>Shishō Tenketsu (Chakrapunkte von Leben und Tod)!</i>
+<i>Shishō Tenketsu</i>
+<i>(Chakrapunkte von Leben und Tod)!</i>
 
 1823
 02:23:17,275 --> 02:23:18,276

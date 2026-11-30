@@ -30,12 +30,12 @@ Schaut euch das an!
 8
 00:00:31,831 --> 00:00:34,439
 Unglaublich, dass sie ihn die
-Academy haben abschließen lassen!
+Akademie haben abschließen lassen!
 
 9
 00:00:35,077 --> 00:00:37,535
-Mit den Ninja unseres Dorfes versteckt unter den Blättern
-geht's bergab …
+Mit den Ninja unseres Dorfes versteckt
+unter den Blättern geht’s bergab …
 
 10
 00:00:37,633 --> 00:00:41,027
@@ -159,7 +159,8 @@ Bitte lächeln!
 
 37
 00:04:33,556 --> 00:04:36,142
-Ich konnte mich nicht entscheiden, wie ich aussehen will.
+Ich konnte mich nicht entscheiden,
+wie ich aussehen will.
 
 38
 00:04:36,405 --> 00:04:38,699
@@ -366,7 +367,8 @@ das Oiroke no Jutsu beibringen,
 
 85
 00:07:43,927 --> 00:07:46,040
-mit dem du meinen Opa, den Hokage, besiegt hast!
+mit dem du meinen Opa,
+den Hokage, besiegt hast!
 
 86
 00:07:46,712 --> 00:07:48,381
@@ -374,7 +376,7 @@ Das ist doch ein Witz.
 
 87
 00:07:48,656 --> 00:07:51,197
-Bitte, Boss! Sag, dass du's machst!
+Bitte, Boss! Sag, dass du’s machst!
 
 88
 00:07:51,445 --> 00:07:52,445
@@ -557,8 +559,8 @@ Steh mir nicht im Weg!
 
 129
 00:10:36,282 --> 00:10:40,328
-Ein Hokage muss zuerst Tugend,
-Ehre, Etikette, Weisheit, Loyalität, Glauben kennen,
+Ein Hokage muss zuerst Tugend, Ehre,
+Etikette, Weisheit, Loyalität, Glauben kennen,
 
 130
 00:10:40,353 --> 00:10:41,938
@@ -762,7 +764,7 @@ Ab jetzt bist du mein Rivale.
 175
 00:14:16,034 --> 00:14:19,909
 Pech für dich, ich schließe morgen
-die Ninja Academy ab!
+die Ninja Akademie ab!
 
 176
 00:14:20,726 --> 00:14:26,248
@@ -1113,8 +1115,8 @@ seine größte Stärke sein.
 
 255
 00:21:45,636 --> 00:21:49,870
-Die Zeit wird kommen, in der das
-Dorf versteckt unter den Blättern seine Güte braucht.
+Die Zeit wird kommen, in der das Dorf versteckt
+unter den Blättern seine Güte braucht.
 
 256
 00:21:50,985 --> 00:21:54,765
@@ -1182,12 +1184,12 @@ noch wie ein Kind behandeln?!</i>
 270
 00:23:50,054 --> 00:23:53,223
 <i>Genau … Ich bin keine Schülerin
-der Academy mehr …</i>
+der Akademie mehr …</i>
 
 271
 00:23:54,484 --> 00:23:57,362
-<i>Ich bin eine Kunoichi des Dorfes versteckt unter den Blättern,
-Sakura Haruno!</i>
+<i>Ich bin eine Kunoichi des Dorfes versteckt</i>
+<i>unter den Blättern, Sakura Haruno!</i>
 
 272
 00:23:58,021 --> 00:23:59,022
@@ -1767,7 +1769,7 @@ Dafür würde ich alles tun.
 
 409
 00:32:57,896 --> 00:33:00,188
-Ich halt's nicht mehr aus, also …
+Ich halt’s nicht mehr aus, also …
 
 410
 00:33:01,967 --> 00:33:03,953
@@ -1836,7 +1838,7 @@ Bist du bereit?
 
 425
 00:34:08,127 --> 00:34:10,534
-Ich kann's kaum erwarten!
+Ich kann’s kaum erwarten!
 
 426
 00:34:11,425 --> 00:34:13,505
@@ -2117,7 +2119,8 @@ die man warten muss, bis die Ramen fertig sind.
 
 491
 00:38:14,189 --> 00:38:16,275
-Mein Hobby ist, Ramen zu essen und zu vergleichen!
+Mein Hobby ist,
+Ramen zu essen und zu vergleichen!
 
 492
 00:38:16,926 --> 00:38:18,803
@@ -2213,7 +2216,7 @@ und einen bestimmten Mann zu töten!
 
 514
 00:39:23,133 --> 00:39:24,133
-<i>Hab ich's mir doch gedacht …</i>
+<i>Hab ich’s mir doch gedacht …</i>
 
 515
 00:39:25,183 --> 00:39:26,183
@@ -2241,7 +2244,7 @@ Eine Überlebensübung.
 
 521
 00:39:40,297 --> 00:39:43,050
-Wir hatten an der Academy
+Wir hatten an der Akademie
 jede Menge Überlebenstraining!
 
 522
@@ -2277,7 +2280,7 @@ als Genin angenommen.
 529
 00:40:11,326 --> 00:40:14,913
 Die übrigen 18 werden
-zurück an die Academy geschickt.
+zurück an die Akademie geschickt.
 
 530
 00:40:15,456 --> 00:40:19,043
@@ -2448,7 +2451,7 @@ weil er die Mission nicht geschafft hat …
 
 568
 00:42:48,436 --> 00:42:49,896
-und geht zurück an die Academy.
+und geht zurück an die Akademie.
 
 569
 00:42:51,069 --> 00:42:52,863
@@ -2804,7 +2807,7 @@ hinter sich gelangen.“
 
 651
 00:48:10,632 --> 00:48:12,384
-Stimmt's, Kakashi-sensei?
+Stimmt’s, Kakashi-sensei?
 
 652
 00:48:13,016 --> 00:48:14,351
@@ -2925,7 +2928,8 @@ er greift einen selbst an.</i>
 
 679
 00:49:39,109 --> 00:49:40,944
-<i>Er hat Narutos eigenen Angriff gegen ihn verwendet.</i>
+<i>Er hat Narutos eigenen</i>
+<i>Angriff gegen ihn verwendet.</i>
 
 680
 00:49:47,270 --> 00:49:48,270
@@ -3222,7 +3226,8 @@ Shinobi-Kampftechnik Nummer drei: Ninjutsu.
 
 748
 00:55:28,582 --> 00:55:30,501
-Na, wie ist das? Du kannst dich nicht bewegen, was?
+Na, wie ist das?
+Du kannst dich nicht bewegen, was?
 
 749
 00:55:32,431 --> 00:55:37,228
@@ -3281,7 +3286,7 @@ Sasuke?
 
 762
 00:56:35,184 --> 00:56:35,977
-Dir geht's gut!
+Dir geht’s gut!
 
 763
 00:56:36,002 --> 00:56:37,712
@@ -3366,7 +3371,8 @@ Ich muss stärker werden als dieser Mann …
 
 780
 00:57:52,053 --> 00:57:54,806
-Ich kann es mir nicht leisten, hier aufgehalten zu werden.
+Ich kann es mir nicht leisten,
+hier aufgehalten zu werden.
 
 781
 00:57:57,642 --> 00:58:00,228
@@ -3384,7 +3390,7 @@ Oh, oh, eure Mägen knurren …
 784
 00:58:17,537 --> 00:58:21,499
 Also, ihr müsst nicht
-zurück an die Academy.
+zurück an die Akademie.
 
 785
 00:58:23,751 --> 00:58:25,044
@@ -3429,7 +3435,8 @@ Machst du dir Sorgen um ihn?
 
 794
 00:59:01,878 --> 00:59:04,839
-Ich habe ein Gerücht gehört, das mir Sorgen macht.
+Ich habe ein Gerücht gehört,
+das mir Sorgen macht.
 
 795
 00:59:10,833 --> 00:59:11,833
@@ -3627,7 +3634,8 @@ So etwas passiert.
 
 838
 01:01:43,470 --> 01:01:45,097
-Zusätzlich dazu, dass eine Geisel genommen wird,
+Zusätzlich dazu,
+dass eine Geisel genommen wird,
 
 839
 01:01:45,122 --> 01:01:47,688
@@ -3660,7 +3668,7 @@ Das ist es! Das ist es! Das gefällt mir!
 
 845
 01:02:08,188 --> 01:02:11,399
-Ich hab's beschlossen! Ich lasse meinen Namen
+Ich hab’s beschlossen! Ich lasse meinen Namen
 auch in diesen Stein gravieren!
 
 846
@@ -3774,8 +3782,8 @@ vielleicht etwas schwierig …
 
 870
 01:04:23,052 --> 01:04:26,930
-Dass er schwierig ist, verstehe ich, aber … niemand?
-Hat noch nie jemand bestanden?
+Dass er schwierig ist, verstehe ich, aber …
+niemand? Hat noch nie jemand bestanden?
 
 871
 01:04:27,583 --> 01:04:28,250
@@ -3783,7 +3791,8 @@ Genau …
 
 872
 01:04:28,502 --> 01:04:31,963
-Kakashi hat noch nie einen Schüler bestehen lassen.
+Kakashi hat noch nie
+einen Schüler bestehen lassen.
 
 873
 01:04:32,339 --> 01:04:33,339
@@ -3867,7 +3876,7 @@ Er ist … Er ist … irgendwie … cool …
 
 892
 01:05:54,450 --> 01:05:55,868
-Das war's mit der Übung …
+Das war’s mit der Übung …
 
 893
 01:05:56,245 --> 01:05:57,246
@@ -3883,7 +3892,7 @@ Jawohl!
 
 896
 01:06:05,457 --> 01:06:09,461
-Ich hab's geschafft! Ich bin ein Ninja!
+Ich hab’s geschafft! Ich bin ein Ninja!
 Ninja! Ninja!
 
 897

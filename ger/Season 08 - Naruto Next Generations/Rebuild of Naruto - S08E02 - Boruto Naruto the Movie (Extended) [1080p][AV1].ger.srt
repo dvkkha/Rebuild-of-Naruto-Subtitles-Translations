@@ -41,8 +41,8 @@ Kaguya versiegeln …</i>
 
 10
 00:01:58,952 --> 00:02:01,329
-– <i>Rikudō: Chibaku Tensei (Sechs Pfade: Planetare Verwüstung)!</i>
-– <i>Rikudō: Chibaku Tensei!</i>
+– Rikudō: Chibaku Tensei!
+– Rikudō: Chibaku Tensei!
 
 11
 00:02:03,373 --> 00:02:07,836
@@ -351,7 +351,8 @@ Na ja, das ist zu erwarten, oder?
 
 79
 00:07:54,098 --> 00:07:56,893
-Oh, tut mir leid, falls wir dich gekränkt haben.
+Oh, tut mir leid,
+falls wir dich gekränkt haben.
 
 80
 00:07:57,101 --> 00:07:59,228
@@ -636,8 +637,8 @@ etwas passiert?
 
 146
 00:12:07,229 --> 00:12:11,274
-Du kommst immer hierher, um den Kopf
-freizubekommen, wenn etwas passiert, junger Herr.
+Du kommst immer hierher, um den Kopf frei-
+zubekommen, wenn etwas passiert, junger Herr.
 
 147
 00:12:11,605 --> 00:12:12,898
@@ -709,8 +710,8 @@ weil ich das will.
 
 162
 00:12:59,820 --> 00:13:03,783
-Wer braucht so einen blöden Papa,
-der den Geburtstag seines eigenen Kindes vergisst?
+Wer braucht so einen blöden Papa, der den
+Geburtstag seines eigenen Kindes vergisst?
 
 163
 00:13:04,992 --> 00:13:10,414
@@ -1500,8 +1501,8 @@ Das will ich ja.
 
 340
 00:22:40,552 --> 00:22:43,055
-Aber niemand behandelt mich wie einen Erwachsenen,
-und das macht mich wütend.
+Aber niemand behandelt mich wie einen
+Erwachsenen, und das macht mich wütend.
 
 341
 00:22:44,295 --> 00:22:47,048
@@ -1660,8 +1661,8 @@ Weißer Zetsu?
 
 377
 00:25:26,477 --> 00:25:29,589
-Du meinst die Dinger, gegen die Papa und
-die anderen im Großen Ninjakrieg gekämpft haben?!
+Du meinst die Dinger, gegen die Papa und die
+anderen im Großen Ninjakrieg gekämpft haben?!
 
 378
 00:25:29,836 --> 00:25:32,255
@@ -1897,8 +1898,8 @@ zehn Jahren verloren.
 
 431
 00:29:34,802 --> 00:29:38,347
-Diese Knospe ist vertrocknet,
-und ich glaube nicht, dass sie überhaupt aktiv ist.
+Diese Knospe ist vertrocknet, und ich glaube
+nicht, dass sie überhaupt aktiv ist.
 
 432
 00:29:39,429 --> 00:29:42,557
@@ -1985,8 +1986,8 @@ Hä? Das ist –
 
 451
 00:30:28,279 --> 00:30:31,240
-Mit anderen Worten,
-wir müssen davon ausgehen, dass es weitere gibt.
+Mit anderen Worten, wir müssen davon
+ausgehen, dass es weitere gibt.
 
 452
 00:30:32,065 --> 00:30:34,776
@@ -2031,7 +2032,7 @@ diesen Ort nicht einfach lassen.
 461
 00:30:56,339 --> 00:30:59,384
 Wenn sich jemand darum kümmert,
-muss es ein Jōnin wie ich sein.
+muss es ein Jonin wie ich sein.
 
 462
 00:31:00,301 --> 00:31:03,054
@@ -2271,7 +2272,8 @@ Nein, er kommt!
 
 515
 00:34:09,233 --> 00:34:10,943
-Wir gehen genau so vor, wie ich es erklärt habe!
+Wir gehen genau so vor,
+wie ich es erklärt habe!
 
 516
 00:34:11,242 --> 00:34:12,910
@@ -2440,7 +2442,8 @@ Na gut, jetzt!
 
 555
 00:37:46,082 --> 00:37:47,959
-Das Beste habe ich mir für den Schluss aufgehoben!
+Das Beste habe ich mir für
+den Schluss aufgehoben!
 
 556
 00:37:48,042 --> 00:37:49,210
@@ -2661,7 +2664,8 @@ Papa ist –?!
 
 606
 00:41:18,377 --> 00:41:20,921
-Das habe ich auch von meinem Elternteil gehört …
+Das habe ich auch von meinem
+Elternteil gehört …
 
 607
 00:41:21,630 --> 00:41:24,771
@@ -2900,7 +2904,7 @@ Es steht sogar in unseren Schulbüchern.
 658
 00:44:19,391 --> 00:44:22,311
 <i>Kommen wir nun
-zur Chūnin-Prüfung,</i>
+zur Chunin-Prüfung,</i>
 
 659
 00:44:22,336 --> 00:44:27,116
@@ -2978,7 +2982,7 @@ Ich hätte nie gedacht, dass ich Ninja werde …
 
 676
 00:45:27,948 --> 00:45:30,368
-Und jetzt bin ich ein Chūnin.
+Und jetzt bin ich ein Chunin.
 
 677
 00:45:30,493 --> 00:45:31,953
@@ -3022,7 +3026,7 @@ Das ist mir echt völlig egal.
 
 686
 00:45:51,628 --> 00:45:55,173
-Chūnin, Jōnin …
+Chunin, Jonin …
 Das ist doch so was wie ein Führerschein, oder?
 
 687
@@ -3157,7 +3161,7 @@ Er ist so anstrengend.
 716
 00:47:18,362 --> 00:47:22,825
 Ich habe die Anmeldungen für die
-diesjährige Chūnin-Prüfung mitgebracht.
+diesjährige Chunin-Prüfung mitgebracht.
 
 717
 00:47:23,391 --> 00:47:27,186
@@ -3213,7 +3217,7 @@ Triglyceriden Geduld zu haben?
 728
 00:47:51,995 --> 00:47:53,914
 Ich rede von
-der Chūnin-Prüfung.
+der Chunin-Prüfung.
 
 729
 00:47:54,439 --> 00:47:56,567
@@ -3243,7 +3247,7 @@ Mir geht’s gut.
 
 735
 00:48:11,843 --> 00:48:15,013
-Die Chūnin-Prüfung steht bevor.
+Die Chunin-Prüfung steht bevor.
 Ich muss das irgendwie schaffen.
 
 736
@@ -3270,7 +3274,7 @@ Was denn?
 
 741
 00:48:29,641 --> 00:48:31,518
-Für die kommende Chūnin-Prüfung
+Für die kommende Chunin-Prüfung
 
 742
 00:48:31,518 --> 00:48:33,770
@@ -3349,7 +3353,7 @@ Hä?
 
 759
 00:49:18,156 --> 00:49:20,825
-Die Chūnin-Prüfung ist
+Die Chunin-Prüfung ist
 keine Vorführung.
 
 760
@@ -3401,7 +3405,7 @@ aus ihm selbst kam.
 770
 00:49:46,468 --> 00:49:49,513
 Aber der Zweck der
-Chūnin-Prüfung ist es,
+Chunin-Prüfung ist es,
 
 771
 00:49:49,538 --> 00:49:53,459
@@ -3557,8 +3561,8 @@ Natürlich ist das nicht in Ordnung!
 
 806
 00:51:37,204 --> 00:51:40,290
-Ich habe mir Sorgen gemacht und bin hergekommen,
-und was höre ich dich sagen?!
+Ich habe mir Sorgen gemacht und bin
+hergekommen, und was höre ich dich sagen?!
 
 807
 00:51:40,499 --> 00:51:42,876
@@ -3799,7 +3803,7 @@ Na ja, ja …
 
 862
 00:53:54,203 --> 00:53:56,205
-Chūnin zu werden, ist mir
+Chunin zu werden, ist mir
 völlig egal.
 
 863
@@ -4195,7 +4199,8 @@ Was zum Teufel machen Sie?!
 
 954
 01:00:14,762 --> 01:00:16,681
-Deine Mutter hat gerade gesagt, du sollst warten.
+Deine Mutter hat gerade gesagt,
+du sollst warten.
 
 955
 01:00:16,848 --> 01:00:18,641
@@ -4259,7 +4264,7 @@ Das war einfach nicht möglich.
 969
 01:01:18,794 --> 01:01:21,505
 Die Vorbereitungen für
-die Chūnin-Prüfung hängen hinterher …
+die Chunin-Prüfung hängen hinterher …
 
 970
 01:01:21,815 --> 01:01:24,818
@@ -4524,7 +4529,7 @@ Ich muss es sofort beherrschen!
 
 1031
 01:05:01,048 --> 01:05:06,127
-Du willst es also für die Chūnin-Prüfung lernen
+Du willst es also für die Chunin-Prüfung lernen
 und den Siebten Hokage überraschen.
 
 1032
@@ -4634,7 +4639,7 @@ diesmal bleiben?
 
 1056
 01:06:33,775 --> 01:06:35,903
-Bis eure Chūnin-Prüfung vorbei ist.
+Bis eure Chunin-Prüfung vorbei ist.
 
 1057
 01:06:38,231 --> 01:06:40,650
@@ -4805,7 +4810,8 @@ falschen Schluss gezogen.
 
 1095
 01:09:33,279 --> 01:09:34,822
-Ich habe nicht gesagt, dass er durchgefallen ist.
+Ich habe nicht gesagt,
+dass er durchgefallen ist.
 
 1096
 01:09:35,614 --> 01:09:37,783
@@ -4889,7 +4895,7 @@ Verstehe. Das ist schön zu hören.
 
 1115
 01:11:02,368 --> 01:11:04,161
-Allerdings darfst du während der Chūnin-Prüfung
+Allerdings darfst du während der Chunin-Prüfung
 
 1116
 01:11:04,298 --> 01:11:07,634
@@ -5024,7 +5030,7 @@ kritisieren oder so, aber …
 
 1145
 01:13:48,587 --> 01:13:50,964
-Die Chūnin-Prüfung
+Die Chunin-Prüfung
 steht bevor.
 
 1146
@@ -5034,7 +5040,7 @@ keine Zeit für so etwas ist?!
 
 1147
 01:13:55,006 --> 01:13:56,883
-Das ist alles für die Chūnin-Prüfung!
+Das ist alles für die Chunin-Prüfung!
 
 1148
 01:13:57,167 --> 01:13:59,294
@@ -5064,7 +5070,7 @@ Was meinst du mit „was“?
 
 1154
 01:14:12,786 --> 01:14:16,495
-Es geht darum, die Chūnin-Prüfung
+Es geht darum, die Chunin-Prüfung
 mit Stil zu gewinnen!
 
 1155
@@ -5201,7 +5207,7 @@ Chakra bei ihm gespürt.
 1185
 01:15:58,536 --> 01:16:01,497
 Er sagte, er nimmt
-an der Chūnin-Prüfung teil.
+an der Chunin-Prüfung teil.
 
 1186
 01:16:01,928 --> 01:16:04,556
@@ -5227,8 +5233,8 @@ Wow!
 
 1191
 01:16:47,170 --> 01:16:49,506
-Wie erwartet,
-dieses wissenschaftliche Ninja-Werkzeug ist praktisch!
+Wie erwartet, dieses wissenschaftliche
+Ninja-Werkzeug ist praktisch!
 
 1192
 01:17:02,348 --> 01:17:04,187
@@ -5255,8 +5261,8 @@ Boruto bewundert dich sehr.
 
 1197
 01:17:18,994 --> 01:17:21,246
-Es ist genau das Gegenteil davon, was
-er für seinen Vater, Meister Siebter, empfindet.
+Es ist genau das Gegenteil davon, was er für
+seinen Vater, Meister Siebter, empfindet.
 
 1198
 01:17:22,205 --> 01:17:25,751
@@ -5426,7 +5432,8 @@ Kaguya zuständig war?
 
 1235
 01:19:42,139 --> 01:19:44,558
-Ich kann es kaum erwarten, das Chakra zu bekommen.
+Ich kann es kaum erwarten,
+das Chakra zu bekommen.
 
 1236
 01:19:46,099 --> 01:19:48,894
@@ -5466,11 +5473,11 @@ in ihren Körper aufgenommen haben,
 
 1244
 01:20:16,087 --> 01:20:17,714
-nennt man Jinchūriki.
+nennt man Jinchuriki.
 
 1245
 01:20:18,840 --> 01:20:22,344
-„Jinchūriki“ besitzen also Chakra?
+„Jinchuriki“ besitzen also Chakra?
 
 1246
 01:20:22,761 --> 01:20:23,720
@@ -5482,7 +5489,7 @@ Und aus irgendeinem Grund
 
 1248
 01:20:25,458 --> 01:20:28,419
-haben diese Jinchūriki
+haben diese Jinchuriki
 gewaltiges Chakra.
 
 1249
@@ -5498,7 +5505,7 @@ tun sehr amüsante Dinge.
 1251
 01:20:37,020 --> 01:20:39,314
 Zurzeit
-gibt es zwei Jinchūriki.
+gibt es zwei Jinchuriki.
 
 1252
 01:20:39,402 --> 01:20:43,073
@@ -5558,7 +5565,7 @@ Die Zeit ist nah.
 
 1264
 01:21:23,280 --> 01:21:25,657
-Das hier ist ein Jinchūriki?
+Das hier ist ein Jinchuriki?
 
 1265
 01:21:25,907 --> 01:21:28,201
@@ -5572,7 +5579,7 @@ hat er außergewöhnliche Stärke.
 
 1267
 01:21:34,124 --> 01:21:37,002
-Ganz genau, ich bin ein Jinchūriki ♪
+Ganz genau, ich bin ein Jinchuriki ♪
 
 1268
 01:21:37,377 --> 01:21:40,046
@@ -5628,7 +5635,7 @@ die Gestalt einer unansehnlichen Bestie.
 
 1280
 01:22:56,623 --> 01:22:58,208
-<i>Bijūdama!</i>
+<i>Bijū-dama!</i>
 
 1281
 01:22:59,487 --> 01:23:01,280
@@ -5636,7 +5643,7 @@ Kannst du dich noch bewegen?
 
 1282
 01:23:14,891 --> 01:23:18,687
-<i>Der Kerl hat das Bijūdama
+<i>Der Kerl hat das Bijū-dama
 einfach so geschnappt!</i>
 
 1283
@@ -5697,8 +5704,8 @@ erspart geblieben.
 
 1295
 01:24:37,307 --> 01:24:42,170
-Kaguya hat offenbar eine Zuneigung zu jemandem
-von diesem Planeten entwickelt und uns verraten.
+Kaguya hat offenbar Zuneigung zu jemandem
+von diesem Planeten gefasst und uns verraten.
 
 1296
 01:24:42,729 --> 01:24:45,899
@@ -5761,7 +5768,7 @@ Na, na …
 
 1309
 01:25:27,148 --> 01:25:29,317
-Es gibt noch einen Jinchūriki.
+Es gibt noch einen Jinchuriki.
 
 1310
 01:25:29,400 --> 01:25:31,778
@@ -5780,7 +5787,7 @@ Chakra, das wir suchen.
 
 1313
 01:25:47,919 --> 01:25:49,629
-Endlich ist die Chūnin-Prüfung da.
+Endlich ist die Chunin-Prüfung da.
 
 1314
 01:25:50,797 --> 01:25:52,590
@@ -5999,7 +6006,7 @@ wissenschaftliche Ninja-Werkzeug zu Hilfe.</i>
 
 1363
 01:28:51,227 --> 01:28:53,146
-Morgen ist die Chūnin-Prüfung …
+Morgen ist die Chunin-Prüfung …
 
 1364
 01:28:56,786 --> 01:28:58,585
@@ -6218,7 +6225,7 @@ Wir beginnen nun
 
 1413
 01:31:46,819 --> 01:31:50,531
-die erste Chūnin-Prüfung
+die erste Chunin-Prüfung
 der Fünf Verbündeten Dörfer!
 
 1414
@@ -6299,8 +6306,8 @@ um zwölf Uhr im Prüfungsbereich A.
 
 1431
 01:32:39,789 --> 01:32:46,921
-Bis dahin gehört die Zeit euch.
-Nutzt sie, um euch auszuruhen oder zu trainieren!
+Bis dahin gehört die Zeit euch. Nutzt sie,
+um euch auszuruhen oder zu trainieren!
 
 1432
 01:32:47,630 --> 01:32:48,631
@@ -6308,7 +6315,7 @@ Weggetreten!
 
 1433
 01:32:50,049 --> 01:32:52,927
-Zwei Chūnin-Prüfungs-Cheer-Burger-Menüs,
+Zwei Chunin-Prüfungs-Cheer-Burger-Menüs,
 richtig?
 
 1434
@@ -6321,7 +6328,8 @@ Schon wieder Burger? An so einem Tag?
 
 1436
 01:32:59,767 --> 01:33:02,353
-Es heißt doch, mit leerem Magen zieht man nicht in den Krieg!
+Es heißt doch, mit leerem Magen
+zieht man nicht in den Krieg!
 
 1437
 01:33:02,562 --> 01:33:05,982
@@ -6484,7 +6492,8 @@ Was bringt es, hier zu kämpfen?
 
 1474
 01:35:00,596 --> 01:35:02,556
-Tut mir leid, unser drittes Mitglied ist jetzt da.
+Tut mir leid,
+unser drittes Mitglied ist jetzt da.
 
 1475
 01:35:03,557 --> 01:35:04,975
@@ -6594,11 +6603,12 @@ Frieden herrscht,
 1499
 01:36:20,593 --> 01:36:23,637
 aber dadurch ist die Zahl
-der Chūnin gesunken.
+der Chunin gesunken.
 
 1500
 01:36:24,638 --> 01:36:27,975
-Wir brauchen frisches Blut aus diesen Prüfungen.
+Wir brauchen frisches
+Blut aus diesen Prüfungen.
 
 1501
 01:36:28,768 --> 01:36:32,188
@@ -6720,7 +6730,8 @@ auch nur um eine Sekunde, wird –
 
 1527
 01:37:58,877 --> 01:38:01,672
-Oh … Ich war noch nicht fertig mit der Erklärung …
+Oh … Ich war noch nicht fertig
+mit der Erklärung …
 
 1528
 01:38:02,528 --> 01:38:05,489
@@ -6787,8 +6798,8 @@ dem Genbu-Trio!
 
 1542
 01:39:01,344 --> 01:39:04,180
-<i>Ninpō: Genbu Rokkō Haōjin:
-Dai Hyakuhashiki (Genbu-Winterwind-Kaiserformation)!</i>
+<i>Ninpō: Genbu Rokkō Haōjin: Dai Hyakuhashiki</i>
+<i>(Genbu-Winterwind-Kaiserformation)!</i>
 
 1543
 01:39:04,663 --> 01:39:06,498
@@ -7005,7 +7016,8 @@ Militärstrategie-Handbuchs.
 
 1592
 01:42:35,538 --> 01:42:37,791
-Wer hätte gedacht, dass es eine fünfte Schriftrolle gibt …!
+Wer hätte gedacht,
+dass es eine fünfte Schriftrolle gibt …!
 
 1593
 01:42:37,953 --> 01:42:39,371
@@ -7148,7 +7160,8 @@ einen fünften Band.
 
 1625
 01:45:01,928 --> 01:45:04,556
-„Diejenigen, die schwarz werden, fallen durch …“
+„Diejenigen, die schwarz
+werden, fallen durch …“
 
 1626
 01:45:05,430 --> 01:45:06,848
@@ -7195,7 +7208,7 @@ beflecken lassen.
 1635
 01:45:32,075 --> 01:45:35,328
 Wer so mutlos ist,
-verdient es nicht, Chūnin zu werden.
+verdient es nicht, Chunin zu werden.
 
 1636
 01:45:37,858 --> 01:45:40,652
@@ -7218,12 +7231,12 @@ Lage gedrängt worden seid.
 
 1640
 01:45:47,610 --> 01:45:49,946
-Diejenigen, die nicht in die Tinte gefallen sind,
-haben die richtige Wahl getroffen.
+Diejenigen, die nicht in die Tinte gefallen
+sind, haben die richtige Wahl getroffen.
 
 1641
 01:45:51,218 --> 01:45:54,305
-Die erste Runde der Chūnin-Prüfung
+Die erste Runde der Chunin-Prüfung
 ist hiermit beendet!
 
 1642
@@ -7482,7 +7495,7 @@ Verstehe …
 1700
 01:50:05,625 --> 01:50:08,086
 Dann bleibt uns wohl nichts anderes übrig,
-als die Chūnin-Prüfung zu verschieben.
+als die Chunin-Prüfung zu verschieben.
 
 1701
 01:50:08,474 --> 01:50:12,979
@@ -8050,7 +8063,8 @@ also was gibt es da zu feiern?
 
 1832
 01:59:25,268 --> 01:59:28,062
-H-He, ich habe doch gesagt, ich brauche kein Abendessen.
+H-He, ich habe doch gesagt,
+ich brauche kein Abendessen.
 
 1833
 01:59:30,439 --> 01:59:31,482
@@ -8224,8 +8238,8 @@ Sie wird als Turnier ausgetragen.
 
 1873
 02:03:29,809 --> 02:03:33,938
-In der ersten Runde haben wir Teamkameraden
-absichtlich nicht gegeneinander antreten lassen …
+In der ersten Runde ließen wir Teamkameraden
+absichtlich nicht gegeneinander antreten …
 
 1874
 02:03:34,404 --> 02:03:37,159
@@ -8343,7 +8357,8 @@ Heh, deinen Rat brauche ich nicht.
 
 1900
 02:05:36,138 --> 02:05:40,184
-Ich zerquetsche Mitsuki einfach in meinem Kampf.
+Ich zerquetsche Mitsuki
+einfach in meinem Kampf.
 
 1901
 02:05:40,726 --> 02:05:44,605
@@ -8456,7 +8471,7 @@ seinen kostbaren Nachwuchs antreten lassen …
 
 1926
 02:07:59,550 --> 02:08:03,538
-und sie zu Chūnin machen,
+und sie zu Chunin machen,
 da kann man nichts machen.
 
 1927
@@ -8495,7 +8510,7 @@ Hmm, mal sehen …
 1935
 02:08:27,768 --> 02:08:31,146
 Weckt das nicht Erinnerungen
-an unsere Chūnin-Prüfung?
+an unsere Chunin-Prüfung?
 
 1936
 02:08:31,563 --> 02:08:34,608
@@ -8796,7 +8811,8 @@ leicht verlagere,
 
 2005
 02:12:57,771 --> 02:13:00,024
-wenn ich mich drehe, um meinen Schatten zu steuern!
+wenn ich mich drehe,
+um meinen Schatten zu steuern!
 
 2006
 02:13:00,832 --> 02:13:03,585
@@ -8866,7 +8882,7 @@ Shikadai!
 
 2021
 02:13:52,259 --> 02:13:56,013
-Ich dachte, als Sohn von Frau Temari
+Ich dachte, als Sohn von Lady Temari
 hättest du etwas drauf.
 
 2022
@@ -9460,7 +9476,8 @@ Autsch!
 
 2157
 02:23:23,871 --> 02:23:26,165
-Dabei habe ich mir gerade die Nägel machen lassen.
+Dabei habe ich mir gerade
+die Nägel machen lassen.
 
 2158
 02:23:26,249 --> 02:23:27,584
@@ -9639,7 +9656,7 @@ Ich setze das echt total ungern ein, aber …
 
 2198
 02:28:17,790 --> 02:28:20,835
-– Los –!
+– Los …!
 – Los, Chōchō!
 
 2199
@@ -9775,7 +9792,7 @@ bei der Ehre meines Vaters.
 2229
 02:30:01,978 --> 02:30:04,730
 Es wird dir leidtun, wenn du versuchst,
-das abzuziehen, was du in der ersten Runde gemacht hast.
+das von der ersten Runde abzuziehen.
 
 2230
 02:30:05,091 --> 02:30:07,018
@@ -10081,8 +10098,8 @@ Das war gefährlich.
 
 2299
 02:34:14,313 --> 02:34:18,275
-Ich wollte das beenden, bevor du
-dein Kagemane no Jutsu (Schattenlähmung) einsetzt!
+Ich wollte das beenden, bevor du dein
+Kagemane no Jutsu (Schattenlähmung) einsetzt!
 
 2300
 02:34:19,568 --> 02:34:21,237
@@ -10408,7 +10425,7 @@ Du hast wohl recht …
 
 2374
 02:39:09,608 --> 02:39:11,902
-Chūnin zu werden, ist wohl nicht
+Chunin zu werden, ist wohl nicht
 so unser Ding.
 
 2375
@@ -10488,8 +10505,8 @@ ihr extra spezielles Kalbi!
 
 2392
 02:39:58,287 --> 02:40:01,290
-Halt dich solange mit den Kartoffelchips
-mit extra speziellem Kalbi-Geschmack über Wasser.
+Halt dich solange mit den Kartoffelchips mit
+extra speziellem Kalbi-Geschmack über Wasser.
 
 2393
 02:40:08,098 --> 02:40:08,723
@@ -10967,7 +10984,8 @@ mir das Chakra ausgeht.
 
 2500
 02:46:40,234 --> 02:46:42,945
-Stattdessen wolltest du alles auf einmal beenden.
+Stattdessen wolltest du alles
+auf einmal beenden.
 
 2501
 02:46:44,187 --> 02:46:46,064
@@ -11297,7 +11315,8 @@ Ja, du hast recht.
 
 2576
 02:51:39,723 --> 02:51:41,100
-Ich habe in meinen Händen keinen Widerstand gespürt.
+Ich habe in meinen Händen
+keinen Widerstand gespürt.
 
 2577
 02:51:45,398 --> 02:51:46,691
@@ -11328,8 +11347,8 @@ viel größer als das.
 
 2583
 02:51:58,338 --> 02:52:01,950
-Du hast bis jetzt nicht einen Schritt gemacht,
-und dann greifst du auf einen Doppelgänger zurück?
+Du hast bis jetzt keinen Schritt gemacht,
+und dann greifst du zu einem Doppelgänger?
 
 2584
 02:52:03,807 --> 02:52:05,184
@@ -11548,8 +11567,8 @@ Verdammt, warum?
 
 2633
 02:55:08,776 --> 02:55:12,363
-Hätten wir weitergemacht, hätte das
-meinem Elternteil Ungelegenheiten bereiten können.
+Hätten wir weitergemacht, hätte das meinem
+Elternteil Ungelegenheiten bereiten können.
 
 2634
 02:55:15,417 --> 02:55:17,544
@@ -11656,7 +11675,8 @@ gesagt habt, ihr habt Lust aufs Grillen …
 
 2657
 02:56:28,726 --> 02:56:31,645
-Klar, es ist schade, dass ihr verloren habt, aber …
+Klar, es ist schade,
+dass ihr verloren habt, aber …
 
 2658
 02:56:31,949 --> 02:56:35,473
@@ -11707,7 +11727,7 @@ Na gut.
 
 2669
 02:57:02,209 --> 02:57:04,878
-Euer Training für die nächste Chūnin-Prüfung
+Euer Training für die nächste Chunin-Prüfung
 hat schon begonnen.
 
 2670
@@ -12046,7 +12066,7 @@ die Mitleidsparty, okay?</i>
 2745
 03:00:49,865 --> 03:00:53,160
 Wir beginnen nun die Finalrunde
-der Chūnin-Prüfung!
+der Chunin-Prüfung!
 
 2746
 03:00:55,204 --> 03:00:56,705
@@ -12199,7 +12219,8 @@ Die beiden haben echt spektakuläre Moves!
 
 2779
 03:03:05,501 --> 03:03:06,710
-Aber sie haben es mit einem starken Gegner zu tun,
+Aber sie haben es mit einem
+starken Gegner zu tun,
 
 2780
 03:03:06,752 --> 03:03:08,587
@@ -12230,7 +12251,8 @@ Meine Eisenmauer ist undurchdringlich.
 
 2786
 03:03:36,782 --> 03:03:39,410
-Verstehe … Das ist mehr, als ich erwartet habe …
+Verstehe … Das ist mehr,
+als ich erwartet habe …
 
 2787
 03:03:39,785 --> 03:03:42,371
@@ -12575,7 +12597,8 @@ Tochter der Uchiha!
 
 2865
 03:08:37,634 --> 03:08:40,220
-<i>Satetsu: Kurogane no Tsubasa (Eisensand: Schwarze Eisenflügel)!</i>
+<i>Satetsu: Kurogane no Tsubasa</i>
+<i>(Eisensand: Schwarze Eisenflügel)!</i>
 
 2866
 03:08:42,440 --> 03:08:44,383
@@ -12659,7 +12682,8 @@ Halt die Klappe! Du weißt gar nichts!
 
 2885
 03:10:10,675 --> 03:10:13,011
-Macht er seinen Boruto Sutorīmu (Boruto-Strom)?!
+Macht er seinen Boruto Sutorīmu
+(Boruto-Strom)?!
 
 2886
 03:10:13,053 --> 03:10:15,138
@@ -12874,11 +12898,12 @@ Das ist …
 
 2936
 03:15:29,452 --> 03:15:31,788
-Er hat ein wissenschaftliches Ninja-Werkzeug benutzt,
+Er hat ein wissenschaftliches
+Ninja-Werkzeug benutzt,
 
 2937
 03:15:31,830 --> 03:15:35,500
-was bei der Chūnin-Prüfung
+was bei der Chunin-Prüfung
 verboten ist.
 
 2938
@@ -13059,8 +13084,8 @@ alle aus den Dörfern …
 
 2978
 03:18:11,558 --> 03:18:13,751
-Das war der perfekte Ort, um dieses unglaubliche
-wissenschaftliche Ninja-Werkzeug vorzuführen, und –
+Das war der perfekte Ort, um dieses tolle
+Wissenschafts-Ninja-Werkzeug vorzuführen, und –
 
 2979
 03:18:19,664 --> 03:18:21,916
@@ -13294,7 +13319,8 @@ man nicht genug Sand hat.
 
 3032
 03:23:11,412 --> 03:23:14,040
-Auf denselben Trick falle ich nicht zweimal herein!
+Auf denselben Trick falle
+ich nicht zweimal herein!
 
 3033
 03:23:15,607 --> 03:23:17,009
@@ -13550,7 +13576,8 @@ neu ordnen und verschönern.
 
 3090
 03:27:18,353 --> 03:27:21,106
-Da ist auch noch das Jutsu, das ich vorhin erlangt habe.
+Da ist auch noch das Jutsu,
+das ich vorhin erlangt habe.
 
 3091
 03:27:29,839 --> 03:27:30,840
@@ -13830,7 +13857,8 @@ so sehr um dich sorgt.
 
 3156
 03:34:57,870 --> 03:35:00,747
-<i>Vielleicht solltest du statt des heutigen Naruto</i>
+<i>Vielleicht solltest du statt</i>
+<i>des heutigen Naruto</i>
 
 3157
 03:35:00,881 --> 03:35:02,800
@@ -13915,8 +13943,8 @@ weil Kaguya aufgehört hatte, den
 
 3175
 03:36:17,240 --> 03:36:22,829
-Und Kaguya bereitete sich darauf vor,
-bei ihrer Ankunft anzugreifen, mehr oder weniger.
+Und Kaguya bereitete sich darauf vor, bei ihrer
+Ankunft anzugreifen, mehr oder weniger.
 
 3176
 03:36:23,388 --> 03:36:27,767
@@ -13925,7 +13953,8 @@ gewaltigen Mengen Chakra her.
 
 3177
 03:36:28,543 --> 03:36:30,796
-Deshalb hatten sie es auf den Achtschwänzigen abgesehen.
+Deshalb hatten sie es auf den
+Achtschwänzigen abgesehen.
 
 3178
 03:36:31,046 --> 03:36:37,302
@@ -13938,7 +13967,8 @@ Aber der Zeitpunkt ihres Angriffs …
 
 3180
 03:36:41,269 --> 03:36:44,313
-Sie haben die so wichtige Chūnin-Prüfung ruiniert.
+Sie haben die so wichtige
+Chunin-Prüfung ruiniert.
 
 3181
 03:36:44,910 --> 03:36:48,205
@@ -14028,7 +14058,8 @@ Wo ist Naruto?
 
 3200
 03:37:50,535 --> 03:37:53,413
-Die Schriftrolle hat ihren Aufenthaltsort verraten.
+Die Schriftrolle hat ihren
+Aufenthaltsort verraten.
 
 3201
 03:37:54,122 --> 03:37:56,208
@@ -14478,7 +14509,8 @@ habe ich am Ende meine Familie vernachlässigt …
 
 3306
 03:45:38,312 --> 03:45:40,689
-Und ich habe nicht einmal versucht, dich zu verstehen.
+Und ich habe nicht einmal versucht,
+dich zu verstehen.
 
 3307
 03:45:41,567 --> 03:45:42,401
@@ -14547,8 +14579,8 @@ Aber mein Stolz hat mich zurückgehalten …
 
 3322
 03:46:27,486 --> 03:46:32,032
-und ich habe nicht versucht, deine Seite zu sehen …
-und mich immer gegen dich gewehrt …
+und ich habe nicht versucht, deine Seite
+zu sehen … und mich immer gegen dich gewehrt …
 
 3323
 03:46:33,867 --> 03:46:36,244
@@ -14734,7 +14766,7 @@ Du darfst kein Ninjutsu gegen ihn einsetzen!
 3366
 03:50:00,011 --> 03:50:05,392
 Er hat jedes Jutsu absorbiert, das ich mit dem
-wissenschaftlichen Ninja-Werkzeug auf ihn geworfen habe.
+wissenschaftlichen Ninja-Werkzeug auf ihn warf.
 
 3367
 03:50:05,976 --> 03:50:08,318
@@ -14756,7 +14788,8 @@ Einfach gesagt …
 
 3371
 03:50:22,680 --> 03:50:26,475
-Du absorbierst Jutsu und gibst sie dann wieder ab … oder?
+Du absorbierst Jutsu und gibst
+sie dann wieder ab … oder?
 
 3372
 03:50:26,788 --> 03:50:31,084
@@ -14897,7 +14930,8 @@ Wie wäre es, wenn wir das jetzt beenden?
 
 3404
 03:53:02,819 --> 03:53:06,239
-Ihr Narren, die ihr es wagt, euch einem Gott zu widersetzen!
+Ihr Narren, die ihr es wagt,
+euch einem Gott zu widersetzen!
 
 3405
 03:53:08,533 --> 03:53:09,659
@@ -15139,7 +15173,8 @@ Wie haben die –?!
 
 3462
 04:00:43,082 --> 04:00:45,459
-Die müssen sich mit uns hereingeschlichen haben!
+Die müssen sich mit uns
+hereingeschlichen haben!
 
 3463
 04:00:48,784 --> 04:00:52,502
@@ -15424,7 +15459,8 @@ Du frecher Bengel!
 
 3528
 04:05:01,098 --> 04:05:04,601
-Ich weiß aber gar nicht, wie ich das gemacht habe …
+Ich weiß aber gar nicht,
+wie ich das gemacht habe …
 
 3529
 04:05:05,207 --> 04:05:07,126
@@ -15727,7 +15763,7 @@ Schaden an …</i>
 3599
 04:11:49,615 --> 04:11:51,909
 <i>und führte zur Absage
-der Chūnin-Prüfung.</i>
+der Chunin-Prüfung.</i>
 
 3600
 04:11:52,930 --> 04:11:54,974
@@ -15835,7 +15871,8 @@ Es tut mir leid.
 
 3624
 04:13:32,988 --> 04:13:34,782
-Ich habe gesagt, entschuldige dich nicht zuerst.
+Ich habe gesagt,
+entschuldige dich nicht zuerst.
 
 3625
 04:13:35,241 --> 04:13:36,617
@@ -15872,7 +15909,8 @@ Vor allem mein Papa!
 
 3633
 04:13:57,748 --> 04:14:00,251
-T-Trotzdem habe ich noch nicht gegen ihn verloren!
+T-Trotzdem habe ich noch
+nicht gegen ihn verloren!
 
 3634
 04:14:01,097 --> 04:14:04,100
@@ -15890,7 +15928,7 @@ die Gesichter aller Kerle,
 
 3637
 04:14:11,809 --> 04:14:12,977
-die an der Chūnin-Prüfung
+die an der Chunin-Prüfung
 teilgenommen haben?
 
 3638
@@ -16431,7 +16469,8 @@ für einen Shinobi?</i>
 
 3761
 04:21:22,470 --> 04:21:24,848
-<i>Es kommt darauf an, was man hier weiß und fühlt.</i>
+<i>Es kommt darauf an,</i>
+<i>was man hier weiß und fühlt.</i>
 
 3762
 04:21:25,335 --> 04:21:26,461
@@ -16444,7 +16483,7 @@ zur Wiederaufnahme</i>
 
 3764
 04:21:28,671 --> 04:21:30,215
-<i>der Chūnin-Auswahlprüfung?</i>
+<i>der Chunin-Auswahlprüfung?</i>
 
 3765
 04:21:30,590 --> 04:21:32,509
@@ -16631,8 +16670,8 @@ Der Zehnschwänzige wurde wiedererweckt.</i>
 
 3806
 04:33:04,815 --> 04:33:10,362
-<i>und der Fuchsgeist, das Kind und die
-Clans versiegelten gemeinsam den Zehnschwänzigen.</i>
+<i>und der Fuchsgeist, das Kind und die Clans</i>
+<i>versiegelten gemeinsam den Zehnschwänzigen.</i>
 
 3807
 04:33:11,172 --> 04:33:13,936

@@ -77,8 +77,8 @@ des Karmas dieser Welt durchtrennt.
 
 18
 00:01:19,994 --> 00:01:24,375
-Ich habe die Menschheit von ihrem
-Leid, ihrem Schmerz und ihrer Sinnlosigkeit befreit.
+Ich habe die Menschheit von ihrem Leid,
+ihrem Schmerz und ihrer Sinnlosigkeit befreit.
 
 19
 00:01:25,919 --> 00:01:28,463
@@ -224,8 +224,8 @@ an die Shinobi-Welt.
 
 50
 00:03:18,031 --> 00:03:23,494
-Auch wenn ich zugebe, dass ich
-diesen Vierten Großen Ninjakrieg ausgelöst habe …
+Auch wenn ich zugebe, dass ich diesen
+Vierten Großen Ninjakrieg ausgelöst habe …
 
 51
 00:03:23,750 --> 00:03:26,586
@@ -497,7 +497,8 @@ Mugen Tsukuyomi belegte,</i>
 
 112
 00:07:19,374 --> 00:07:23,086
-<i>hielt sie die Menschen am Leben und bewahrte sie …</i>
+<i>hielt sie die Menschen</i>
+<i>am Leben und bewahrte sie …</i>
 
 113
 00:07:23,818 --> 00:07:27,738
@@ -698,7 +699,8 @@ ist meine kostbare Kinderstube.
 
 158
 00:12:41,574 --> 00:12:44,543
-Ich kann nicht zulassen, dass es weiter beschädigt wird.
+Ich kann nicht zulassen,
+dass es weiter beschädigt wird.
 
 159
 00:12:45,522 --> 00:12:47,816
@@ -1068,7 +1070,8 @@ Es ist wie dieser Halt hier.
 
 245
 00:20:29,689 --> 00:20:32,525
-Wir haben beide die Kraft der Sechs Pfade erhalten.
+Wir haben beide die Kraft
+der Sechs Pfade erhalten.
 
 246
 00:20:33,148 --> 00:20:37,277
@@ -1125,7 +1128,8 @@ seine eigene Mama versiegelt?
 
 258
 00:22:09,695 --> 00:22:12,364
-Ich dachte, er hat den Zehnschwänzigen versiegelt …
+Ich dachte, er hat
+den Zehnschwänzigen versiegelt …
 
 259
 00:22:12,914 --> 00:22:16,918
@@ -1164,7 +1168,8 @@ während Mutter fort war.</i>
 
 267
 00:22:39,149 --> 00:22:42,706
-<i>ist die Geschichte von Mutters Wiederherstellung.</i>
+<i>ist die Geschichte</i>
+<i>von Mutters Wiederherstellung.</i>
 
 268
 00:22:42,731 --> 00:22:44,817
@@ -1393,7 +1398,8 @@ Besuch mich ab und zu.
 
 317
 00:27:49,618 --> 00:27:51,328
-Wir werden nicht so weit voneinander entfernt sein.
+Wir werden nicht so weit
+voneinander entfernt sein.
 
 318
 00:27:53,630 --> 00:27:56,216
@@ -1510,8 +1516,8 @@ Besetzung meiner Geschichte.</i>
 
 342
 00:29:25,972 --> 00:29:31,811
-<i>Ich überarbeitete das dumme Drehbuch,
-das Hagoromo geschrieben hatte, ein kleines bisschen.</i>
+<i>Ich habe Hagoromos dummes Drehbuch</i>
+<i>ein kleines bisschen umgeschrieben.</i>
 
 343
 00:29:32,187 --> 00:29:33,271
@@ -1655,8 +1661,8 @@ beseitigen würde.</i>
 
 374
 00:31:48,881 --> 00:31:54,662
-<i>Mit dem Mangekyō Sharingan kann man
-einen Zauber mit Zeitverzögerung in ein Auge legen.</i>
+<i>Mit dem Mangekyō Sharingan kann man einen</i>
+<i>Zauber mit Zeitverzögerung in ein Auge legen.</i>
 
 375
 00:31:55,169 --> 00:32:00,706
@@ -1670,8 +1676,8 @@ Auge das Izanagi angelegt.</i>
 
 377
 00:32:07,732 --> 00:32:11,988
-<i>Um den Preis seines rechten Auges schrieb
-Madara die Wirklichkeit um und kehrte ins Leben zurück.</i>
+<i>Um den Preis seines rechten Auges schrieb</i>
+<i>Madara die Wirklichkeit um und kehrte zurück.</i>
 
 378
 00:32:12,013 --> 00:32:14,974
@@ -1680,8 +1686,8 @@ als seinen Leichnam aus.</i>
 
 379
 00:32:17,783 --> 00:32:24,210
-<i>Er würgte das Fleisch hervor, das er Hashirama
-abgebissen hatte, und pfropfte es auf seine Wunde.</i>
+<i>Er würgte das Fleisch hervor, das er Hashirama</i>
+<i>abgebissen hatte, und pfropfte es auf.</i>
 
 380
 00:32:24,543 --> 00:32:28,630
@@ -1723,8 +1729,8 @@ Ich ließ es nur so aussehen.</i>
 
 388
 00:32:51,668 --> 00:32:57,067
-<i>„Wenn zwei Gegensätze zusammenwirken,
-bringen sie alle Dinge in diesem Universum hervor.“</i>
+<i>„Wenn zwei Gegensätze zusammenwirken, bringen</i>
+<i>sie alle Dinge in diesem Universum hervor.“</i>
 
 389
 00:32:57,600 --> 00:32:59,852
@@ -2048,7 +2054,8 @@ Das ist die Geschichte der Shinobi, du Narr!
 
 462
 00:37:39,924 --> 00:37:41,550
-<i>Der Ninja Nummer eins, wenn es ums Überraschen geht …</i>
+<i>Der Ninja Nummer eins,</i>
+<i>wenn es ums Überraschen geht …</i>
 
 463
 00:37:42,093 --> 00:37:44,822
@@ -2140,11 +2147,13 @@ Danke, Sasuke!
 
 484
 00:39:54,613 --> 00:39:57,491
-Tut mir leid, dass das Oiroke no Jutsu nicht gewirkt hat.
+Tut mir leid,
+dass das Oiroke no Jutsu nicht gewirkt hat.
 
 485
 00:39:58,687 --> 00:40:01,899
-Ich hatte nicht erwartet, dass so ein Jutsu wirkt.
+Ich hatte nicht erwartet,
+dass so ein Jutsu wirkt.
 
 486
 00:40:02,191 --> 00:40:03,818
@@ -2802,8 +2811,8 @@ und deine Hilfe etwas früher bekommen.
 
 634
 00:51:30,713 --> 00:51:35,759
-<i>Dieser Unterkörper ist ein Teil Madaras,
-nachdem er Jinchuriki des Zehnschwänzigen wurde.</i>
+<i>Dieser Unterkörper ist ein Teil Madaras,</i>
+<i>seit er Jinchuriki des Zehnschwänzigen wurde.</i>
 
 635
 00:51:36,579 --> 00:51:39,582
@@ -2836,7 +2845,8 @@ was genau hast du vor?
 
 641
 00:51:57,580 --> 00:51:59,624
-<i>Ich werde die Fingerzeichen für das Jutsu formen.</i>
+<i>Ich werde die Fingerzeichen</i>
+<i>für das Jutsu formen.</i>
 
 642
 00:52:00,176 --> 00:52:03,263
@@ -2881,7 +2891,8 @@ in ihre Dimension springen.
 
 651
 00:52:51,209 --> 00:52:54,337
-<i>Wir sind ihre Aufmerksamkeit also nicht wert, was?</i>
+<i>Wir sind ihre Aufmerksamkeit</i>
+<i>also nicht wert, was?</i>
 
 652
 00:52:55,589 --> 00:52:57,465
@@ -2921,8 +2932,8 @@ sie nicht mehr ablenken.</i>
 
 660
 00:53:23,783 --> 00:53:28,371
-<i>Wenn sie wieder durch dieses
-komische Fenster fliehen will, gehe ich mit rein.</i>
+<i>Wenn sie wieder durch dieses komische</i>
+<i>Fenster fliehen will, gehe ich mit rein.</i>
 
 661
 00:53:28,784 --> 00:53:31,071
@@ -3141,7 +3152,8 @@ Du hast recht.
 
 710
 00:57:18,057 --> 00:57:20,216
-<i>Tomogoroshi no Haikotsu (Mordende Knochenasche)!</i>
+<i>Tomogoroshi no Haikotsu</i>
+<i>(Mordende Knochenasche)!</i>
 
 711
 00:57:25,442 --> 00:57:26,484
@@ -4414,8 +4426,8 @@ Du wirst der Sechste Hokage, Kakashi.
 
 1007
 01:22:47,212 --> 01:22:51,591
-Ich weiß, du hast das Amt noch nicht angetreten,
-aber ich gebe dir dein Geschenk jetzt schon.
+Du hast das Amt zwar noch nicht angetreten,
+aber hier ist schon dein Geschenk.
 
 1008
 01:22:52,139 --> 01:22:55,183
@@ -4482,8 +4494,8 @@ Diesen Namen, Sharingan-Kakashi!
 
 1023
 01:23:51,777 --> 01:23:55,531
-<i>Senpō: Chō Bijū
-Rasenshuriken (Super-Biju-Rasen-Shuriken)!</i>
+<i>Senpō: Chō Biju
+Rasenshuriken (Super-Biju-Rasenshuriken)!</i>
 
 1024
 01:24:07,584 --> 01:24:08,710
@@ -4611,7 +4623,8 @@ Sharingan nicht mehr haben …
 
 1053
 01:26:16,087 --> 01:26:18,423
-Ich verstehe es nicht, aber er hat mich gerettet!
+Ich verstehe es nicht,
+aber er hat mich gerettet!
 
 1054
 01:26:20,466 --> 01:26:22,594
@@ -4852,7 +4865,8 @@ ist wirklich eine praktische Fähigkeit, Obito …</i>
 
 1107
 01:30:29,816 --> 01:30:31,902
-<i>Und jetzt kann ich auch diese Technik wiederbeleben!</i>
+<i>Und jetzt kann ich auch diese</i>
+<i>Technik wiederbeleben!</i>
 
 1108
 01:30:37,300 --> 01:30:38,683
@@ -4934,7 +4948,8 @@ Na gut!
 
 1126
 01:32:39,387 --> 01:32:41,681
-<i>Rikudō: Chibaku Tensei (Sechs Pfade: Planetare Verwüstung)!</i>
+<i>Rikudō: Chibaku Tensei (Sechs Pfade:</i>
+<i>Planetare Verwüstung)!</i>
 
 1127
 01:32:44,331 --> 01:32:49,249
@@ -5031,8 +5046,8 @@ versteckt und herumgeschlichen!
 
 1148
 01:35:24,552 --> 01:35:28,115
-<i>Du bist nur ein Teil
-der Geschichte der Shinobi, die ich erschaffen habe.</i>
+<i>Du bist nur ein Teil der Geschichte</i>
+<i>der Shinobi, die ich erschaffen habe.</i>
 
 1149
 01:35:28,268 --> 01:35:30,944

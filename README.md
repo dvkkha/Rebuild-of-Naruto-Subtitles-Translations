@@ -39,7 +39,7 @@ Each language folder has its own README in that language.
 
 All translations keep Maediem's **numbering and timestamps** unchanged. This means they match the **Rebuild-specific cuts**, not the original TV episodes.
 
-For readability, lines in the Dutch version are wrapped to at most 42 characters and 2 lines. The German and Spanish versions keep Maediem's original line breaks (with a few exceptions in the Spanish version where a line would get too long).
+For readability, lines in the Dutch version are wrapped to at most 42 characters and 2 lines, and lines in the German version to at most 47 characters and 2 lines. The Spanish version keeps Maediem's original line breaks (with a few exceptions where a line would get too long).
 
 ---
 

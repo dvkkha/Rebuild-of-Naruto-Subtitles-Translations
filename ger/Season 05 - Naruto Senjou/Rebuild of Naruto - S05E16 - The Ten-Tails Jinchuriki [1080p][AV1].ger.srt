@@ -251,8 +251,8 @@ der Weise der Sechs Pfade.</i>
 
 58
 00:06:22,014 --> 00:06:24,982
-<i>Ich darf ihn nicht die Führung übernehmen lassen,
-bevor ich meinen Trumpf ausspiele.</i>
+<i>Ich darf ihn nicht die Führung übernehmen</i>
+<i>lassen, bevor ich meinen Trumpf ausspiele.</i>
 
 59
 00:06:29,922 --> 00:06:30,797
@@ -508,7 +508,7 @@ Es ist eine Weile her, aber es ist Zeit
 115
 00:10:46,870 --> 00:10:49,123
 für mein Rasen Senkō Chōrinbu Kō Sanshiki
-(Spiral-Blitz-Superkreis-Tanzgeheul, Stufe drei)!
+(Spiralblitz-Superkreistanz: Dritte Stufe)!
 
 116
 00:10:56,322 --> 00:10:57,782
@@ -529,7 +529,8 @@ Nicht du bist derjenige …
 
 120
 00:11:39,991 --> 00:11:42,118
-… der die Vergangenheit durchtrennt. Das bin ich!
+… der die Vergangenheit
+durchtrennt. Das bin ich!
 
 121
 00:11:48,665 --> 00:11:49,733
@@ -592,7 +593,8 @@ Was? Was ist passiert?!
 
 135
 00:13:36,615 --> 00:13:38,617
-Er hat sich mit seinem eigenen Angriff getroffen.
+Er hat sich mit seinem
+eigenen Angriff getroffen.
 
 136
 00:13:39,351 --> 00:13:41,061
@@ -852,7 +854,7 @@ Du musst keinen Wettkampf daraus machen!
 
 195
 00:19:50,397 --> 00:19:52,858
-– <i>Fūton: Rasen Shuriken!</i>
+– <i>Fūton: Rasenshuriken!</i>
 – <i>Enton: Kagutsuchi!</i>
 
 196
@@ -870,8 +872,8 @@ Jetzt!
 
 199
 00:20:13,587 --> 00:20:15,547
-– <i>Hiraishin Goshun Mawashi no Jutsu (Gegenseitiger Hiraishin-Ringtausch)!</i>
-– <i>Hiraishin Goshun Mawashi no Jutsu!</i>
+– Hiraishin Goshun Mawashi no Jutsu!
+– Hiraishin Goshun Mawashi no Jutsu!
 
 200
 00:20:15,772 --> 00:20:16,900
@@ -989,8 +991,8 @@ Vierter …
 
 225
 00:22:19,036 --> 00:22:24,041
-Versuch, nicht wieder schwer verletzt zu werden,
-auch mit unseren wiederbelebten Körpern …
+Versuch, dich nicht wieder schwer zu verletzen,
+auch mit wiederbelebten Körpern …
 
 226
 00:22:24,884 --> 00:22:27,178
@@ -1303,7 +1305,8 @@ Senjutsu wie Jiraiya-sensei …</i>
 
 295
 00:26:54,919 --> 00:26:59,734
-<i>Er ist zu einem ganz schönen Sohn herangewachsen, was, Minato?</i>
+<i>Er ist zu einem ganz schönen</i>
+<i>Sohn herangewachsen, was, Minato?</i>
 
 296
 00:27:05,415 --> 00:27:09,711
@@ -1403,8 +1406,8 @@ Sie benutzen Naturenergie.
 
 317
 00:28:31,376 --> 00:28:34,754
-Wenn ich so darüber nachdenke, als ich versucht habe,
-die Kraft des Zehnschwänzigen zu spüren,
+Wenn ich so darüber nachdenke, als ich versucht
+habe, die Kraft des Zehnschwänzigen zu spüren,
 
 318
 00:28:34,838 --> 00:28:36,881
@@ -1454,8 +1457,8 @@ und schützt jetzt seinen Rücken.
 
 328
 00:29:21,659 --> 00:29:24,328
-<i>Wenn wir uns unvorsichtig hinter ihn teleportieren,
-könnten wir ausgelöscht werden.</i>
+<i>Wenn wir uns unvorsichtig hinter ihn</i>
+<i>teleportieren, könnten wir ausgelöscht werden.</i>
 
 329
 00:29:31,844 --> 00:29:34,180
@@ -1786,7 +1789,8 @@ Was ist dein Plan, Naruto?
 
 404
 00:34:29,651 --> 00:34:32,528
-Gib mir … einfach etwas Zeit, mich zu konzentrieren …
+Gib mir … einfach etwas Zeit,
+mich zu konzentrieren …
 
 405
 00:34:34,864 --> 00:34:37,116
@@ -2188,7 +2192,8 @@ Mach dir keine Sorgen.</i>
 
 494
 00:40:55,286 --> 00:40:57,997
-I-Ich mache mir keine Sorgen, dass ich ein Idiot bin!
+I-Ich mache mir keine Sorgen,
+dass ich ein Idiot bin!
 
 495
 00:40:58,539 --> 00:40:59,999
@@ -2489,7 +2494,8 @@ Man nennt ihn Shinju (Gottesbaum)!</i>
 
 561
 00:48:02,087 --> 00:48:03,922
-<i>Das ist die endgültige Form des Zehnschwänzigen!</i>
+<i>Das ist die endgültige</i>
+<i>Form des Zehnschwänzigen!</i>
 
 562
 00:48:04,423 --> 00:48:08,844
@@ -3102,7 +3108,8 @@ Sarkastisch wie eh und je, wie ich sehe.
 
 700
 00:58:03,729 --> 00:58:05,814
-Tut mir leid, dass ich spät dran bin, Jugo! Sasuke!
+Tut mir leid, dass ich spät
+dran bin, Jugo! Sasuke!
 
 701
 00:58:06,524 --> 00:58:07,525
@@ -3186,8 +3193,8 @@ Mit deiner Weisen-Kraft.
 
 719
 00:59:18,145 --> 00:59:22,525
-<i>Alles, was mein Original gerade gehört hat,
-muss an die Vereinigte Streitmacht weitergegeben werden.</i>
+<i>Alles, was mein Original gerade gehört hat,</i>
+<i>muss an die Vereinigte Streitmacht gehen.</i>
 
 720
 00:59:24,427 --> 00:59:26,638
@@ -3311,7 +3318,8 @@ den Anwender besiegen.</i>
 
 747
 01:00:47,176 --> 01:00:49,428
-<i>Ich habe euch gesagt, ihr sollt die Hoffnung nicht aufgeben!</i>
+<i>Ich habe euch gesagt, ihr sollt</i>
+<i>die Hoffnung nicht aufgeben!</i>
 
 748
 01:00:49,938 --> 01:00:51,354
@@ -3644,7 +3652,8 @@ an die anderen Dörfer
 
 822
 01:06:25,773 --> 01:06:28,150
-ist die Bedingung für die Unterzeichnung des Vertrags.
+ist die Bedingung für die
+Unterzeichnung des Vertrags.
 
 823
 01:06:28,717 --> 01:06:32,179
@@ -3717,7 +3726,8 @@ mit Sand bedeckt.
 
 838
 01:07:27,267 --> 01:07:29,311
-Deshalb möchten wir, dass das angrenzende Blätterdorf
+Deshalb möchten wir,
+dass das angrenzende Blätterdorf
 
 839
 01:07:29,336 --> 01:07:32,464
@@ -3792,8 +3802,8 @@ in denen wir keine andere Wahl hatten.
 
 854
 01:08:23,933 --> 01:08:27,262
-Und selbst wenn heute
-unser Vertrag der Fünf Großmächte zustande kommt …
+Und selbst wenn heute unser Vertrag
+der Fünf Großmächte zustande kommt …
 
 855
 01:08:27,770 --> 01:08:29,672
@@ -4004,8 +4014,8 @@ Ich kann dir noch nicht folgen.</i>
 
 902
 01:12:49,072 --> 01:12:54,035
-<i>Es gibt niemanden, der besser geeignet ist als ich,
-um Narutos Berater zu sein.</i>
+<i>Es gibt niemanden, der besser geeignet ist</i>
+<i>als ich, um Narutos Berater zu sein.</i>
 
 903
 01:13:00,000 --> 01:13:02,294
@@ -4174,7 +4184,8 @@ Los geht’s, alle!
 
 941
 01:15:26,762 --> 01:15:30,266
-Okay! Zeit für ’nen Doppel-Lariat, Bruder! Yeah!
+Okay! Zeit für ’nen Doppel-Lariat,
+Bruder! Yeah!
 
 942
 01:15:30,792 --> 01:15:32,544
@@ -4298,7 +4309,8 @@ zwischen deinem Chakra und Narutos.
 
 968
 01:17:47,454 --> 01:17:49,849
-Ich kann mich nicht gleichzeitig bewegen wie du,
+Ich kann mich nicht gleichzeitig
+bewegen wie du,
 
 969
 01:17:50,415 --> 01:17:52,992
@@ -4410,8 +4422,8 @@ Untergrund der ganzen Vereinigten Streitmacht,
 
 994
 01:19:17,301 --> 01:19:20,664
-zu einer Heilzone, in der man
-schon durch Daraufstehen wiederhergestellt wird.
+zu einer Heilzone, in der man schon durch
+Daraufstehen wiederhergestellt wird.
 
 995
 01:19:21,607 --> 01:19:22,733
@@ -4501,7 +4513,8 @@ Oder für diese Welt?
 
 1015
 01:21:21,884 --> 01:21:26,180
-Hör zu, Freunde werden dich irgendwann verraten.
+Hör zu, Freunde werden
+dich irgendwann verraten.
 
 1016
 01:21:27,857 --> 01:21:31,656
@@ -4584,7 +4597,8 @@ Das ist mein Weg des Ninja.
 
 1033
 01:23:04,980 --> 01:23:07,315
-Ich habe dir doch gesagt, du sollst schlafen gehen!
+Ich habe dir doch gesagt,
+du sollst schlafen gehen!
 
 1034
 01:23:12,779 --> 01:23:15,532
@@ -4654,8 +4668,8 @@ Traumwelt einzutreten, naht.
 
 1049
 01:25:32,902 --> 01:25:37,040
-Das klaffende Loch der Hölle, das sich geöffnet hat,
-wird von den Träumen des Mondes gefüllt …
+Das klaffende Loch der Hölle, das sich geöffnet
+hat, wird von den Träumen des Mondes gefüllt …
 
 1050
 01:25:38,424 --> 01:25:40,468
@@ -5057,7 +5071,8 @@ Warum kann ich das dann sehen?
 
 1142
 01:35:27,430 --> 01:35:29,974
-Du kannst dich nicht hinter einer Maske verstecken.
+Du kannst dich nicht hinter
+einer Maske verstecken.
 
 1143
 01:35:31,267 --> 01:35:34,311
@@ -5286,7 +5301,8 @@ in Verzweiflung verfallen …
 
 1192
 01:38:20,837 --> 01:38:23,264
-und deine Gefühle, deine Vergangenheit aufgeben würdest.
+und deine Gefühle,
+deine Vergangenheit aufgeben würdest.
 
 1193
 01:38:23,289 --> 01:38:26,459
@@ -5620,7 +5636,8 @@ an meinen Papa,
 
 1266
 01:43:42,432 --> 01:43:47,771
-Kakashi-sensei oder Rin einfach nicht wegwerfen, oder?
+Kakashi-sensei oder Rin
+einfach nicht wegwerfen, oder?
 
 1267
 01:43:49,039 --> 01:43:51,700
@@ -5707,7 +5724,8 @@ meinem bisherigen Weg.
 
 1285
 01:45:22,024 --> 01:45:26,570
-Ich habe dir doch gesagt, ich habe alles gesehen.
+Ich habe dir doch gesagt,
+ich habe alles gesehen.
 
 1286
 01:45:28,697 --> 01:45:29,698
@@ -6068,7 +6086,8 @@ dass ich als euer Lehrer versagt habe.
 
 1368
 01:53:51,699 --> 01:53:54,702
-Es tut mir leid, dass ich Rin nicht beschützen konnte.
+Es tut mir leid,
+dass ich Rin nicht beschützen konnte.
 
 1369
 01:54:08,174 --> 01:54:09,217
@@ -6133,7 +6152,8 @@ nicht einmal falsch.
 
 1383
 01:55:08,985 --> 01:55:11,446
-Ich habe diese Welt auch für die Hölle gehalten.
+Ich habe diese Welt
+auch für die Hölle gehalten.
 
 1384
 01:55:12,780 --> 01:55:14,824
@@ -6261,7 +6281,7 @@ Das ist der Unterschied.
 
 1412
 01:57:28,750 --> 01:57:30,543
-<i>Ōdama Rasenshuriken (Riesen-Rasen-Shuriken)!</i>
+<i>Ōdama Rasenshuriken (Riesen-Rasenshuriken)!</i>
 
 1413
 01:57:30,917 --> 01:57:33,670
@@ -6334,7 +6354,8 @@ ist jetzt aufgehoben!
 
 1428
 01:58:38,653 --> 01:58:39,863
-Mit anderen Worten, du kannst dich nicht bewegen
+Mit anderen Worten,
+du kannst dich nicht bewegen
 
 1429
 01:58:40,137 --> 01:58:42,890
@@ -6417,7 +6438,8 @@ Genau … Und zwar ein riesiges.
 
 1447
 01:59:40,298 --> 01:59:43,718
-<i>Ich bin nicht mehr an einen Jinchuriki gebunden.</i>
+<i>Ich bin nicht mehr</i>
+<i>an einen Jinchuriki gebunden.</i>
 
 1448
 01:59:44,010 --> 01:59:47,847
@@ -6618,7 +6640,8 @@ all seine früheren Taten büßen, aber …
 
 1492
 02:02:42,396 --> 02:02:44,732
-Es lässt sich nicht ändern, wenn du dich nicht bewegen kannst.
+Es lässt sich nicht ändern,
+wenn du dich nicht bewegen kannst.
 
 1493
 02:02:45,358 --> 02:02:47,526

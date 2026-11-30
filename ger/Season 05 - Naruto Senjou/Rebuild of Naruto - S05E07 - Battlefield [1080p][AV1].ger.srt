@@ -106,18 +106,17 @@ für die Auszeichnung!
 
 24
 00:02:36,447 --> 00:02:41,744
-Orden der Vereinigten Shinobi des Feuer-Reichs mit dem Dorf versteckt unter den Blättern,
-des Wind-Reichs mit dem Dorf versteckt im Sand,
+Orden der Vereinigten Shinobi: Feuer-Reich
+mit Blätterdorf, Wind-Reich mit Sanddorf,
 
 25
 00:02:41,786 --> 00:02:47,876
-des Erd-Reichs mit dem Dorf versteckt unter den Felsen,
-des Wasser-Reichs mit dem Dorf versteckt im Nebel
+Erd-Reich mit Felsendorf,
+Wasser-Reich mit Nebeldorf,
 
 26
 00:02:48,048 --> 00:02:54,930
-und des Blitz-Reichs mit dem
-Dorf versteckt unter den Wolken!
+und Blitz-Reich mit Wolkendorf!
 
 27
 00:02:55,237 --> 00:02:56,551
@@ -248,7 +247,7 @@ das ist Tatsache.
 
 56
 00:06:27,817 --> 00:06:32,113
-Oh … Das ist also mit dem Raum verbunden, in dem
+Oh … Das ist also mit dem Raum verbunden, wo
 ich mit dem Chakra des Neunschwänzigen kämpfe.
 
 57
@@ -365,7 +364,8 @@ die ein Jinchuriki einsetzen kann,</i>
 
 82
 00:08:05,443 --> 00:08:07,904
-<i>nachdem er in den Biju-Zustand gegangen ist, Bee.</i>
+<i>nachdem er in den Biju-Zustand</i>
+<i>gegangen ist, Bee.</i>
 
 83
 00:08:09,458 --> 00:08:11,793
@@ -397,7 +397,8 @@ für das ganze Kauderwelsch,
 
 89
 00:08:31,135 --> 00:08:33,179
-so spar ich mir das Wortgemengsel und den Quatsch …
+so spar ich mir das Wortgemengsel
+und den Quatsch …
 
 90
 00:08:33,262 --> 00:08:34,388
@@ -504,12 +505,13 @@ des Neunschwänzigen übernimmst,</i>
 
 113
 00:09:41,789 --> 00:09:43,583
-<i>Wir haben uns um das Chakra des anderen gestritten.</i>
+<i>Wir haben uns um das Chakra</i>
+<i>des anderen gestritten.</i>
 
 114
 00:09:44,125 --> 00:09:47,003
-<i>Ach, und du solltest
-keine Kage Bunshin (Schattendoppelgänger) einsetzen,</i>
+<i>Ach, und du solltest keine Kage Bunshin</i>
+<i>(Schattendoppelgänger) einsetzen,</i>
 
 115
 00:09:47,044 --> 00:09:49,088
@@ -528,8 +530,8 @@ und du stirbst.</i>
 
 118
 00:09:57,930 --> 00:10:01,267
-Aber mein Chakra nimmt das Chakra des Neunschwänzigen,
-das ausgesickert ist,
+Aber mein Chakra nimmt das Chakra
+des Neunschwänzigen, das ausgesickert ist,
 
 119
 00:10:01,309 --> 00:10:04,228
@@ -574,7 +576,8 @@ wie ihr beide das Chakra einsetzt.</i>
 
 128
 00:10:28,252 --> 00:10:31,088
-<i>Aber der Neunschwänzige ist nicht der Typ dafür.</i>
+<i>Aber der Neunschwänzige</i>
+<i>ist nicht der Typ dafür.</i>
 
 129
 00:10:33,215 --> 00:10:37,720
@@ -587,8 +590,8 @@ So viel Risiko …
 
 131
 00:10:40,306 --> 00:10:43,768
-Und trotzdem kann ich das
-ultimative Jutsu eines Jinchuriki nicht einsetzen?
+Und trotzdem kann ich das ultimative
+Jutsu eines Jinchuriki nicht einsetzen?
 
 132
 00:10:43,976 --> 00:10:46,896
@@ -663,7 +666,7 @@ im Biju-Chakra-Modus machen, das ist alles …
 
 148
 00:11:43,953 --> 00:11:48,833
-Für das Rasengan braucht man Kage Bunshin no Jutsu,
+Für das Rasengan braucht man Kage Bunshin,
 also passt es nicht zu diesem Modus.
 
 149
@@ -969,8 +972,8 @@ Eine Nachricht vom Hauptquartier.
 
 217
 00:15:36,602 --> 00:15:39,630
-Unsere Kommandoeinheit hat sich mit der
-Kommandoeinheit des Feindes ein Gefecht geliefert.
+Unsere Kommandoeinheit hat sich mit
+der des Feindes ein Gefecht geliefert.
 
 218
 00:15:40,377 --> 00:15:42,428
@@ -1282,8 +1285,8 @@ hat es mit Kinkaku und Ginkaku zu tun.
 
 287
 00:19:52,482 --> 00:19:55,319
-Wenn es so weit gekommen ist, bleibt
-mir nichts anderes übrig, als selbst rauszugehen.
+Wenn es so weit gekommen ist, bleibt mir nichts
+anderes übrig, als selbst rauszugehen.
 
 288
 00:19:55,611 --> 00:19:56,820
@@ -1397,8 +1400,8 @@ von Kitsuchis Zweiter Kompanie.
 
 312
 00:21:22,393 --> 00:21:29,287
-Und Mifunes Fünfte Kompanie ist die
-Reserveeinheit, die zur Unterstützung bereitsteht.
+Und Mifunes Fünfte Kompanie ist die Reserve,
+die zur Unterstützung bereitsteht.
 
 313
 00:21:30,337 --> 00:21:32,624
@@ -2245,8 +2248,8 @@ Verstanden.
 
 501
 00:34:26,199 --> 00:34:29,369
-Tut mir leid, ich habe gerade den Befehl bekommen,
-die Hälfte dieser Kompanie zu nehmen
+Tut mir leid, ich habe gerade den Befehl
+bekommen, die Hälfte dieser Kompanie zu nehmen
 
 502
 00:34:29,394 --> 00:34:31,563
@@ -2510,7 +2513,8 @@ Du bist also Mifune.
 
 562
 00:38:41,152 --> 00:38:42,695
-Warum stellst du dich auf die Seite der Shinobi?
+Warum stellst du dich auf
+die Seite der Shinobi?
 
 563
 00:38:43,446 --> 00:38:45,573
@@ -3024,8 +3028,8 @@ Du hast dich nicht an mich erinnert.
 
 679
 00:46:14,480 --> 00:46:19,651
-Und du erinnerst dich wahrscheinlich nicht, was
-du gesagt hast, als du mich zum Sterben zurückließt.
+Und du erinnerst dich wohl nicht, was du gesagt
+hast, als du mich zum Sterben zurückließt.
 
 680
 00:46:24,979 --> 00:46:26,397
@@ -3131,8 +3135,8 @@ Selbst mit meiner Resistenz
 
 703
 00:47:43,610 --> 00:47:49,616
-könnte mein Körper dem
-starken Gas nicht standhalten, und ich wäre gelähmt.
+könnte mein Körper dem starken Gas
+nicht standhalten, und ich wäre gelähmt.
 
 704
 00:47:50,242 --> 00:47:53,245
@@ -3193,7 +3197,8 @@ der ersten Erwähnung meines Namens kuschten
 
 717
 00:48:41,668 --> 00:48:46,423
-und aufgaben und dich allein gegen mich kämpfen ließen.
+und aufgaben und dich allein
+gegen mich kämpfen ließen.
 
 718
 00:48:46,632 --> 00:48:48,800
@@ -3239,8 +3244,8 @@ Hier ist das Gegengift.
 
 728
 00:49:33,261 --> 00:49:39,142
-Ich habe dir gesagt, dass man die Überzeugung eines Menschen
-nur durch Ansehen schwer erkennen kann.
+Ich sagte dir, dass man die Überzeugung eines
+Menschen nur durch Ansehen schwer erkennt.
 
 729
 00:49:39,267 --> 00:49:41,395
@@ -3386,7 +3391,8 @@ Von einem Shinobi?!
 
 761
 00:51:51,143 --> 00:51:53,895
-<i>Er hat sich den Befehlen auf meinem Zettel widersetzt!</i>
+<i>Er hat sich den Befehlen</i>
+<i>auf meinem Zettel widersetzt!</i>
 
 762
 00:51:54,194 --> 00:51:55,362
@@ -3403,8 +3409,8 @@ sein Bewusstsein vollständig auszulöschen.</i>
 
 765
 00:52:13,213 --> 00:52:19,469
-Hanzo würde niemals Befehle von jemandem annehmen,
-der sich im Schatten versteckt
+Hanzo würde niemals Befehle von jemandem
+annehmen, der sich im Schatten versteckt
 
 766
 00:52:19,511 --> 00:52:24,266
@@ -3543,7 +3549,7 @@ Nicht, dass ich Angst hätte …
 796
 00:54:52,664 --> 00:54:57,627
 Sie sind die verhasstesten Verbrecher
-in der Geschichte des Dorfes versteckt unter den Wolken.
+in der Geschichte des Wolkendorfs.
 
 797
 00:55:00,097 --> 00:55:02,432
@@ -3572,8 +3578,8 @@ fast getötet. So viel weiß ich.
 
 802
 00:55:23,737 --> 00:55:28,908
-Vor langer Zeit hat das Dorf versteckt unter den Wolken
-wohl versucht, den Neunschwänzigen zu fangen …
+Vor langer Zeit hat das Wolkendorf wohl
+versucht, den Neunschwänzigen zu fangen …
 
 803
 00:55:30,152 --> 00:55:34,181
@@ -3680,7 +3686,8 @@ die Gold- und Silberbrüder seid,
 
 825
 00:57:08,830 --> 00:57:10,540
-von denen wir in unseren Schriftrollen gelesen haben,
+von denen wir in unseren
+Schriftrollen gelesen haben,
 
 826
 00:57:10,677 --> 00:57:12,595
@@ -3729,8 +3736,8 @@ die in der Schriftrolle beschrieben waren!
 
 836
 00:57:42,876 --> 00:57:47,172
-Vier der fünf ultimativen Ninja-Werkzeuge,
-die das Wolkendorf vor langer Zeit gesammelt hat.
+Vier der fünf ultimativen Ninja-Werkzeuge, die
+das Wolkendorf vor langer Zeit gesammelt hat.
 
 837
 00:57:47,964 --> 00:57:51,134
@@ -3781,8 +3788,8 @@ sind es nur Werkzeuge!
 
 847
 00:58:24,959 --> 00:58:29,088
-Gegen unser Ninjutsu, das von unseren
-heißen Seelen erfüllt ist, haben sie keine Chance!
+Gegen unser Ninjutsu, das von unseren heißen
+Seelen erfüllt ist, haben sie keine Chance!
 
 848
 00:58:29,380 --> 00:58:30,465
@@ -3921,7 +3928,8 @@ Jetzt sind wir dran!
 
 880
 01:00:20,074 --> 01:00:22,410
-Habe ich nicht gesagt, du sollst mich ausreden lassen?
+Habe ich nicht gesagt,
+du sollst mich ausreden lassen?
 
 881
 01:00:23,077 --> 01:00:25,997
@@ -4075,8 +4083,8 @@ Genau wie ich erwartet habe.
 
 915
 01:02:26,701 --> 01:02:29,704
-Ich muss sagen, ihr seid beide
-echte Shinobi aus dem Dorf versteckt unter den Wolken.
+Ich muss sagen, ihr seid beide echte Shinobi
+aus dem Dorf versteckt unter den Wolken.
 
 916
 01:02:30,163 --> 01:02:31,164
@@ -4273,8 +4281,8 @@ den Ninja von heute los?
 
 960
 01:04:50,970 --> 01:04:54,849
-<i>Ich wurde als Ihr Leibwächter ausgewählt,
-und trotzdem haben Sie Ihren linken Arm verloren …</i>
+<i>Ich wurde als Ihr Leibwächter ausgewählt, und</i>
+<i>trotzdem haben Sie Ihren linken Arm verloren …</i>
 
 961
 01:04:55,516 --> 01:04:57,602
@@ -5206,8 +5214,8 @@ Wir haben uns den „Goldgeneral“ geholt.
 
 1175
 01:21:33,889 --> 01:21:37,017
-Was den „Läufer“ angeht, kennen wir deine Tricks
-und wie gut du bist …
+Was den „Läufer“ angeht,
+kennen wir deine Tricks und wie gut du bist …
 
 1176
 01:21:37,544 --> 01:21:40,047
@@ -5283,7 +5291,7 @@ wer das sein könnte?
 
 1192
 01:22:48,613 --> 01:22:52,075
-Dan Kato … Lady Tsunades Geliebter.
+Dan Kato … Meisterin Tsunades Geliebter.
 
 1193
 01:22:53,468 --> 01:22:54,636
@@ -5325,8 +5333,8 @@ Choza!
 
 1202
 01:23:28,611 --> 01:23:30,488
-Warum dauert das Shishienjin (Vier-Flammen-Formation)
-so lange?
+Warum dauert das Shishienjin
+(Vier-Flammen-Formation) so lange?
 
 1203
 01:23:31,245 --> 01:23:33,288
@@ -5715,7 +5723,8 @@ Allerdings haben wir Vorkehrungen getroffen.
 
 1291
 01:29:02,628 --> 01:29:04,505
-Lady Tsunade, bitte erteilen Sie den Befehl.
+Meisterin Tsunade,
+bitte erteilen Sie den Befehl.
 
 1292
 01:29:05,089 --> 01:29:06,257
@@ -5782,7 +5791,8 @@ Und wir sind hier, um dich zu unterstützen.
 
 1307
 01:30:02,939 --> 01:30:04,982
-Wir haben gehört, dass dieser Ort gefährlich ist.
+Wir haben gehört,
+dass dieser Ort gefährlich ist.
 
 1308
 01:30:05,233 --> 01:30:07,402
@@ -5802,7 +5812,8 @@ Weil …
 
 1312
 01:30:15,034 --> 01:30:17,745
-ich das Chakra des Neunschwänzigen gespürt habe.
+ich das Chakra
+des Neunschwänzigen gespürt habe.
 
 1313
 01:30:18,246 --> 01:30:19,831
@@ -5866,8 +5877,8 @@ nicht zurückgekommen?
 
 1326
 01:30:59,175 --> 01:31:03,054
-Ja. Mokuton eignet sich am besten,
-um das Chakra des Neunschwänzigen zu unterdrücken.
+Ja. Mokuton eignet sich am besten, um das
+Chakra des Neunschwänzigen zu unterdrücken.
 
 1327
 01:31:04,083 --> 01:31:05,168
@@ -6199,7 +6210,7 @@ nicht aufhalten konnte.</i>
 
 1403
 01:36:47,868 --> 01:36:51,038
-<i>Seit Lady Tsunade
+<i>Seit Meisterin Tsunade
 mir befohlen hat,</i>
 
 1404
@@ -6281,7 +6292,8 @@ So bittet man nicht, du verstehst.
 
 1421
 01:38:09,599 --> 01:38:12,227
-Du musst die Faust gegen mich erheben, wenn du vor mir stehst.
+Du musst die Faust gegen mich erheben,
+wenn du vor mir stehst.
 
 1422
 01:38:13,929 --> 01:38:15,806
@@ -6336,7 +6348,8 @@ bist du jemand Besonderes,
 
 1434
 01:39:02,603 --> 01:39:04,897
-auch wenn mein Rap-Stil was Lockeres ist, nichts Großes.
+auch wenn mein Rap-Stil was
+Lockeres ist, nichts Großes.
 
 1435
 01:39:05,554 --> 01:39:08,500
@@ -6402,8 +6415,8 @@ der Barrieretruppe?
 
 1449
 01:39:57,783 --> 01:40:01,495
-Sie haben eine 36-schichtige selbstregenerierende
-Barriere um das Gebiet errichtet.
+Sie haben eine 36-schichtige, sich selbst
+regenerierende Barriere ums Gebiet errichtet.
 
 1450
 01:40:01,959 --> 01:40:04,170
@@ -6463,7 +6476,8 @@ Vor uns steht eine Barrierewand.
 
 1463
 01:40:42,230 --> 01:40:44,232
-Wir zerschlagen sie, dass sie fällt, kurzerhand!
+Wir zerschlagen sie,
+dass sie fällt, kurzerhand!
 
 1464
 01:40:45,164 --> 01:40:46,540
@@ -6701,8 +6715,8 @@ umsonst gegen die Mizukage?
 
 1517
 01:45:42,002 --> 01:45:47,341
-Nein. Shinobi können die Feudalherren,
-die sie angeheuert haben, nicht einfach ignorieren.
+Nein. Shinobi können die Feudalherren, die sie
+angeheuert haben, nicht einfach ignorieren.
 
 1518
 01:45:48,060 --> 01:45:50,313
@@ -7349,7 +7363,8 @@ Hab mehr Selbstvertrauen!
 
 1668
 01:56:52,507 --> 01:56:55,343
-Aber ich habe vielleicht nicht so viel Glück wie du.
+Aber ich habe vielleicht
+nicht so viel Glück wie du.
 
 1669
 01:56:56,177 --> 01:56:59,806
@@ -7480,7 +7495,8 @@ mich von einer Raupe …</i>
 
 1697
 01:59:26,494 --> 01:59:28,162
-<i>in einen Schmetterling zu verwandeln und abzuheben!</i>
+<i>in einen Schmetterling</i>
+<i>zu verwandeln und abzuheben!</i>
 
 1698
 01:59:30,748 --> 01:59:31,791
@@ -7629,7 +7645,8 @@ Los, Ino!
 
 1732
 02:01:32,078 --> 02:01:33,955
-<i>Shinten Bunshin no Jutsu! (Gedankentransfer-Doppelgänger)</i>
+<i>Shinten Bunshin no Jutsu!</i>
+<i>(Gedankentransfer-Doppelgänger)</i>
 
 1733
 02:01:46,230 --> 02:01:47,564
@@ -7960,8 +7977,8 @@ gesammelten Daten berücksichtigt
 
 1809
 02:09:11,453 --> 02:09:14,248
-und die Daten, die Temari aus dem Sanddorf
-dem Rat der Vereinigten Streitmacht gegeben hat,
+und die Daten, die Temari aus dem Sanddorf dem
+Rat der Vereinigten Streitmacht gegeben hat,
 
 1810
 02:09:14,289 --> 02:09:15,457
@@ -8001,8 +8018,8 @@ Du hast die Gold- und Silberbrüder,
 
 1819
 02:09:50,423 --> 02:09:53,370
-die das Chakra des Neunschwänzigen besitzen,
-benutzt, indem du sie an die Front geschickt hast.
+die das Chakra des Neunschwänzigen haben,
+benutzt, indem du sie an die Front schicktest.
 
 1820
 02:09:53,370 --> 02:09:55,372
@@ -8053,7 +8070,8 @@ Du bist meine Rettung, Choji!
 
 1831
 02:10:49,176 --> 02:10:51,178
-Tut mir leid, dass ich dir zweimal zur Last falle.
+Tut mir leid,
+dass ich dir zweimal zur Last falle.
 
 1832
 02:10:51,678 --> 02:10:52,805

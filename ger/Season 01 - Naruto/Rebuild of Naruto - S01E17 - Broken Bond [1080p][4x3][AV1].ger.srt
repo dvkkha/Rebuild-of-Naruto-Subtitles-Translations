@@ -87,7 +87,8 @@ Augen kämpfen sehen …</i>
 
 21
 00:01:21,831 --> 00:01:24,417
-<i>Ihr zu sagen, sie solle sich keine Sorgen machen, ist zwecklos.</i>
+<i>Ihr zu sagen, sie solle</i>
+<i>sich keine Sorgen machen, ist zwecklos.</i>
 
 22
 00:01:31,549 --> 00:01:33,051
@@ -331,7 +332,8 @@ ist das alles, was zählt.
 
 76
 00:08:46,504 --> 00:08:48,631
-Wenn du vorhast, dich mir in den Weg zu stellen …
+Wenn du vorhast,
+dich mir in den Weg zu stellen …
 
 77
 00:08:49,962 --> 00:08:51,464
@@ -339,8 +341,8 @@ Dann kann man nichts machen …
 
 78
 00:08:54,909 --> 00:08:59,705
-Ich lasse dich nicht gehen! Ich schleife dich zurück,
-und wenn ich dir jeden Knochen brechen muss!
+Ich lasse dich nicht gehen! Ich schleife dich
+zurück, und wenn ich dir alle Knochen breche!
 
 79
 00:09:04,794 --> 00:09:06,462
@@ -398,7 +400,8 @@ der von einer friedlichen Zukunft träumte …
 
 92
 00:11:22,390 --> 00:11:24,558
-und seine Zeit mit seinen Kameraden verschwendete.
+und seine Zeit mit seinen
+Kameraden verschwendete.
 
 93
 00:11:25,643 --> 00:11:27,228
@@ -426,8 +429,8 @@ Wow, großer Bruder!
 
 99
 00:12:19,612 --> 00:12:22,573
-Du hast die Zielscheibe genau in der Mitte getroffen,
-sogar die hinter dem Felsen!
+Du hast die Zielscheibe genau in der Mitte
+getroffen, sogar die hinter dem Felsen!
 
 100
 00:12:23,190 --> 00:12:25,609
@@ -484,7 +487,7 @@ Weil …
 112
 00:13:25,663 --> 00:13:28,015
 ich morgen endlich
-an der Academy anfange!
+an der Akademie anfange!
 
 113
 00:13:34,522 --> 00:13:35,127
@@ -557,7 +560,8 @@ unseres stolzen Clans.
 
 128
 00:14:25,739 --> 00:14:28,701
-Der Uchiha-Clan ist inzwischen kleiner geworden.
+Der Uchiha-Clan ist
+inzwischen kleiner geworden.
 
 129
 00:14:29,577 --> 00:14:33,372
@@ -689,12 +693,12 @@ der morgige Tag ist!
 158
 00:16:18,227 --> 00:16:21,772
 Ich gehe morgen zu Sasukes
-Aufnahmefeier an der Academy …
+Aufnahmefeier an der Akademie …
 
 159
 00:16:23,524 --> 00:16:28,070
 Angehörige sollen bei der
-Aufnahmefeier der Academy dabei sein.
+Aufnahmefeier der Akademie dabei sein.
 
 160
 00:16:28,773 --> 00:16:31,484
@@ -707,7 +711,7 @@ Schon gut, ich hab’s verstanden.
 
 162
 00:16:37,230 --> 00:16:38,916
-Ich gehe zur Academy …
+Ich gehe zur Akademie …
 
 163
 00:16:43,210 --> 00:16:44,378
@@ -733,8 +737,8 @@ auf dem Weg des Shinobi hart arbeitet.
 
 168
 00:17:00,561 --> 00:17:05,315
-Ich möchte, dass ihr dem Dorf versteckt unter den Blättern
-weiteren Wohlstand bringt.
+Ich möchte, dass ihr dem Dorf versteckt unter
+den Blättern weiteren Wohlstand bringt.
 
 169
 00:17:09,278 --> 00:17:13,657
@@ -756,7 +760,7 @@ Ach, nicht doch.
 173
 00:17:23,057 --> 00:17:25,893
 Ein Wunderkind, wie es die
-Academy noch nie gesehen hat …
+Akademie noch nie gesehen hat …
 
 174
 00:17:26,128 --> 00:17:29,173
@@ -846,8 +850,8 @@ Du musst dich nicht so antreiben.
 
 194
 00:18:52,047 --> 00:18:56,593
-Ich hab gehört … dass mein großer Bruder
-die Academy in nur einem Jahr abgeschlossen hat.
+Ich hab gehört … dass mein großer Bruder die
+Akademie in nur einem Jahr abgeschlossen hat.
 
 195
 00:18:57,177 --> 00:18:59,763
@@ -978,7 +982,8 @@ Ich denke wirklich … schlecht von ihm …</i>
 
 224
 00:21:22,614 --> 00:21:24,783
-Herausragend zu sein, ist überhaupt nicht leicht.
+Herausragend zu sein,
+ist überhaupt nicht leicht.
 
 225
 00:21:25,574 --> 00:21:29,035
@@ -1028,8 +1033,8 @@ Warum bist du nicht gekommen?!
 
 235
 00:22:08,303 --> 00:22:12,599
-<i>Er ist also doch nicht zu der Versammlung gegangen,
-von der Vater letzte Nacht gesprochen hat.</i>
+<i>Er ist also doch nicht zu der Versammlung</i>
+<i>gegangen, von der Vater gestern gesprochen hat.</i>
 
 236
 00:22:13,486 --> 00:22:14,946
@@ -1052,7 +1057,8 @@ bekommst du keine Sonderbehandlung.
 
 240
 00:22:28,512 --> 00:22:31,432
-Verstanden. Ich werde nächstes Mal vorsichtig sein.
+Verstanden. Ich werde nächstes
+Mal vorsichtig sein.
 
 241
 00:22:32,434 --> 00:22:34,019
@@ -1066,8 +1072,8 @@ dich noch etwas fragen …
 
 243
 00:22:41,935 --> 00:22:47,732
-Es geht um Shisui Uchiha, der Selbstmord begangen hat,
-indem er sich in den Fluss Naka gestürzt hat …
+Es geht um Shisui Uchiha, der sich das Leben
+nahm, indem er sich in den Fluss Naka stürzte …
 
 244
 00:22:48,617 --> 00:22:49,618
@@ -1085,7 +1091,8 @@ wie einen echten großen Bruder verehrt.
 
 247
 00:23:01,063 --> 00:23:05,286
-Verstehe … Ich habe ihn in letzter Zeit gar nicht gesehen.
+Verstehe … Ich habe ihn in letzter
+Zeit gar nicht gesehen.
 
 248
 00:23:06,635 --> 00:23:07,636
@@ -1102,7 +1109,8 @@ Ermittlungen?!
 
 251
 00:23:17,604 --> 00:23:19,773
-Das ist das Testament, das Shisui geschrieben hat.
+Das ist das Testament,
+das Shisui geschrieben hat.
 
 252
 00:23:20,485 --> 00:23:22,445
@@ -1111,7 +1119,8 @@ ist abgeschlossen.
 
 253
 00:23:22,818 --> 00:23:24,903
-Kein Zweifel, er hat es tatsächlich geschrieben.
+Kein Zweifel,
+er hat es tatsächlich geschrieben.
 
 254
 00:23:25,821 --> 00:23:28,740
@@ -1303,7 +1312,8 @@ wie Clans fixiert seid …
 
 295
 00:26:14,981 --> 00:26:17,567
-verliert ihr aus den Augen, was wirklich wichtig ist.
+verliert ihr aus den Augen,
+was wirklich wichtig ist.
 
 296
 00:26:18,076 --> 00:26:21,663
@@ -1343,7 +1353,8 @@ Großer Bruder! Hör endlich auf!
 
 304
 00:26:50,458 --> 00:26:52,877
-Ich bin nicht derjenige, der Shisui getötet hat.
+Ich bin nicht derjenige,
+der Shisui getötet hat.
 
 305
 00:26:53,903 --> 00:26:56,823
@@ -1421,11 +1432,11 @@ Ja, guten Morgen.
 321
 00:28:46,892 --> 00:28:48,870
 Wie läuft es in letzter Zeit
-an der Academy?
+an der Akademie?
 
 322
 00:28:51,980 --> 00:28:54,399
-Der Unterricht an der Academy ist langweilig.
+Der Unterricht an der Akademie ist langweilig.
 
 323
 00:28:54,983 --> 00:28:56,735
@@ -1433,7 +1444,8 @@ Ich bin sowieso immer Klassenbester, also …
 
 324
 00:28:59,571 --> 00:29:01,983
-<i>Katon: Gōkakyū no Jutsu! (Feuerversteck: Großer Feuerball)</i>
+<i>Katon: Gōkakyū no Jutsu!</i>
+<i>(Feuerversteck: Großer Feuerball)</i>
 
 325
 00:29:08,121 --> 00:29:09,122
@@ -1446,7 +1458,8 @@ Jutsu der Uchiha.
 
 327
 00:29:14,002 --> 00:29:15,795
-Das Fingerzeichen ist so, wie ich es dir vorhin gezeigt habe.
+Das Fingerzeichen ist so,
+wie ich es dir vorhin gezeigt habe.
 
 328
 00:29:16,483 --> 00:29:17,859
@@ -1913,7 +1926,7 @@ Er ist schon ein erstklassiger Shinobi.
 
 434
 00:38:03,888 --> 00:38:06,717
-Mit sieben hat er die Academy
+Mit sieben hat er die Akademie
 als Jahrgangsbester abgeschlossen,
 
 435
@@ -2141,7 +2154,8 @@ Großer Bruder … Warum hast du das getan?
 
 488
 00:44:04,391 --> 00:44:08,270
-Um die Grenzen meiner eigenen Fähigkeiten zu prüfen.
+Um die Grenzen meiner eigenen
+Fähigkeiten zu prüfen.
 
 489
 00:44:09,229 --> 00:44:12,149
@@ -2275,7 +2289,8 @@ Augen-Jutsu des Uchiha-Clans.
 
 518
 00:47:12,786 --> 00:47:15,264
-<i>Der wahre Zweck der Augen-Jutsu des Uchiha-Clans …?</i>
+<i>Der wahre Zweck der Augen-Jutsu</i>
+<i>des Uchiha-Clans …?</i>
 
 519
 00:47:17,059 --> 00:47:19,353
@@ -2384,7 +2399,8 @@ von rechts …</i>
 
 543
 00:50:26,137 --> 00:50:28,541
-<i>liegt der geheime Versammlungsort unseres Clans …</i>
+<i>liegt der geheime</i>
+<i>Versammlungsort unseres Clans …</i>
 
 544
 00:50:35,136 --> 00:50:38,876
@@ -2410,7 +2426,7 @@ weil deine Mutter nett ist,
 
 549
 00:50:54,564 --> 00:50:57,780
-aber wenn meine Mutter herausfindet, dass ich mir
+aber wenn meine Mutter erfährt, dass ich mir
 vor dem Heimweg was zum Naschen gekauft habe,
 
 550
@@ -2468,7 +2484,8 @@ die vor mir liegt!</i>
 
 562
 00:52:16,967 --> 00:52:20,304
-<i>Ich werde diese Kraft erlangen, egal was passiert!</i>
+<i>Ich werde diese Kraft erlangen,</i>
+<i>egal was passiert!</i>
 
 563
 00:52:21,097 --> 00:52:23,933
@@ -2517,7 +2534,8 @@ Es war nicht bedeutungslos …
 
 573
 00:53:30,145 --> 00:53:36,318
-Für mich bist du … mein engster Freund geworden.
+Für mich bist du …
+mein engster Freund geworden.
 
 574
 00:53:37,840 --> 00:53:40,259
@@ -2545,7 +2563,8 @@ Ich verstehe es nicht ganz, aber …
 
 580
 00:53:59,528 --> 00:54:03,365
-ich kapiere, dass du ernsthaft gegen mich kämpfen willst!
+ich kapiere, dass du ernsthaft
+gegen mich kämpfen willst!
 
 581
 00:54:03,949 --> 00:54:05,166
@@ -2657,7 +2676,8 @@ kostet es dich dein Leben!</i>
 
 606
 00:56:46,612 --> 00:56:50,282
-<i>Verdammt … Ich darf keinen Schlag verschwenden …</i>
+<i>Verdammt … Ich darf</i>
+<i>keinen Schlag verschwenden …</i>
 
 607
 00:56:50,949 --> 00:56:53,744
@@ -2718,11 +2738,13 @@ hineinsehen?
 
 620
 00:58:07,776 --> 00:58:10,613
-<i>Katon: Hōsenka no Jutsu! (Feuerversteck: Phönixblume)</i>
+<i>Katon: Hōsenka no Jutsu!</i>
+<i>(Feuerversteck: Phönixblume)</i>
 
 621
 00:58:24,585 --> 00:58:28,714
-<i>Sasuke … Ich wusste, dass du immer allein warst.</i>
+<i>Sasuke … Ich wusste,</i>
+<i>dass du immer allein warst.</i>
 
 622
 00:58:31,211 --> 00:58:33,819
@@ -2730,7 +2752,8 @@ hineinsehen?
 
 623
 00:58:33,844 --> 00:58:37,347
-<i>dass es noch jemanden gibt, der genau wie ich ist.</i>
+<i>dass es noch jemanden gibt,</i>
+<i>der genau wie ich ist.</i>
 
 624
 00:58:41,732 --> 00:58:44,652
@@ -3176,7 +3199,8 @@ Und dieser Schmerz macht Menschen stärker.
 
 725
 01:09:50,685 --> 01:09:53,581
-Deshalb werde ich, indem ich diese Bindung durchtrenne,
+Deshalb werde ich,
+indem ich diese Bindung durchtrenne,
 
 726
 01:09:53,953 --> 01:09:56,293
@@ -3295,7 +3319,8 @@ Sasuke!
 
 752
 01:13:12,430 --> 01:13:14,390
-<i>Katon: Ryūka no Jutsu! (Feuerversteck: Drachenfeuer)</i>
+<i>Katon: Ryūka no Jutsu!</i>
+<i>(Feuerversteck: Drachenfeuer)</i>
 
 753
 01:13:53,221 --> 01:13:56,552
@@ -3415,7 +3440,8 @@ Verdammt, verschon mich …
 
 780
 01:20:10,056 --> 01:20:12,933
-Wenn ich mich von dieser Kraft vergiften lasse …
+Wenn ich mich von dieser
+Kraft vergiften lasse …
 
 781
 01:20:13,243 --> 01:20:17,747
@@ -3454,7 +3480,8 @@ Mit besonders hast du das gemeint?!
 
 789
 01:21:20,985 --> 01:21:22,987
-Ich habe nicht das Gefühl, dass ich verlieren kann.
+Ich habe nicht das Gefühl,
+dass ich verlieren kann.
 
 790
 01:22:34,316 --> 01:22:37,027
@@ -3466,7 +3493,8 @@ Sasuke … du …
 
 792
 01:22:47,796 --> 01:22:50,758
-<i>Es sieht so aus, als hätte ich keine Zeit zu verlieren.</i>
+<i>Es sieht so aus,</i>
+<i>als hätte ich keine Zeit zu verlieren.</i>
 
 793
 01:22:59,897 --> 01:23:03,025
@@ -3611,7 +3639,8 @@ die in diesen Statuen dargestellt sind
 
 825
 01:31:29,760 --> 01:31:32,846
-und das Dorf versteckt unter den Blättern gegründet haben …
+und das Dorf versteckt unter
+den Blättern gegründet haben …
 
 826
 01:31:37,819 --> 01:31:44,206
@@ -3635,7 +3664,8 @@ Solange Naruto und Sasuke beide leben …
 
 831
 01:32:37,992 --> 01:32:41,537
-<i>Ich werde auf meine eigene Weise Kraft erlangen!</i>
+<i>Ich werde auf meine eigene</i>
+<i>Weise Kraft erlangen!</i>
 
 832
 01:32:42,766 --> 01:32:46,645
@@ -3774,7 +3804,8 @@ Wie geht es ihm, Schwester?
 
 863
 01:35:33,705 --> 01:35:35,631
-Spaziergänge sind für ihn eine ganze Weile nicht drin …
+Spaziergänge sind für ihn
+eine ganze Weile nicht drin …
 
 864
 01:35:36,061 --> 01:35:38,021
@@ -3924,7 +3955,8 @@ Ich will nicht streiten.
 
 897
 01:38:09,373 --> 01:38:13,169
-Das ist lästig, und außerdem bin ich keine Frau.
+Das ist lästig,
+und außerdem bin ich keine Frau.
 
 898
 01:38:13,665 --> 01:38:16,933
@@ -4006,11 +4038,13 @@ gestoppt,
 
 915
 01:39:35,086 --> 01:39:38,547
-das durch die Nebenwirkungen der Pillen verursacht wurde.
+das durch die Nebenwirkungen
+der Pillen verursacht wurde.
 
 916
 01:39:39,200 --> 01:39:41,559
-Du warst uns diesmal eine riesige Hilfe, Shikaku.
+Du warst uns diesmal
+eine riesige Hilfe, Shikaku.
 
 917
 01:39:42,317 --> 01:39:45,897
@@ -4349,7 +4383,8 @@ warum Orochimaru hinter Sasuke her ist …
 
 994
 01:46:38,487 --> 01:46:41,126
-Hä?! Du wusstest es also auch, notgeiler Eremit?
+Hä?! Du wusstest es also auch,
+notgeiler Eremit?
 
 995
 01:46:42,146 --> 01:46:46,567
@@ -4368,7 +4403,7 @@ in ein neues Gefäß wechseln.
 998
 01:46:54,617 --> 01:46:59,584
 Und weil er nicht auf Sasuke warten konnte,
-musste er vor Kurzem in ein neues Gefäß wechseln.
+musste er kürzlich in ein neues Gefäß wechseln.
 
 999
 01:47:00,371 --> 01:47:04,502
@@ -4407,7 +4442,8 @@ er wird sich nicht ändern.
 
 1007
 01:47:36,942 --> 01:47:39,387
-Ich habe viele Shinobi gesehen, deshalb weiß ich …
+Ich habe viele Shinobi gesehen,
+deshalb weiß ich …
 
 1008
 01:47:39,911 --> 01:47:43,247
@@ -4470,7 +4506,8 @@ was ich getan habe.</i>
 
 1021
 01:48:35,183 --> 01:48:39,271
-<i>Willst du es dir nicht noch einmal überlegen, Orochimaru?</i>
+<i>Willst du es dir nicht noch einmal</i>
+<i>überlegen, Orochimaru?</i>
 
 1022
 01:48:39,659 --> 01:48:40,931

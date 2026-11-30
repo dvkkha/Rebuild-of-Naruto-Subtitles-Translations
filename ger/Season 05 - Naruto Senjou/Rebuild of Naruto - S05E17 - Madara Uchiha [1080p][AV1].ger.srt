@@ -68,8 +68,8 @@ auf dem Stein besagt,
 
 16
 00:01:39,010 --> 00:01:43,436
-wenn zwei gegensätzliche Seiten zusammenarbeiten,
-erlangt man wahres Glück.
+wenn zwei gegensätzliche Seiten
+zusammenarbeiten, erlangt man wahres Glück.
 
 17
 00:01:44,489 --> 00:01:48,785
@@ -431,7 +431,8 @@ Jetzt, Shukaku!
 
 99
 00:11:30,747 --> 00:11:33,125
-<i>Sabaku Taisō Fūin (Siegel des Großen Wüstenbegräbnisses)!</i>
+<i>Sabaku Taisō Fūin (Siegel</i>
+<i>des Großen Wüstenbegräbnisses)!</i>
 
 100
 00:11:34,931 --> 00:11:37,984
@@ -737,8 +738,8 @@ es noch etwas länger dauern.
 
 168
 00:17:56,536 --> 00:18:00,731
-Vergleich mich nicht mit dem Bengel, der
-Jahre brauchte, um diese Haustiere zurückzuholen.
+Vergleich mich nicht mit dem Bengel, der Jahre
+brauchte, um diese Haustiere zurückzuholen.
 
 169
 00:18:01,150 --> 00:18:02,996
@@ -759,8 +760,8 @@ Ich gehe vorsichtiger vor.
 
 173
 00:18:15,533 --> 00:18:20,320
-Wenn ich die wahren Kräfte des Rinnegan einsetze,
-sollten wir einen raffinierteren Kampf erleben.
+Setze ich die wahren Kräfte des Rinnegan ein,
+sollte der Kampf raffinierter werden.
 
 174
 00:18:21,568 --> 00:18:22,858
@@ -1122,8 +1123,8 @@ Shinobi aller Zeiten gepriesen wurde.
 
 257
 00:25:39,054 --> 00:25:44,015
-Es gibt einen Grund, warum ihr beiden
-Brüder eure frühere Geschwindigkeit nicht zurückerlangt.
+Es gibt einen Grund, warum ihr beiden Brüder
+euer früheres Tempo nicht zurückerlangt.
 
 258
 00:25:44,714 --> 00:25:48,943
@@ -1544,8 +1545,8 @@ Gelegenheit, uns neu zu formieren.</i>
 
 352
 00:32:58,393 --> 00:33:01,396
-<i>Wir müssen darauf vertrauen, dass der junge Naruto
-sich um Madara kümmert.</i>
+<i>Wir müssen darauf vertrauen,</i>
+<i>dass der junge Naruto sich um Madara kümmert.</i>
 
 353
 00:33:05,173 --> 00:33:07,571
@@ -2027,7 +2028,8 @@ Oh nein …
 
 464
 00:41:15,178 --> 00:41:18,032
-Du hast gerade mein kleines Spielzeug kaputt gemacht!
+Du hast gerade mein kleines
+Spielzeug kaputt gemacht!
 
 465
 00:41:18,511 --> 00:41:20,610
@@ -2509,7 +2511,7 @@ Ich habe dir alles anvertraut …
 576
 00:50:37,993 --> 00:50:42,831
 und dich an meiner Stelle handeln lassen,
-während ich schlief und auf meine Rückkehr wartete.
+während ich schlief, auf die Rückkehr wartend.
 
 577
 00:50:43,206 --> 00:50:45,876
@@ -2581,8 +2583,8 @@ nicht, um sich mit anderen zu verbinden,
 
 592
 00:51:39,221 --> 00:51:45,227
-sondern nur, um geistige und
-körperliche Energien in sich selbst zu vereinen.
+sondern nur, um geistige und körperliche
+Energien in sich selbst zu vereinen.
 
 593
 00:51:46,352 --> 00:51:50,397
@@ -2789,7 +2791,7 @@ nicht mehr steigen.
 638
 00:55:10,557 --> 00:55:14,227
 Mir ist jetzt klar, dass es nicht dasselbe ist,
-jemanden alles in deinem Namen erledigen zu lassen,
+jemanden alles in deinem Namen tun zu lassen,
 
 639
 00:55:14,855 --> 00:55:18,776
@@ -2823,7 +2825,8 @@ Ich bin durch dich hindurchgegangen.
 
 646
 00:55:59,647 --> 00:56:02,067
-Das ist die Kraft deines ursprünglichen rechten Auges.
+Das ist die Kraft deines
+ursprünglichen rechten Auges.
 
 647
 00:56:18,750 --> 00:56:22,251
@@ -2841,8 +2844,8 @@ So schwach …
 
 650
 00:56:39,145 --> 00:56:42,857
-Ist das alles? Du hast nur einen winzigen
-Splitter vom Ein- und Achtschwänzigen abgerissen?
+Ist das alles? Du hast nur einen Splitter
+vom Ein- und Achtschwänzigen abgerissen?
 
 651
 00:56:47,654 --> 00:56:48,655
@@ -2867,8 +2870,8 @@ den Neunschwänzigen übergeben!</i>
 
 656
 00:57:00,658 --> 00:57:04,058
-<i>Ich weiß, dass sich dein Körper beim Teleportieren
-wieder materialisiert …</i>
+<i>Ich weiß, dass sich dein Körper beim</i>
+<i>Teleportieren wieder materialisiert …</i>
 
 657
 00:57:11,846 --> 00:57:15,850
@@ -2877,7 +2880,8 @@ setzt er mir nach.</i>
 
 658
 00:57:16,405 --> 00:57:18,865
-<i>Meine Teleportationsgeschwindigkeit ist zu langsam.</i>
+<i>Meine Teleportationsgeschwindigkeit</i>
+<i>ist zu langsam.</i>
 
 659
 00:57:19,644 --> 00:57:21,771
@@ -2898,7 +2902,8 @@ Weisen-Kraft stehlen …
 
 663
 00:57:45,211 --> 00:57:48,442
-<i>Ich hatte solche Angst, dass ich vergaß zu atmen!</i>
+<i>Ich hatte solche Angst,</i>
+<i>dass ich vergaß zu atmen!</i>
 
 664
 00:57:49,443 --> 00:57:53,072
@@ -3296,7 +3301,8 @@ Sieh an, sieh an …
 
 754
 01:03:10,995 --> 01:03:14,248
-wenn das nicht der Mann ist, den ich am meisten respektiere …
+wenn das nicht der Mann ist,
+den ich am meisten respektiere …
 
 755
 01:03:15,036 --> 01:03:16,736
@@ -3399,7 +3405,8 @@ so etwas zu sagen?
 
 777
 01:04:34,495 --> 01:04:36,789
-Du hast dich mit diesem falschen Madara verbündet!
+Du hast dich mit diesem
+falschen Madara verbündet!
 
 778
 01:04:36,831 --> 01:04:39,458
@@ -3415,7 +3422,8 @@ Sowohl Obito als auch ich …
 
 781
 01:04:48,259 --> 01:04:51,596
-… dachten, wir hätten unseren Platz in dieser Welt verloren.
+… dachten, wir hätten unseren
+Platz in dieser Welt verloren.
 
 782
 01:04:51,596 --> 01:04:53,014
@@ -3523,7 +3531,8 @@ Ehrlich gesagt bin ich in Senjutsu schwach.
 
 807
 01:05:53,699 --> 01:05:56,443
-Ich brauche zu lange, um das Chakra einzuflößen,
+Ich brauche zu lange,
+um das Chakra einzuflößen,
 
 808
 01:05:56,468 --> 01:05:57,803
@@ -3693,7 +3702,8 @@ müssen immer mit einem Wunsch beginnen.
 
 847
 01:08:28,658 --> 01:08:30,887
-Genau wie damals, als ich dich herausgefordert habe.
+Genau wie damals,
+als ich dich herausgefordert habe.
 
 848
 01:08:32,316 --> 01:08:34,110
@@ -3722,7 +3732,8 @@ Es ist Zeit für den Auftritt der Roten Bestie!
 
 854
 01:08:48,824 --> 01:08:51,535
-Unmöglich … Doch nicht das letzte Tor des Todes!
+Unmöglich …
+Doch nicht das letzte Tor des Todes!
 
 855
 01:08:52,645 --> 01:08:54,438
@@ -3784,7 +3795,8 @@ diesem Elite-Genie Kakashi</i>
 
 869
 01:09:28,472 --> 01:09:31,183
-<i>„Auch wenn ich kein Ninjutsu oder Genjutsu kann …</i>
+<i>„Auch wenn ich kein Ninjutsu</i>
+<i>oder Genjutsu kann …</i>
 
 870
 01:09:31,208 --> 01:09:34,670
@@ -3836,11 +3848,13 @@ Ich schimpfe nicht deswegen mit dir!
 
 881
 01:10:10,414 --> 01:10:12,208
-Entschuldige dich nie dafür, dass du dich anstrengst!
+Entschuldige dich nie dafür,
+dass du dich anstrengst!
 
 882
 01:10:12,632 --> 01:10:15,010
-Das ist eine Beleidigung deiner Entschlossenheit, Guy!
+Das ist eine Beleidigung
+deiner Entschlossenheit, Guy!
 
 883
 01:10:15,127 --> 01:10:16,337
@@ -3884,7 +3898,8 @@ schwierige Lage zu meistern.
 
 892
 01:10:41,403 --> 01:10:44,531
-Eine Selbstregel erlegt man nur sich selbst auf.
+Eine Selbstregel erlegt
+man nur sich selbst auf.
 
 893
 01:10:45,521 --> 01:10:47,440
@@ -3945,7 +3960,8 @@ Ist das nicht Misshandlung?
 
 906
 01:11:21,879 --> 01:11:23,547
-Und was sollen überhaupt diese Ganzkörperanzüge?
+Und was sollen überhaupt
+diese Ganzkörperanzüge?
 
 907
 01:11:23,572 --> 01:11:24,782
@@ -3957,7 +3973,8 @@ Danke für eure Unterstützung!
 
 909
 01:11:28,132 --> 01:11:30,509
-Papa, ich glaube nicht, dass das Unterstützung war …
+Papa, ich glaube nicht,
+dass das Unterstützung war …
 
 910
 01:11:30,534 --> 01:11:32,411
@@ -3965,7 +3982,8 @@ Dann eben Ermutigung.
 
 911
 01:11:32,997 --> 01:11:36,458
-Ich glaube … ich kann kein Ninjutsu oder Genjutsu …
+Ich glaube … ich kann
+kein Ninjutsu oder Genjutsu …
 
 912
 01:11:36,750 --> 01:11:38,127
@@ -4066,7 +4084,8 @@ wieder „Training“?
 
 935
 01:12:35,726 --> 01:12:38,020
-Du strengst dich ganz schön an für einen ewigen Genin!
+Du strengst dich ganz schön
+an für einen ewigen Genin!
 
 936
 01:12:39,730 --> 01:12:41,894
@@ -4170,7 +4189,8 @@ einen einzigen Schlag erwidern konntest,
 
 959
 01:14:11,655 --> 01:14:13,490
-nach dem, was sie über deinen Vater gesagt haben.
+nach dem, was sie über deinen
+Vater gesagt haben.
 
 960
 01:14:37,306 --> 01:14:39,725
@@ -4430,8 +4450,8 @@ Gegen die hast du keine Chance!
 
 1018
 01:18:18,985 --> 01:18:22,030
-Ich habe das Tor des Todes …
-das Hachimon Tonkō no Jin (Formation der Acht Tore)!
+Ich habe das Tor des Todes … das Hachimon
+Tonkō no Jin (Formation der Acht Tore)!
 
 1019
 01:18:22,149 --> 01:18:23,626
@@ -4452,8 +4472,8 @@ Tonkō no Jin!</i>
 
 1023
 01:18:32,082 --> 01:18:35,711
-<i>… etwas Kostbares zu beschützen, für das es sich lohnt,
-sein Leben zu geben!</i>
+<i>… etwas Kostbares zu beschützen,</i>
+<i>für das es sich lohnt, sein Leben zu geben!</i>
 
 1024
 01:18:38,545 --> 01:18:40,880
@@ -4840,7 +4860,8 @@ Gib mir noch mehr Spaß!
 
 1109
 01:24:58,019 --> 01:25:01,314
-<i>Er ist nach einem Hagel von Sekizō wieder aufgestanden?</i>
+<i>Er ist nach einem Hagel</i>
+<i>von Sekizō wieder aufgestanden?</i>
 
 1110
 01:25:05,475 --> 01:25:06,476
@@ -5055,7 +5076,8 @@ nicht gelingen kann,
 
 1156
 01:27:26,491 --> 01:27:28,785
-zusätzlich zur Schwierigkeit der Begriffsbestimmung …
+zusätzlich zur Schwierigkeit
+der Begriffsbestimmung …
 
 1157
 01:27:29,494 --> 01:27:32,121
@@ -5085,8 +5107,8 @@ Ein Außerirdischer? Echt jetzt?
 
 1163
 01:27:52,392 --> 01:27:55,728
-Na ja, vielleicht liegt das gar nicht so daneben.
-Jedenfalls …
+Na ja, vielleicht liegt
+das gar nicht so daneben. Jedenfalls …
 
 1164
 01:27:59,958 --> 01:28:01,495
@@ -5646,8 +5668,8 @@ des Ninja-Bekenntnisses,
 
 1283
 01:34:52,153 --> 01:34:56,502
-im Glauben, sein älterer Bruder Indra
-würde mit seinem jüngeren Bruder zusammenarbeiten.
+im Glauben, sein älterer Bruder Indra würde
+mit seinem jüngeren Bruder zusammenarbeiten.
 
 1284
 01:34:57,897 --> 01:34:58,674
@@ -5667,12 +5689,13 @@ Und so begann von jenem Tag an
 
 1288
 01:35:16,905 --> 01:35:21,382
-Selbst nachdem ihr Fleisch vergangen war,
-wurde das Chakra, das die beiden geschärft hatten,
+Selbst nachdem ihr Fleisch vergangen war, wurde
+das Chakra, das die beiden geschärft hatten,
 
 1289
 01:35:21,407 --> 01:35:24,575
-über die Zeit hinweg immer wieder wiedergeboren,
+über die Zeit hinweg immer
+wieder wiedergeboren,
 
 1290
 01:35:24,785 --> 01:35:26,762
@@ -5926,8 +5949,8 @@ nutzen kann, während er ihn am Leben hält.
 
 1343
 01:38:50,633 --> 01:38:55,596
-Man wird an die Wurzeln des
-Shinju gebunden und zu lebenden Sklaven gemacht.
+Man wird an die Wurzeln des Shinju gebunden
+und zu lebenden Sklaven gemacht.
 
 1344
 01:38:56,407 --> 01:39:00,495
@@ -6017,8 +6040,8 @@ die Biju eingesetzt werden,
 
 1362
 01:40:05,666 --> 01:40:10,587
-nicht zur Wahrung von Frieden und Gleichgewicht,
-sondern nur als Waffen …
+nicht zur Wahrung von Frieden
+und Gleichgewicht, sondern nur als Waffen …
 
 1363
 01:40:10,843 --> 01:40:14,055
@@ -6099,8 +6122,8 @@ Genau wie Gamamaru es prophezeit hat …
 
 1381
 01:41:07,603 --> 01:41:11,440
-ein blauäugiger Jüngling, der alle neun
-Bestien beim Namen nennen und mit ihnen tollen kann.
+ein blauäugiger Jüngling, der alle neun Bestien
+beim Namen nennen und mit ihnen tollen kann.
 
 1382
 01:41:11,482 --> 01:41:14,008
@@ -6131,7 +6154,8 @@ die Mitwirkung anderer zu gewinnen.
 
 1388
 01:41:30,709 --> 01:41:33,212
-Du hast es geschafft, meine Seele herbeizurufen.
+Du hast es geschafft,
+meine Seele herbeizurufen.
 
 1389
 01:41:33,253 --> 01:41:35,756
@@ -7074,7 +7098,8 @@ Naruto!
 
 1607
 01:58:31,270 --> 01:58:33,564
-Sieht aus, als hätten unsere körperlichen Angriffe …
+Sieht aus, als hätten unsere
+körperlichen Angriffe …
 
 1608
 01:58:33,815 --> 01:58:37,110
@@ -7357,7 +7382,8 @@ Schnell, zerstör mein Rinnegan …
 
 1671
 02:03:34,363 --> 02:03:36,951
-Ich kann den Schwarzen Zetsu nicht länger aufhalten.
+Ich kann den Schwarzen
+Zetsu nicht länger aufhalten.
 
 1672
 02:03:39,772 --> 02:03:42,218
@@ -7426,7 +7452,8 @@ Es ging alles so schnell.
 
 1688
 02:04:38,530 --> 02:04:41,390
-Aber ich glaube, Madara hat mir mein Sharingan gestohlen.
+Aber ich glaube, Madara hat
+mir mein Sharingan gestohlen.
 
 1689
 02:04:42,266 --> 02:04:43,491
@@ -7470,8 +7497,8 @@ Obitos Rinnegan!
 
 1698
 02:05:11,879 --> 02:05:15,633
-Der Fluchsiegelzettel, den ich an
-deinem Herzen angebracht habe, ist verschwunden.
+Der Fluchsiegelzettel, den ich an deinem
+Herzen angebracht habe, ist verschwunden.
 
 1699
 02:05:16,174 --> 02:05:17,610
@@ -7533,8 +7560,8 @@ Einer, der deine Bewegungen einschränkt,
 
 1712
 02:06:04,364 --> 02:06:07,046
-solltest du versuchen, ihn aus dem Inneren
-des Körpers zu entfernen, in den er eingesetzt ist.
+solltest du versuchen, ihn aus dem Inneren des
+Körpers zu entfernen, in den er eingesetzt ist.
 
 1713
 02:06:07,434 --> 02:06:09,756
@@ -7650,8 +7677,8 @@ deiner entfesselten Kraft sehen konnte.
 
 1737
 02:07:19,506 --> 02:07:21,590
-Glaubtest du wirklich, dass es
-reiner Zufall war, dass der Weiße Zetsu dich anstachelte
+Glaubtest du wirklich, dass es reiner Zufall
+war, dass der Weiße Zetsu dich anstachelte
 
 1738
 02:07:21,615 --> 02:07:24,367
@@ -7759,8 +7786,8 @@ Den habe ich eiskalt aufgehalten
 
 1761
 02:08:50,758 --> 02:08:52,009
-mit meinen Kage Bunshin (Schattendoppelgängern) und
-den Stäben der Sechs Pfade!
+mit meinen Kage Bunshin (Schattendoppelgängern)
+und den Stäben der Sechs Pfade!
 
 1762
 02:08:52,199 --> 02:08:53,075
@@ -7801,7 +7828,8 @@ Das ist echt schwer zu erklären …
 
 1771
 02:09:23,985 --> 02:09:27,033
-Aber ich habe einen Teil von Kakashi-sensei genommen,
+Aber ich habe einen Teil
+von Kakashi-sensei genommen,
 
 1772
 02:09:27,058 --> 02:09:29,408
@@ -7809,8 +7837,8 @@ und dann habe ich irgendwie … ähm … äh …
 
 1773
 02:09:29,433 --> 02:09:31,894
-He, Naruto …
-Ich habe allen gesagt, sie sollen wachsam bleiben!
+He, Naruto … Ich habe allen gesagt,
+sie sollen wachsam bleiben!
 
 1774
 02:09:32,222 --> 02:09:33,223
@@ -8061,8 +8089,8 @@ Ihr habt die Lektion nicht vergessen
 
 1829
 02:12:26,235 --> 02:12:28,237
-von der allerersten Mission,
-bei der ihr die Glöckchen stehlen solltet, oder?
+von der allerersten Mission, bei der ihr
+die Glöckchen stehlen solltet, oder?
 
 1830
 02:12:28,357 --> 02:12:29,203
@@ -8153,7 +8181,8 @@ Warte!
 
 1850
 02:14:27,851 --> 02:14:30,645
-<i>Dasselbe Sōzō Saisei (Schöpfung und Wiedergeburt)</i>
+<i>Dasselbe Sōzō Saisei</i>
+<i>(Schöpfung und Wiedergeburt)</i>
 
 1851
 02:14:30,687 --> 02:14:32,731
@@ -8285,7 +8314,8 @@ Kurama …
 
 1881
 02:17:16,217 --> 02:17:19,022
-<i>Bijūdama Rasenshuriken (Biju-Bomben-Rasen-Shuriken)!</i>
+<i>Bijū-dama Rasenshuriken</i>
+<i>(Biju-Bomben-Rasenshuriken)!</i>
 
 1882
 02:17:46,800 --> 02:17:49,261
@@ -8637,7 +8667,8 @@ Sasuke …
 
 1963
 02:25:47,383 --> 02:25:51,467
-solltest du derjenige sein, der Team 7 anführt …
+solltest du derjenige sein,
+der Team 7 anführt …
 
 1964
 02:25:51,492 --> 02:25:52,493

@@ -46,7 +46,7 @@ Hey! Pass auf, wo du hinläufst.
 
 12
 00:01:03,104 --> 00:01:05,648
-Wie wär's, wenn wir heute Abend
+Wie wär’s, wenn wir heute Abend
 einfach wieder Schere-Stein-Papier spielen?
 
 13
@@ -61,7 +61,7 @@ Und du nennst dich meinen Rivalen?
 15
 00:01:11,571 --> 00:01:14,908
 Wir müssen morgen früh raus,
-also lassen wir's heute Abend.
+also lassen wir’s heute Abend.
 
 16
 00:01:15,223 --> 00:01:16,933
@@ -150,7 +150,7 @@ Das ist …!
 
 36
 00:02:51,379 --> 00:02:53,673
-D-Das gibt's nicht!
+D-Das gibt’s nicht!
 
 37
 00:02:57,051 --> 00:02:58,178
@@ -425,7 +425,8 @@ Verstanden! Los!
 
 100
 00:07:15,685 --> 00:07:17,728
-<i>Kuchiyose no Jutsu! (Jutsu des vertrauten Geistes)</i>
+<i>Kuchiyose no Jutsu!</i>
+<i>(Jutsu des vertrauten Geistes)</i>
 
 101
 00:07:18,604 --> 00:07:21,858
@@ -451,7 +452,7 @@ Verstanden!
 
 106
 00:07:42,462 --> 00:07:44,046
-Los geht's, Enma!
+Los geht’s, Enma!
 
 107
 00:07:44,589 --> 00:07:45,381
@@ -911,7 +912,7 @@ Er hat gesagt … er bringt dir was bei?
 
 215
 00:18:44,794 --> 00:18:47,213
-Ja! Er hat's versprochen.
+Ja! Er hat’s versprochen.
 
 216
 00:18:48,108 --> 00:18:49,735
@@ -1287,7 +1288,7 @@ Wer ist da?
 
 304
 00:27:49,649 --> 00:27:52,040
-Ach, du bist's, Ino.
+Ach, du bist’s, Ino.
 
 305
 00:27:52,553 --> 00:27:54,180
@@ -1983,7 +1984,7 @@ das verstehst …
 
 468
 00:41:00,311 --> 00:41:01,767
-Los geht's!
+Los geht’s!
 
 469
 00:41:01,792 --> 00:41:03,413
@@ -2036,7 +2037,7 @@ die Stärken eines Schülers zu fördern.
 
 480
 00:41:47,301 --> 00:41:51,645
-Wenn Naruto die Academy
+Wenn Naruto die Akademie
 nicht abschließt,
 
 481
@@ -2061,7 +2062,7 @@ bleibt mir nichts anderes übrig,
 
 485
 00:42:02,774 --> 00:42:05,694
-als ihn von der Academy
+als ihn von der Akademie
 zu verweisen.
 
 486
@@ -2267,7 +2268,7 @@ Oh, ist es schon so spät?
 
 533
 00:46:07,916 --> 00:46:10,551
-Na dann, das war's für heute.
+Na dann, das war’s für heute.
 
 534
 00:46:21,257 --> 00:46:24,510
@@ -2283,7 +2284,7 @@ Auaaa …
 
 537
 00:46:31,791 --> 00:46:33,602
-Sie haben's schon gemerkt?
+Sie haben’s schon gemerkt?
 
 538
 00:46:34,179 --> 00:46:35,597
@@ -2469,7 +2470,8 @@ Was?!
 
 581
 00:48:59,707 --> 00:49:02,293
-Alle! Hört auf, euch über Naruto lustig zu machen!
+Alle! Hört auf,
+euch über Naruto lustig zu machen!
 
 582
 00:49:03,419 --> 00:49:04,411
@@ -2495,7 +2497,7 @@ Machen wir mit dem Unterricht weiter.
 
 587
 00:49:26,942 --> 00:49:29,278
-– Los geht's.
+– Los geht’s.
 – Ich geb mein Bestes.
 
 588
@@ -2527,7 +2529,7 @@ Das geht nicht, Lady Hanabi.
 594
 00:50:18,020 --> 00:50:21,148
 Lady Hinata muss
-mit Lord Hiashi trainieren.
+mit Meister Hiashi trainieren.
 
 595
 00:50:22,269 --> 00:50:24,271
@@ -2679,7 +2681,8 @@ Komm schon, du Idiot!
 
 630
 00:53:40,155 --> 00:53:44,108
-Naruto! Mach das richtige Fingerzeichen für den Kampf!
+Naruto! Mach das richtige
+Fingerzeichen für den Kampf!
 
 631
 00:53:44,675 --> 00:53:46,085
@@ -2704,7 +2707,7 @@ Was für eine Zeitverschwendung …
 
 636
 00:53:55,857 --> 00:53:57,271
-Ich mach's kurz,
+Ich mach’s kurz,
 ganz wie du willst.
 
 637
@@ -2731,7 +2734,7 @@ Das mag eine steife Etikette sein,
 
 642
 00:54:07,608 --> 00:54:09,744
-aber hier an der Academy
+aber hier an der Akademie
 fangen wir mit den Grundlagen an.
 
 643
@@ -2770,8 +2773,8 @@ das Fingerzeichen der Konfrontation
 
 650
 00:54:30,929 --> 00:54:37,227
-und legen die Hände zum „Fingerzeichen der
-Versöhnung“ zusammen, als Zeichen der Freundschaft.
+und bilden zusammen das „Fingerzeichen
+der Versöhnung“ als Zeichen der Freundschaft.
 
 651
 00:54:37,934 --> 00:54:40,647
@@ -2797,7 +2800,7 @@ Ein „Ja“ reicht, du Idiot.
 
 656
 00:54:49,129 --> 00:54:50,567
-Hab's kapiert.
+Hab’s kapiert.
 
 657
 00:54:56,245 --> 00:54:56,945
@@ -2854,7 +2857,7 @@ Der regt mich auf!
 
 670
 00:55:49,736 --> 00:55:53,824
-Ich werd's ihnen allen zeigen!
+Ich werd’s ihnen allen zeigen!
 Das schwöre ich!
 
 671
@@ -2945,7 +2948,7 @@ Mal sehen …
 691
 00:57:20,838 --> 00:57:23,215
 – Überlassen Sie das mir.
-– Ich schaff's beim ersten Versuch!
+– Ich schaff’s beim ersten Versuch!
 
 692
 00:57:23,240 --> 00:57:25,534
@@ -2963,7 +2966,8 @@ Sie haben die falsche Person gewählt.
 
 695
 00:57:33,155 --> 00:57:36,166
-Der Grund ist: In allen Formen der Kriegsführung
+Der Grund ist:
+In allen Formen der Kriegsführung
 
 696
 00:57:36,191 --> 00:57:37,901
@@ -3024,7 +3028,7 @@ Alles klar!
 
 709
 00:58:24,762 --> 00:58:26,513
-Ich zeig's euch!
+Ich zeig’s euch!
 
 710
 00:58:34,756 --> 00:58:40,095
@@ -3051,7 +3055,7 @@ Bitte, lassen Sie mich nur noch einmal!
 
 715
 00:59:10,952 --> 00:59:11,913
-Diesmal meine ich's ernst.
+Diesmal meine ich’s ernst.
 
 716
 00:59:11,938 --> 00:59:13,440
@@ -3087,7 +3091,7 @@ Geschieht euch recht!
 
 724
 01:00:22,299 --> 01:00:23,259
-Hast du's gehört?
+Hast du’s gehört?
 
 725
 01:00:23,260 --> 01:00:25,345
@@ -3297,7 +3301,7 @@ Wirklich?
 774
 01:03:32,632 --> 01:03:35,468
 Lady Hinata, Sie dürfen
-Lord Hiashi nicht warten lassen.
+Meister Hiashi nicht warten lassen.
 
 775
 01:03:35,626 --> 01:03:36,377
@@ -3356,7 +3360,8 @@ muss nicht ich sein.
 
 788
 01:05:08,645 --> 01:05:10,479
-Bitte lassen Sie mich mein eigenes Training machen.
+Bitte lassen Sie mich mein
+eigenes Training machen.
 
 789
 01:05:10,960 --> 01:05:13,796
@@ -3612,7 +3617,7 @@ Hä? Nö.
 849
 01:12:10,867 --> 01:12:14,579
 Außerdem interessiert er mich nicht.
-Stimmt's, Akamaru?
+Stimmt’s, Akamaru?
 
 850
 01:12:16,614 --> 01:12:17,615
@@ -3724,7 +3729,8 @@ Ich weiß einfach nicht, wie …
 
 875
 01:13:49,174 --> 01:13:52,177
-Ich weiß nicht, wie ich mit Naruto umgehen soll.
+Ich weiß nicht,
+wie ich mit Naruto umgehen soll.
 
 876
 01:13:53,201 --> 01:13:56,121
@@ -3831,8 +3837,8 @@ Mama!
 
 899
 01:15:35,197 --> 01:15:38,742
-Was machst du da?
-Ich hab dir gesagt, du sollst nicht mit dem Jungen spielen.
+Was machst du da? Ich hab dir gesagt,
+du sollst nicht mit dem Jungen spielen.
 
 900
 01:15:38,950 --> 01:15:40,494
@@ -4095,7 +4101,7 @@ Sogar du hast doch mal gesagt, Shikamaru …
 
 961
 01:22:22,513 --> 01:22:25,268
-dass alle Shogi-Figuren
+dass alle Shōgi-Figuren
 gebraucht werden.
 
 962
@@ -4144,7 +4150,7 @@ Wie lästig!
 972
 01:22:50,610 --> 01:22:53,363
 Dann red so,
-dass ich's verstehe!
+dass ich’s verstehe!
 
 973
 01:22:55,788 --> 01:22:56,831
@@ -4322,7 +4328,7 @@ Hey, hey, Shikamaru.
 
 1014
 01:25:36,810 --> 01:25:39,271
-Bei mir gibt's heute Abend Curry.
+Bei mir gibt’s heute Abend Curry.
 
 1015
 01:25:39,317 --> 01:25:40,109
@@ -4575,7 +4581,8 @@ Aber ich wollte so gern bestehen.
 
 1072
 01:29:28,208 --> 01:29:31,628
-Na ja … Dann bleibt mir wohl nichts anderes übrig …
+Na ja … Dann bleibt mir wohl
+nichts anderes übrig …
 
 1073
 01:29:33,989 --> 01:29:37,058
@@ -4638,12 +4645,13 @@ Mal sehen …
 
 1087
 01:30:30,193 --> 01:30:34,947
-Das erste Jutsu ist … Tajū Kage Bunshin no Jutsu
+Das erste ist … Tajū Kage Bunshin no Jutsu
 (Vielfacher Schattendoppelgänger)?
 
 1088
 01:30:35,834 --> 01:30:39,233
-Echt jetzt?! Das erste ist ein Jutsu, das ich nicht kann?
+Echt jetzt?! Das erste ist ein Jutsu,
+das ich nicht kann?
 
 1089
 01:30:39,641 --> 01:30:42,011
@@ -4656,8 +4664,8 @@ Das ist nicht nur ein Streich!
 
 1091
 01:30:43,512 --> 01:30:47,391
-Die Schriftrolle ist ein gefährlicher Gegenstand,
-den der Erste Hokage versiegelt hat!
+Die Schriftrolle ist gefährlich.
+Der Erste Hokage hat sie versiegelt!
 
 1092
 01:30:47,764 --> 01:30:49,317
@@ -4740,7 +4748,8 @@ der Schriftrolle und diesem Ort erzählt …
 
 1110
 01:32:18,365 --> 01:32:20,103
-Beeindruckend, dass du diesen Ort gefunden hast.
+Beeindruckend,
+dass du diesen Ort gefunden hast.
 
 1111
 01:32:21,160 --> 01:32:23,662
@@ -4856,7 +4865,8 @@ Warum dich alle so sehr gehasst haben?
 
 1136
 01:33:52,376 --> 01:33:56,672
-Verdammt! Verdammt! Verdammt! Verdammt! Verdammt!
+Verdammt! Verdammt!
+Verdammt! Verdammt! Verdammt!
 
 1137
 01:33:57,548 --> 01:33:58,632
@@ -4917,8 +4927,8 @@ Nicht wahr, Naruto?
 
 1150
 01:34:59,252 --> 01:35:04,431
-Du musst so einsam gewesen sein …
-Es tut mir leid, dass ich so streng mit dir war.
+Du musst so einsam gewesen sein … Es tut
+mir leid, dass ich so streng mit dir war.
 
 1151
 01:35:05,699 --> 01:35:07,368
@@ -5072,8 +5082,8 @@ Trotzdem ist er ungeschickt und …
 
 1185
 01:37:44,919 --> 01:37:51,009
-Niemand hat ihn akzeptiert … Deshalb versteht er
-schon jetzt den Schmerz in den Herzen der Menschen.
+Niemand hat ihn akzeptiert … Deshalb kennt er
+schon den Schmerz in den Herzen der Menschen.
 
 1186
 01:37:51,531 --> 01:37:53,614
@@ -5081,8 +5091,8 @@ Er ist nicht mehr der Dämonenfuchs.
 
 1187
 01:37:54,021 --> 01:37:56,607
-Er gehört zum Dorf versteckt unter den Blättern …
-Er ist Naruto Uzumaki!
+Er gehört zum Dorf versteckt unter
+den Blättern … Er ist Naruto Uzumaki!
 
 1188
 01:38:01,729 --> 01:38:04,274
@@ -5091,7 +5101,7 @@ Du bist so leichtgläubig, Iruka.
 1189
 01:38:04,976 --> 01:38:07,937
 Ich wollte dich später erledigen,
-aber ich hab's mir anders überlegt.
+aber ich hab’s mir anders überlegt.
 
 1190
 01:38:08,215 --> 01:38:09,633
@@ -5117,8 +5127,8 @@ wie dich töte ich mit einem Schlag!
 
 1195
 01:38:35,631 --> 01:38:39,927
-Versuch's doch!
-Ich zahl's dir tausendfach zurück!
+Versuch’s doch!
+Ich zahl’s dir tausendfach zurück!
 
 1196
 01:38:40,203 --> 01:38:44,217
@@ -5209,7 +5219,7 @@ Herzlichen Glückwunsch zum Abschluss.
 
 1216
 01:40:30,101 --> 01:40:34,438
-Zur Feier gibt's heute Abend Ramen!
+Zur Feier gibt’s heute Abend Ramen!
 
 1217
 01:40:41,628 --> 01:40:43,046
@@ -5341,8 +5351,8 @@ Aber du bist nicht allein.
 
 1246
 01:42:45,420 --> 01:42:50,008
-Die Ninja des Dorfes versteckt unter den Blättern
-tragen den Willen des Feuers in sich.
+Die Ninja des Dorfes versteckt unter den
+Blättern tragen den Willen des Feuers in sich.
 
 1247
 01:42:52,564 --> 01:42:53,732
@@ -5374,4 +5384,4 @@ Ja!
 1253
 01:43:21,695 --> 01:43:27,492
 Ich will Ihren Willen des Feuers an die nächste
-Generation von Kindern weitergeben, und an Naruto.
+Generation weitergeben, und an Naruto.

@@ -127,7 +127,8 @@ der Akatsuki frei bewegen könnte.
 
 29
 00:01:27,962 --> 00:01:31,966
-Aber … gerade weil die Sicherheit so streng ist,
+Aber …
+gerade weil die Sicherheit so streng ist,
 
 30
 00:01:32,108 --> 00:01:35,386
@@ -252,7 +253,8 @@ meines Romans früher herausbringen.
 
 56
 00:03:11,375 --> 00:03:13,919
-Das Leben schreibt die seltsamsten Geschichten, was?
+Das Leben schreibt
+die seltsamsten Geschichten, was?
 
 57
 00:03:14,944 --> 00:03:17,155
@@ -284,8 +286,8 @@ Oma in den Fünfzigern.
 
 63
 00:03:38,301 --> 00:03:42,070
-Es tut mir weh zu sehen, wie all die Erinnerungen
-an deine verlorenen Freunde und Liebsten
+Es tut mir weh zu sehen, wie all die
+Erinnerungen an deine verlorenen Liebsten
 
 64
 00:03:42,095 --> 00:03:44,681
@@ -428,7 +430,8 @@ Noch besser, wenn man einen Witz daraus macht.
 
 96
 00:06:02,153 --> 00:06:04,822
-Die Pflicht eines Mannes ist es also, stark zu sein?
+Die Pflicht eines Mannes
+ist es also, stark zu sein?
 
 97
 00:06:05,137 --> 00:06:06,263
@@ -580,7 +583,7 @@ aus dem Strudel-Reich …?
 
 129
 00:08:18,487 --> 00:08:22,700
-Ja … Seine Persönlichkeit und sein Ninjutsu-Stil
+Ja … Seine Art und sein Ninjutsu-Stil
 sind genau wie bei Kushina Uzumaki.
 
 130
@@ -698,13 +701,13 @@ Na ja … Ich bin Schriftsteller.
 
 157
 00:12:24,535 --> 00:12:29,248
-Ich reise herum und schreibe für eine Zeitschrift
-über regionale Küche und Produkte.
+Ich reise herum und schreibe für eine
+Zeitschrift über regionale Küche und Produkte.
 
 158
 00:12:31,202 --> 00:12:35,790
-Hm … Verstehe.
-Und wie schmecken dir meine Schweinefleischbrötchen?
+Hm … Verstehe. Und wie schmecken
+dir meine Schweinefleischbrötchen?
 
 159
 00:12:36,178 --> 00:12:42,894
@@ -930,7 +933,8 @@ Vielleicht reist er in ein anderes Land.
 
 210
 00:15:47,154 --> 00:15:50,950
-Aber an anderen Tagen hat es vorher nie geregnet.
+Aber an anderen Tagen
+hat es vorher nie geregnet.
 
 211
 00:15:51,325 --> 00:15:53,953
@@ -1093,7 +1097,8 @@ Halt durch!
 
 248
 00:18:46,291 --> 00:18:50,337
-Ich werde … meinen Kameraden … nicht verpfeifen …
+Ich werde … meinen Kameraden …
+nicht verpfeifen …
 
 249
 00:18:52,464 --> 00:18:54,675
@@ -1140,7 +1145,8 @@ Hm … Dann bleibt mir keine Wahl …
 
 259
 00:19:37,676 --> 00:19:41,013
-<i>Ninpō: Kaeru Kaeru no Jutsu! (Krötenverwandlung)</i>
+<i>Ninpō: Kaeru Kaeru no Jutsu!</i>
+<i>(Krötenverwandlung)</i>
 
 260
 00:19:41,038 --> 00:19:42,175
@@ -1294,7 +1300,8 @@ haben sich diese Überreste eingeschlichen.
 
 294
 00:21:34,414 --> 00:21:36,458
-Aber darüber muss man sich keine Sorgen mehr machen.
+Aber darüber muss man sich
+keine Sorgen mehr machen.
 
 295
 00:21:36,670 --> 00:21:41,842
@@ -1517,8 +1524,8 @@ Zeit, den Eindringling zu jagen.</i>
 
 344
 00:25:27,734 --> 00:25:31,696
-Verwandle mich in einen Frosch oder was auch immer!
-Ich sage nichts mehr!
+Verwandle mich in einen Frosch
+oder was auch immer! Ich sage nichts mehr!
 
 345
 00:25:31,988 --> 00:25:35,867
@@ -1620,8 +1627,8 @@ Bist du verrückt?!
 
 367
 00:27:11,129 --> 00:27:14,799
-Der Schlüssel zu
-Narutos Hakke no Fūin Shiki (Acht-Trigramme-Siegel)
+Der Schlüssel zu Narutos Hakke no Fūin
+Shiki (Acht-Trigramme-Siegel)
 
 368
 00:27:14,799 --> 00:27:16,676
@@ -1731,8 +1738,8 @@ dem Willen des Vierten Hokage!
 
 391
 00:28:33,420 --> 00:28:38,258
-Minato hat das Shiki Fūjin (Siegel des Todesgottes)
-nur auf das Yin-Chakra des Kyūbi angewandt.
+Minato versiegelte mit dem Shiki Fūjin
+nur das Yin-Chakra des Kyūbi.
 
 392
 00:28:39,300 --> 00:28:43,096
@@ -1804,8 +1811,8 @@ Meinst du wirklich?
 
 407
 00:29:31,227 --> 00:29:34,814
-Der neunschwänzige Fuchsdämon, der
-einst das Dorf versteckt unter den Blättern angriff,
+Der neunschwänzige Fuchsdämon, der einst
+das Dorf versteckt unter den Blättern angriff,
 
 408
 00:29:34,839 --> 00:29:37,967
@@ -1826,8 +1833,8 @@ Du Narr!
 
 412
 00:29:52,104 --> 00:29:55,094
-Es ist seit jeher bekannt, dass der Kyūbi
-eine Naturkatastrophe ist, die auf rätselhafte Weise
+Es ist seit jeher bekannt, dass der Kyūbi eine
+Naturkatastrophe ist, die auf rätselhafte Weise
 
 413
 00:29:55,119 --> 00:29:57,538
@@ -1985,8 +1992,8 @@ Töte ihn, wenn du kannst.
 
 449
 00:33:01,396 --> 00:33:05,400
-Gamadaira …
-Kageyatsuri no Jutsu …? (Flachkröten-Schattensteuerung)
+Gamadaira … Kageyatsuri no Jutsu …?
+(Flachkröten-Schattensteuerung)
 
 450
 00:33:06,401 --> 00:33:10,238
@@ -2151,7 +2158,8 @@ und gehandelt.
 
 486
 00:35:34,674 --> 00:35:40,012
-Ich bereue überhaupt nicht, euch am Leben gelassen zu haben.
+Ich bereue überhaupt nicht,
+euch am Leben gelassen zu haben.
 
 487
 00:35:42,348 --> 00:35:44,142
@@ -2197,7 +2205,8 @@ mit uns passiert ist.
 
 496
 00:36:14,797 --> 00:36:19,302
-Nein, das weiß ich nicht. Aber warum die Akatsuki?!
+Nein, das weiß ich nicht.
+Aber warum die Akatsuki?!
 
 497
 00:36:20,011 --> 00:36:22,638
@@ -2205,7 +2214,8 @@ Was die Akatsuki tun, ist falsch!
 
 498
 00:36:23,181 --> 00:36:26,142
-Das ist die Entscheidung, die ich getroffen habe …
+Das ist die Entscheidung,
+die ich getroffen habe …
 
 499
 00:36:26,708 --> 00:36:28,210
@@ -2261,7 +2271,8 @@ Konan, bleib zurück.
 
 511
 00:37:26,185 --> 00:37:27,937
-<i>Ninpō: Ranjishigami no Jutsu! (Rasende Löwenmähne)</i>
+<i>Ninpō: Ranjishigami no Jutsu!</i>
+<i>(Rasende Löwenmähne)</i>
 
 512
 00:37:44,679 --> 00:37:48,849
@@ -2304,8 +2315,8 @@ Was meinst du damit?
 
 521
 00:38:17,036 --> 00:38:21,762
-Selbst ein dummes, törichtes Kind wird erwachsen,
-wenn es lernt, was Schmerz ist.
+Selbst ein dummes, törichtes Kind wird
+erwachsen, wenn es lernt, was Schmerz ist.
 
 522
 00:38:23,134 --> 00:38:26,095
@@ -2380,7 +2391,8 @@ die ich tun kann und der Mensch nicht.
 
 538
 00:39:16,810 --> 00:39:20,105
-Einfach gesagt: über den Menschen hinaus entwickelt.
+Einfach gesagt:
+über den Menschen hinaus entwickelt.
 
 539
 00:39:20,399 --> 00:39:22,860
@@ -2485,8 +2497,8 @@ gegen den Krieg, und die Kämpfe enden.
 
 561
 00:40:48,654 --> 00:40:53,868
-Man kann sagen, dass diese Welt noch
-im Prozess des Wachsens und der Stabilisierung ist.
+Man kann sagen, dass diese Welt noch im Prozess
+des Wachsens und der Stabilisierung ist.
 
 562
 00:40:54,300 --> 00:40:56,636
@@ -2618,7 +2630,8 @@ Verschaff mir bis dahin etwas Zeit!
 
 591
 00:42:57,575 --> 00:43:00,578
-<i>Gut. Tollpatschig, wie ich bin, ich versuche es.</i>
+<i>Gut. Tollpatschig,</i>
+<i>wie ich bin, ich versuche es.</i>
 
 592
 00:43:06,750 --> 00:43:09,753
@@ -2632,7 +2645,7 @@ so eine Kreatur gefunden?
 594
 00:43:13,603 --> 00:43:17,065
 Jetzt, wo er unsichtbar ist, brauchen wir
-Kekkai: Tengai Hōjin (Barriere: Baldachin-Formation).
+Kekkai: Tengai Hōjin (Baldachin-Barriere).
 
 595
 00:43:17,761 --> 00:43:21,056
@@ -2644,8 +2657,8 @@ Soweit ich mich erinnere …
 
 597
 00:43:39,158 --> 00:43:43,120
-Das ist ein Barriere-Ninjutsu, das jedes Eindringen
-über seine Grenze spürt und meldet.
+Das ist ein Barriere-Ninjutsu, das jedes
+Eindringen über seine Grenze spürt und meldet.
 
 598
 00:43:43,537 --> 00:43:44,538
@@ -2703,7 +2716,8 @@ Ich habe nicht mal eine Ahnung, was das ist …
 
 611
 00:46:13,020 --> 00:46:16,774
-Ist das ein sich selbst vermehrendes Kuchiyose no Jutsu?!
+Ist das ein sich selbst vermehrendes
+Kuchiyose no Jutsu?!
 
 612
 00:46:18,817 --> 00:46:21,153
@@ -2792,7 +2806,8 @@ Gamaken!
 
 632
 00:48:44,963 --> 00:48:47,799
-Wenn Sie sich nicht bewegen können, Herr Gamaken …
+Wenn Sie sich nicht bewegen
+können, Herr Gamaken …
 
 633
 00:48:48,008 --> 00:48:51,011
@@ -2839,7 +2854,8 @@ Den Rücken für einen Angriff freizulassen!
 
 643
 00:49:48,485 --> 00:49:50,153
-Du bist auch ein Kage Bunshin (Schattendoppelgänger)?!
+Du bist auch ein Kage Bunshin
+(Schattendoppelgänger)?!
 
 644
 00:49:50,371 --> 00:49:52,081
@@ -2989,7 +3005,8 @@ nicht ankommst!
 
 676
 00:53:19,492 --> 00:53:21,744
-Ich kann mir jetzt nicht leisten, wählerisch zu sein.
+Ich kann mir jetzt nicht leisten,
+wählerisch zu sein.
 
 677
 00:53:22,532 --> 00:53:25,035
@@ -3067,7 +3084,8 @@ Chamäleon-Art sein.
 
 693
 00:54:36,523 --> 00:54:39,734
-Ich habe eine Kekkai: Tengai Hōjin (Spür-Barriere) errichtet.
+Ich habe eine Kekkai: Tengai Hōjin
+(Spür-Barriere) errichtet.
 
 694
 00:54:39,774 --> 00:54:41,651
@@ -3222,7 +3240,8 @@ Da steckt ein Trick dahinter.
 
 728
 00:57:36,413 --> 00:57:39,208
-Gerade als ich mit dem Abendessen beschäftigt war …
+Gerade als ich mit dem Abendessen
+beschäftigt war …
 
 729
 00:57:39,664 --> 00:57:44,002
@@ -3352,7 +3371,8 @@ Das Öl ist verschwunden?
 
 757
 00:59:42,537 --> 00:59:44,414
-Sie hätten eigentlich darin gebraten werden müssen.
+Sie hätten eigentlich darin
+gebraten werden müssen.
 
 758
 00:59:44,789 --> 00:59:46,916
@@ -3369,7 +3389,8 @@ Ja.
 
 761
 01:00:02,872 --> 01:00:05,625
-<i>Chō Ōdama Rasengan! (Extrem großes Riesen-Rasengan)</i>
+<i>Chō Ōdama Rasengan!</i>
+<i>(Extrem großes Riesen-Rasengan)</i>
 
 762
 01:00:13,211 --> 01:00:16,672
@@ -3410,8 +3431,8 @@ abgewehrt, ohne hinzusehen?!</i>
 
 771
 01:01:02,950 --> 01:01:06,829
-<i>Stattdessen hat er mit einer Beschwörung abgewehrt,
-ohne sich überhaupt umzudrehen.</i>
+<i>Stattdessen hat er mit einer Beschwörung</i>
+<i>abgewehrt, ohne sich überhaupt umzudrehen.</i>
 
 772
 01:01:07,562 --> 01:01:09,272
@@ -3665,7 +3686,8 @@ bin ich hoffnungslos.
 
 828
 01:04:30,700 --> 01:04:33,327
-Ah, aber soweit ich mich erinnere, wart ihr zwei …
+Ah, aber soweit ich mich erinnere,
+wart ihr zwei …
 
 829
 01:04:33,452 --> 01:04:37,790
@@ -3969,7 +3991,8 @@ Schmerz zu beherrschen …
 
 897
 01:09:46,807 --> 01:09:49,143
-hätte ich mir gewünscht, du hättest den Schmerz überwunden
+hätte ich mir gewünscht,
+du hättest den Schmerz überwunden
 
 898
 01:09:49,168 --> 01:09:51,503
@@ -4062,8 +4085,8 @@ Sechs?! Es sind sechs?!
 
 918
 01:11:57,525 --> 01:12:02,530
-He, schau genau hin!
-Die drei, die wir gerade erledigt haben, sind auch da!
+He, schau genau hin! Die drei,
+die wir gerade erledigt haben, sind auch da!
 
 919
 01:12:02,573 --> 01:12:05,784
@@ -4242,7 +4265,8 @@ Ich habe gerade mal einen getötet …
 
 959
 01:15:15,219 --> 01:15:17,304
-und das nur, nachdem ich ihn in meine Barriere gezogen habe …
+und das nur, nachdem ich ihn in
+meine Barriere gezogen habe …
 
 960
 01:15:20,641 --> 01:15:21,975
@@ -4383,7 +4407,8 @@ des Großen Ältesten aufgebrochen war.
 
 991
 01:17:37,986 --> 01:17:40,989
-Die Narbe auf seiner Stirn habe ich ihm verpasst …
+Die Narbe auf seiner Stirn
+habe ich ihm verpasst …
 
 992
 01:17:41,073 --> 01:17:43,784
@@ -4460,7 +4485,8 @@ zu fliehen!
 
 1008
 01:18:36,113 --> 01:18:39,783
-Vielleicht werde ich getötet, wenn ich rausgehe …
+Vielleicht werde ich getötet,
+wenn ich rausgehe …
 
 1009
 01:18:40,424 --> 01:18:44,219
@@ -4713,8 +4739,8 @@ bei dieser Wahl versagt.</i>
 
 1064
 01:23:15,448 --> 01:23:19,821
-<i>dass das die Wendung in der
-„Geschichte von Jiraiya, dem Prachtkerl“ sein wird.</i>
+<i>dass das die Wendung in der „Geschichte</i>
+<i>von Jiraiya, dem Prachtkerl“ sein wird.</i>
 
 1065
 01:23:21,235 --> 01:23:23,571
@@ -4727,7 +4753,8 @@ Diese Geschichte ist wunderbar!
 
 1067
 01:23:29,734 --> 01:23:31,816
-Ich wünsche mir so sehr, dass mein ungeborenes Kind
+Ich wünsche mir so sehr,
+dass mein ungeborenes Kind
 
 1068
 01:23:31,841 --> 01:23:34,927
@@ -4816,7 +4843,8 @@ eines Ninja
 
 1087
 01:24:44,446 --> 01:24:47,407
-ist nicht die Zahl der Jutsu, die er beherrscht.
+ist nicht die Zahl der Jutsu,
+die er beherrscht.
 
 1088
 01:24:47,695 --> 01:24:49,405
@@ -4858,7 +4886,8 @@ Jiraiya-chan!
 
 1097
 01:25:27,631 --> 01:25:30,468
-Ich war sicher, sein Herz hatte aufgehört zu schlagen.
+Ich war sicher, sein Herz
+hatte aufgehört zu schlagen.
 
 1098
 01:25:32,794 --> 01:25:33,962
@@ -4940,7 +4969,8 @@ Wie lautet der Titel der Fortsetzung?</i>
 
 1116
 01:27:16,814 --> 01:27:19,442
-<i>„Die Geschichte von Naruto Uzumaki, dem Nudelsuppen-Ninja“.</i>
+<i>„Die Geschichte von Naruto Uzumaki,</i>
+<i>dem Nudelsuppen-Ninja“.</i>
 
 1117
 01:27:19,467 --> 01:27:22,637

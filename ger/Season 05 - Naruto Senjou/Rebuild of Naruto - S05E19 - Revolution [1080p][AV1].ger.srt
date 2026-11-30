@@ -462,7 +462,8 @@ und die Fünf Kage</i>
 
 105
 00:08:06,470 --> 00:08:08,514
-<i>und die durch das Edo Tensei Wiederbelebten befreien.</i>
+<i>und die durch das Edo Tensei</i>
+<i>Wiederbelebten befreien.</i>
 
 106
 00:08:17,288 --> 00:08:18,831
@@ -842,7 +843,8 @@ Ich habe euch schon einmal gefragt.</i>
 
 191
 00:15:20,336 --> 00:15:22,669
-<i>Hat sich nach dem Kampf gegen meine Mutter Kaguya</i>
+<i>Hat sich nach dem Kampf</i>
+<i>gegen meine Mutter Kaguya</i>
 
 192
 00:15:23,038 --> 00:15:26,166
@@ -907,7 +909,8 @@ bist du nicht wie meine Mutter.</i>
 
 205
 00:16:12,972 --> 00:16:15,891
-<i>Ich vertraue darauf, dass du nicht wie sie wirst,</i>
+<i>Ich vertraue darauf,</i>
+<i>dass du nicht wie sie wirst,</i>
 
 206
 00:16:16,383 --> 00:16:18,736
@@ -973,8 +976,8 @@ Ja …
 
 220
 00:17:02,354 --> 00:17:08,644
-Aber zuerst richte ich die jetzigen Fünf Kage hin,
-die im Mugen Tsukuyomi gefangen sind.
+Aber zuerst richte ich die jetzigen Fünf Kage
+hin, die im Mugen Tsukuyomi gefangen sind.
 
 221
 00:17:12,406 --> 00:17:15,200
@@ -1636,7 +1639,7 @@ der wird Hokage.
 366
 00:29:08,721 --> 00:29:13,469
 Ich habe nicht von Itachis Worten gelernt,
-sondern von der Art, wie er sein Leben gelebt hat.
+sondern von der Art, wie er sein Leben lebte.
 
 367
 00:29:15,052 --> 00:29:17,805
@@ -1772,7 +1775,8 @@ seinen kleinen Bruder, leben.
 
 395
 00:31:09,951 --> 00:31:11,995
-Weil er die Wahrheit nicht vor mir verbergen konnte,
+Weil er die Wahrheit nicht vor
+mir verbergen konnte,
 
 396
 00:31:12,120 --> 00:31:14,122
@@ -1786,7 +1790,8 @@ wie mein großer Bruder.
 
 398
 00:31:22,488 --> 00:31:24,364
-Ich habe keinen Vater, keine Mutter, keinen Bruder …
+Ich habe keinen Vater,
+keine Mutter, keinen Bruder …
 
 399
 00:31:24,549 --> 00:31:26,551
@@ -2408,7 +2413,8 @@ Ja!
 
 536
 00:50:36,375 --> 00:50:38,877
-Du hast dich also endlich entschieden, mich zu töten, was?
+Du hast dich also endlich entschieden,
+mich zu töten, was?
 
 537
 00:50:41,079 --> 00:50:43,874
@@ -2572,8 +2578,8 @@ Aua!
 
 574
 00:56:52,709 --> 00:56:56,004
-Ich habe euch gesagt, dass der Shinobi-Zweikampf
-eine altehrwürdige, heilige Tradition ist!
+Ich habe euch gesagt, der Shinobi-Zweikampf
+ist eine altehrwürdige, heilige Tradition!
 
 575
 00:56:56,862 --> 00:56:58,864
@@ -2696,12 +2702,13 @@ Weil ich dein einziger Freund bin!
 
 603
 01:02:13,563 --> 01:02:17,442
-<i>Er hat das Chakra, das ich erschaffen und dir
-eingeflößt habe, aufgenommen und zu seinem gemacht …</i>
+<i>Er hat das Chakra, das ich erschuf und dir</i>
+<i>einflößte, aufgenommen und zu seinem gemacht …</i>
 
 604
 01:02:18,443 --> 01:02:20,069
-<i>Und jetzt Enton: Kagutsuchi (Flammenkontrolle) …</i>
+<i>Und jetzt Enton: Kagutsuchi</i>
+<i>(Flammenkontrolle) …</i>
 
 605
 01:02:20,820 --> 01:02:22,739
@@ -2910,8 +2917,8 @@ Der Hokage, was …
 
 652
 01:09:58,076 --> 01:10:03,540
-<i>Bald meißeln sie vielleicht
-dein Gesicht dort drüben in den Fels, großer Bruder!</i>
+<i>Bald meißeln sie vielleicht dein Gesicht</i>
+<i>dort drüben in den Fels, großer Bruder!</i>
 
 653
 01:10:11,290 --> 01:10:12,374
@@ -3069,7 +3076,8 @@ Es tut innerlich so weh,
 
 689
 01:13:12,688 --> 01:13:16,567
-dass ich es einfach nicht so lassen kann, weißt du?
+dass ich es einfach nicht
+so lassen kann, weißt du?
 
 690
 01:13:18,919 --> 01:13:22,923
@@ -3111,8 +3119,8 @@ nur herumalbern wollte.</i>
 
 698
 01:13:56,473 --> 01:14:00,519
-<i>Aber je öfter ich sah, wie du Dummheiten machtest
-und immer wieder ausgeschimpft wurdest …</i>
+<i>Aber je öfter ich sah, wie du Dummheiten</i>
+<i>machtest und ausgeschimpft wurdest …</i>
 
 699
 01:14:01,128 --> 01:14:03,297
@@ -3509,11 +3517,13 @@ und hätten bis zum Morgen geschlafen.
 
 786
 01:21:36,741 --> 01:21:38,660
-Wir haben es schon wieder nicht geschafft zu sterben.
+Wir haben es schon wieder
+nicht geschafft zu sterben.
 
 787
 01:21:41,980 --> 01:21:45,275
-Verdammt! Ich kann mich immer noch nicht bewegen!
+Verdammt! Ich kann mich immer
+noch nicht bewegen!
 
 788
 01:21:45,734 --> 01:21:50,530
@@ -3552,7 +3562,8 @@ Du Idiot!
 
 796
 01:22:18,408 --> 01:22:21,578
-Bei diesem Kampf geht es nicht um Sieg oder Niederlage!
+Bei diesem Kampf geht es nicht
+um Sieg oder Niederlage!
 
 797
 01:22:21,894 --> 01:22:24,689
@@ -3629,8 +3640,8 @@ heißt das nicht, dass andere zustimmen.
 
 813
 01:23:24,040 --> 01:23:28,461
-Verdammt! Wenn du weiter jammerst und schmollst,
-hau ich dir noch mal eine rein!
+Verdammt! Wenn du weiter jammerst
+und schmollst, hau ich dir noch mal eine rein!
 
 814
 01:23:29,054 --> 01:23:32,362
@@ -3867,7 +3878,8 @@ Schaffe ich das?
 
 868
 01:30:57,092 --> 01:31:01,638
-Du kriegst das hin. Ich habe es ja auch geschafft.
+Du kriegst das hin.
+Ich habe es ja auch geschafft.
 
 869
 01:31:02,280 --> 01:31:03,482
@@ -4303,7 +4315,8 @@ He, übertreib es nicht.
 
 970
 01:37:55,911 --> 01:37:57,788
-Das habe ich alles Ihnen zu verdanken, Iruka-sensei.
+Das habe ich alles Ihnen zu verdanken,
+Iruka-sensei.
 
 971
 01:37:58,288 --> 01:37:59,039
@@ -4424,8 +4437,8 @@ der Sechste Hokage geworden bin
 
 998
 01:39:42,484 --> 01:39:45,829
-und dass Naruto,
-die Schlüsselfigur bei der Beendigung des Krieges,
+und dass Naruto, die Schlüsselfigur
+bei der Beendigung des Krieges,
 
 999
 01:39:45,854 --> 01:39:48,148
@@ -4458,7 +4471,8 @@ Meisterin Tsunade
 
 1006
 01:40:04,255 --> 01:40:06,076
-aus Meister Hashiramas Zellen herstellt, ist bald …
+aus Meister Hashiramas
+Zellen herstellt, ist bald …
 
 1007
 01:40:06,726 --> 01:40:09,601
@@ -4491,7 +4505,8 @@ Was, wenn ich sagen würde … ich komme mit?
 
 1013
 01:40:39,733 --> 01:40:41,610
-Das ist eine Reise, um für meine Sünden zu büßen.
+Das ist eine Reise,
+um für meine Sünden zu büßen.
 
 1014
 01:40:42,494 --> 01:40:45,497
@@ -4525,7 +4540,8 @@ Du hast das Ding aufgehoben?
 
 1021
 01:41:43,872 --> 01:41:46,917
-<i>Du hast deinen Arm geopfert, um mich aufzuhalten.</i>
+<i>Du hast deinen Arm geopfert,</i>
+<i>um mich aufzuhalten.</i>
 
 1022
 01:41:48,685 --> 01:41:51,313

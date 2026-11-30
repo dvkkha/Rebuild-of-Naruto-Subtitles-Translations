@@ -154,13 +154,13 @@ Das gehört auch zu den Aufgaben des Hokage.
 
 36
 00:03:57,195 --> 00:03:58,321
-- Genma!
-- Hier!
+– Genma!
+– Hier!
 
 37
 00:03:58,404 --> 00:03:59,822
-- Aoba!
-- Hier!
+– Aoba!
+– Hier!
 
 38
 00:04:00,995 --> 00:04:02,329
@@ -177,8 +177,8 @@ Wir müssen den Fünften Hokage vorstellen.
 
 41
 00:04:09,832 --> 00:04:10,959
-- Jawohl!
-- Jawohl!
+– Jawohl!
+– Jawohl!
 
 42
 00:04:11,459 --> 00:04:14,128
@@ -362,7 +362,8 @@ Hä?
 
 84
 00:05:56,269 --> 00:06:00,107
-Sie sind aufdringlich, mischen sich in alles ein,
+Sie sind aufdringlich,
+mischen sich in alles ein,
 
 85
 00:06:00,151 --> 00:06:04,030
@@ -543,7 +544,8 @@ Als Nächstes Mr. Augenbraue!
 
 126
 00:09:35,408 --> 00:09:37,910
-Bitte untersuchen Sie schnell meinen Schüler Lee!
+Bitte untersuchen Sie schnell
+meinen Schüler Lee!
 
 127
 00:09:41,256 --> 00:09:42,123
@@ -894,8 +896,8 @@ Und jetzt los!
 
 206
 00:15:44,360 --> 00:15:44,986
-- Jawohl!
-- Jawohl!
+– Jawohl!
+– Jawohl!
 
 207
 00:15:48,326 --> 00:15:49,786
@@ -1047,8 +1049,8 @@ ein, zwei Türen einreißen!
 
 241
 00:18:54,675 --> 00:18:56,135
-- Naruto!
-- Naruto!
+– Naruto!
+– Naruto!
 
 242
 00:18:58,512 --> 00:18:59,876
@@ -1358,17 +1360,17 @@ Ich habe mich gefreut, das zu hören.
 
 312
 00:25:57,180 --> 00:25:58,306
-- <i>Henge!</i>
-- <i>Henge!</i>
+– <i>Henge!</i>
+– <i>Henge!</i>
 
 313
 00:26:00,809 --> 00:26:02,143
-Denn an der Academy …
+Denn an der Akademie …
 
 314
 00:26:02,978 --> 00:26:07,857
-hat mir niemand, kein einziger Freund oder Lehrer,
-so etwas gesagt.
+hat mir niemand, kein einziger Freund
+oder Lehrer, so etwas gesagt.
 
 315
 00:26:15,740 --> 00:26:17,534
@@ -1439,7 +1441,8 @@ Weg des Ninja folgen muss.</i>
 
 329
 00:27:39,561 --> 00:27:42,010
-<i>Ich habe meine eigenen Träume, die ich beschützen muss,</i>
+<i>Ich habe meine eigenen Träume,</i>
+<i>die ich beschützen muss,</i>
 
 330
 00:27:42,281 --> 00:27:44,700
@@ -1544,7 +1547,8 @@ derselben Meinung …
 
 353
 00:29:32,535 --> 00:29:35,663
-In dem Fall steht es mir nicht zu, zu widersprechen.
+In dem Fall steht es mir nicht zu,
+zu widersprechen.
 
 354
 00:29:36,509 --> 00:29:37,468
@@ -1562,8 +1566,8 @@ Ab heute bist du Chunin!
 
 357
 00:29:47,394 --> 00:29:49,313
-- Wow …
-- Wow!
+– Wow …
+– Wow!
 
 358
 00:29:49,590 --> 00:29:53,803
@@ -1663,8 +1667,8 @@ weil du so bist!
 
 380
 00:31:05,219 --> 00:31:06,762
-- Du bist einfach nur fe-
-- Ino!
+– Du bist einfach nur fe-
+– Ino!
 
 381
 00:31:07,198 --> 00:31:08,533
@@ -1793,7 +1797,8 @@ nur weil du vor Sasuke stehst.
 
 410
 00:33:48,676 --> 00:33:49,927
-„Peinlich“ lasse ich mir von jedem sagen, nur nicht von dir …
+„Peinlich“ lasse ich mir von jedem sagen,
+nur nicht von dir …
 
 411
 00:33:50,031 --> 00:33:50,907
@@ -1863,7 +1868,8 @@ Gut. Schön geschält.
 
 427
 00:35:00,807 --> 00:35:02,975
-Ich schneide ihn klein, damit man ihn leicht essen kann, und …
+Ich schneide ihn klein,
+damit man ihn leicht essen kann, und …
 
 428
 00:35:04,227 --> 00:35:05,853
@@ -1895,8 +1901,8 @@ Kämpf gegen mich … Sofort!
 
 435
 00:35:27,917 --> 00:35:31,921
-Was?!
-Oma Tsunade hat dich doch gerade erst behandelt!
+Was?! Oma Tsunade hat dich doch
+gerade erst behandelt!
 
 436
 00:35:32,255 --> 00:35:33,422
@@ -1930,7 +1936,8 @@ Was?!
 
 443
 00:35:50,625 --> 00:35:52,752
-Du hast doch gesagt, du willst gegen mich kämpfen, oder?
+Du hast doch gesagt,
+du willst gegen mich kämpfen, oder?
 
 444
 00:35:53,106 --> 00:35:54,983
@@ -2224,7 +2231,8 @@ dass Naruto die Art Junge ist,
 
 511
 00:43:32,359 --> 00:43:36,655
-der dieses Jutsu gegen einen Kameraden einsetzt.
+der dieses Jutsu
+gegen einen Kameraden einsetzt.
 
 512
 00:43:37,531 --> 00:43:41,952
@@ -2243,7 +2251,7 @@ billige Provokationen hereingefallen.
 515
 00:43:52,296 --> 00:43:55,466
 Er jagt ihm schon seit
-der Academy hinterher.
+der Akademie hinterher.
 
 516
 00:43:56,508 --> 00:43:59,803
@@ -2438,7 +2446,8 @@ Was wäre, wenn …
 
 560
 00:47:23,077 --> 00:47:26,330
-ich den Menschen töten würde, den du am meisten liebst …
+ich den Menschen töten würde,
+den du am meisten liebst …
 
 561
 00:47:26,650 --> 00:47:29,569
@@ -2565,8 +2574,8 @@ Halt’s Maul, du Fettsack.
 
 588
 00:50:42,429 --> 00:50:43,513
-- <i>Noch eine, bitte!</i>
-- <i>Noch eine, bitte!</i>
+– <i>Noch eine, bitte!</i>
+– <i>Noch eine, bitte!</i>
 
 589
 00:50:52,897 --> 00:50:53,773
@@ -3190,8 +3199,8 @@ ist hier.
 
 731
 01:03:02,209 --> 01:03:05,546
-Sasuke Uchiha hat sich gestern spät in der Nacht
-offenbar aus dem Dorf geschlichen.
+Sasuke Uchiha hat sich gestern spät
+in der Nacht offenbar aus dem Dorf geschlichen.
 
 732
 01:03:07,173 --> 01:03:08,411
@@ -3314,8 +3323,8 @@ Innerhalb der nächsten 30 Minuten
 
 758
 01:04:40,996 --> 01:04:45,333
-stellst du die besten verfügbaren Genin zusammen
-und verlässt das Dorf!
+stellst du die besten verfügbaren
+Genin zusammen und verlässt das Dorf!
 
 759
 01:04:50,998 --> 01:04:54,960
@@ -3455,8 +3464,8 @@ Shikamaru, gibt es noch jemanden?
 
 791
 01:07:00,564 --> 01:07:03,942
-Ich würde mir gern Zeit lassen, um weitere zu suchen,
-aber wir stehen unter Zeitdruck.
+Ich würde mir gern Zeit lassen, um weitere
+zu suchen, aber wir stehen unter Zeitdruck.
 
 792
 01:07:04,781 --> 01:07:08,327
@@ -3521,7 +3530,7 @@ als Boss auf, Naruto?
 
 806
 01:07:57,796 --> 01:08:01,383
-Auch wenn es mir auch nicht passt,
+Auch wenn es mir ebenso wenig passt,
 mich von einem unmotivierten Kerl
 
 807
@@ -3546,8 +3555,8 @@ dass er fähig ist, ein Anführer zu sein.
 
 812
 01:08:17,483 --> 01:08:21,487
-Wenn das so ist,
-dann denk dir eine Strategie und einen Plan aus.
+Wenn das so ist, dann denk
+dir eine Strategie und einen Plan aus.
 
 813
 01:08:21,920 --> 01:08:23,630
@@ -3711,7 +3720,8 @@ einen Überraschungsangriff starten,
 
 846
 01:10:09,178 --> 01:10:10,929
-und dich hebe ich mir für den letzten Schlag auf.
+und dich hebe ich mir für
+den letzten Schlag auf.
 
 847
 01:10:11,086 --> 01:10:12,921
@@ -3839,7 +3849,8 @@ euer Leben verantwortlich.
 
 873
 01:11:55,242 --> 01:12:00,455
-Wow … Du benimmst dich ja richtig wie ein Chunin!
+Wow … Du benimmst dich ja
+richtig wie ein Chunin!
 
 874
 01:12:02,249 --> 01:12:05,377

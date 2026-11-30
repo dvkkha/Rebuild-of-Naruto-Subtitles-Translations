@@ -197,7 +197,7 @@ Ich verstehe.
 47
 00:03:42,055 --> 00:03:44,891
 Bitte eil zu
-Lady Tsunade!
+Meisterin Tsunade!
 
 48
 00:03:46,142 --> 00:03:48,895
@@ -386,7 +386,8 @@ bevor er verschwindet!
 
 91
 00:06:53,538 --> 00:06:56,457
-<i>Katon: Ryūen Hōka no Jutsu (Drachenflammen-Gesang)!</i>
+<i>Katon: Ryūen Hōka no Jutsu</i>
+<i>(Drachenflammen-Gesang)!</i>
 
 92
 00:06:57,333 --> 00:06:58,709
@@ -398,7 +399,7 @@ Nein … Das schafft es nicht rechtzeitig!
 
 94
 00:07:05,201 --> 00:07:06,452
-Lady Hokage!
+Meisterin Hokage!
 
 95
 00:07:06,968 --> 00:07:08,177
@@ -460,7 +461,8 @@ Reika no Jutsu hergeflogen.</i>
 
 109
 00:08:05,902 --> 00:08:08,112
-<i>Du hast dich überhaupt nicht verändert … Tsunade.</i>
+<i>Du hast dich überhaupt</i>
+<i>nicht verändert … Tsunade.</i>
 
 110
 00:08:09,113 --> 00:08:10,114
@@ -617,8 +619,8 @@ größte Problem von allen.
 
 146
 00:10:16,907 --> 00:10:22,663
-Einen unsterblichen Körper mit unendlichem Chakra …
-der sich ohne Kontrolle bewegen kann.
+Einen unsterblichen Körper mit unendlichem
+Chakra … der sich ohne Kontrolle bewegen kann.
 
 147
 00:10:23,748 --> 00:10:24,749
@@ -630,7 +632,8 @@ Sag dem Anwender des Jutsu …
 
 149
 00:10:29,627 --> 00:10:32,713
-Setz niemals leichtfertig ein verbotenes Jutsu ein.
+Setz niemals leichtfertig
+ein verbotenes Jutsu ein.
 
 150
 00:10:33,382 --> 00:10:35,372
@@ -753,7 +756,8 @@ Gut gemacht, Naruto!
 
 178
 00:13:53,207 --> 00:13:55,334
-Ich habe ihm gesagt, er soll seinen Gegner nicht reizen.
+Ich habe ihm gesagt, er soll
+seinen Gegner nicht reizen.
 
 179
 00:13:57,628 --> 00:14:00,798
@@ -869,7 +873,8 @@ Wir reimen ständig, ganz bestimmt,
 
 204
 00:15:54,493 --> 00:15:55,786
-aber vielleicht haben wir’s richtig vergeigt, wie’s stimmt …
+aber vielleicht haben wir’s
+richtig vergeigt, wie’s stimmt …
 
 205
 00:15:55,936 --> 00:15:56,937
@@ -882,8 +887,8 @@ wurde genommen, nur ein bisschen, ganz klein
 
 207
 00:16:02,920 --> 00:16:05,756
-Man sieht es mir nicht an,
-doch ich geb zu, ich bin etwas aufgeregt, oh nein
+Man sieht es mir nicht an, doch ich geb zu,
+ich bin etwas aufgeregt, oh nein
 
 208
 00:16:05,798 --> 00:16:08,050
@@ -927,7 +932,8 @@ Hör du von hier drinnen zu.</i>
 
 217
 00:16:35,310 --> 00:16:37,771
-Du weißt etwas über den Zehnschwänzigen, Kurama?
+Du weißt etwas über den
+Zehnschwänzigen, Kurama?
 
 218
 00:16:38,263 --> 00:16:40,515
@@ -966,8 +972,8 @@ Biju ausreicht …</i>
 
 226
 00:16:59,341 --> 00:17:03,424
-<i>dann hat diese Statue schon ein Stück vom
-Chakra des Achtschwänzigen und von meinem in sich.</i>
+<i>dann hat diese Statue schon ein Stück vom</i>
+<i>Chakra des Achtschwänzigen und meinem in sich.</i>
 
 227
 00:17:04,606 --> 00:17:05,691
@@ -975,8 +981,8 @@ Auch vom Neunschwänzigen?!
 
 228
 00:17:06,424 --> 00:17:10,795
-<i>Die Flasche und die Kürbisflasche, die der Kerl
-gerade beschworen und der Statue verfüttert hat,</i>
+<i>Die Flasche und die Kürbisflasche, die der Kerl</i>
+<i>eben beschworen und der Statue verfüttert hat,</i>
 
 229
 00:17:10,820 --> 00:17:13,615
@@ -1039,8 +1045,8 @@ vollständig wiederbelebt ist.
 
 241
 00:18:00,287 --> 00:18:03,207
-<i>Der alte Mann der Sechs Pfade sagte immer,
-dass die vollständige Wiederbelebung des Zehnschwänzigen</i>
+<i>Der alte Mann der Sechs Pfade sagte immer,</i>
+<i>dass die volle Erweckung des Zehnschwänzigen</i>
 
 242
 00:18:03,248 --> 00:18:07,002
@@ -1127,8 +1133,8 @@ Das Mugen Tsukuyomi!
 
 260
 00:19:22,870 --> 00:19:27,082
-Ich werde jeden Menschen auf
-diesem Planeten unter ein einziges Genjutsu stellen …
+Ich werde jeden Menschen auf diesem Planeten
+unter ein einziges Genjutsu stellen …
 
 261
 00:19:27,124 --> 00:19:29,710
@@ -1180,7 +1186,8 @@ der für alle Ewigkeit andauert!
 
 271
 00:20:42,602 --> 00:20:49,108
-Ich hatte Papa, Mama und den notgeilen Eremiten.
+Ich hatte Papa,
+Mama und den notgeilen Eremiten.
 
 272
 00:20:56,880 --> 00:21:00,175
@@ -1614,7 +1621,8 @@ dass es zwecklos ist?
 
 371
 00:29:39,194 --> 00:29:41,070
-Es ist genau wie Sie gesagt haben, Kakashi-sensei!
+Es ist genau wie Sie gesagt haben,
+Kakashi-sensei!
 
 372
 00:29:41,112 --> 00:29:42,405
@@ -1636,8 +1644,8 @@ zwei verschiedene Jutsu:
 
 376
 00:29:48,286 --> 00:29:51,390
-Eines, mit dem er durch Dinge hindurchgeht,
-und eines, mit dem er Ziele aufsaugt oder ausstößt.
+Eines, mit dem er durch Dinge hindurchgeht, und
+eines, mit dem er Ziele aufsaugt oder ausstößt.
 
 377
 00:29:51,415 --> 00:29:52,271
@@ -1786,8 +1794,8 @@ Und dann fast gleichzeitig,
 
 408
 00:31:38,329 --> 00:31:41,582
-erinnerst du dich, dass ich das Kunai mit
-dem Kamui in den Raum-Zeit-Bereich geschleudert habe?
+erinnerst du dich, dass ich das Kunai
+mit Kamui in den Raum-Zeit-Bereich warf?
 
 409
 00:31:46,613 --> 00:31:49,946
@@ -2068,7 +2076,8 @@ Vergiss Kurama nicht!
 
 470
 00:36:28,005 --> 00:36:29,923
-Da sind auch noch Kraken-Opa und der Achtschwänzige …
+Da sind auch noch Kraken-Opa
+und der Achtschwänzige …
 
 471
 00:36:30,271 --> 00:36:31,856
@@ -2109,8 +2118,8 @@ Genau davon rede ich!
 
 480
 00:36:56,047 --> 00:37:00,051
-Ich fürchte keine geliehene Kraft, die
-du nicht einmal schnell hintereinander einsetzen kannst.
+Ich fürchte keine geliehene Kraft, die du nicht
+einmal schnell hintereinander einsetzen kannst.
 
 481
 00:37:01,088 --> 00:37:03,632
@@ -2366,7 +2375,7 @@ Wirklichkeit jetzt noch zu kritisieren?
 539
 00:40:53,641 --> 00:40:57,145
 Mich interessieren die Angelegenheiten einer
-Welt nicht, die bald aufhören wird zu existieren.
+Welt nicht, die bald nicht mehr existiert.
 
 540
 00:40:59,702 --> 00:41:00,703
@@ -2494,7 +2503,7 @@ Ich bin nicht sicher, aber ich vermute …
 
 569
 00:43:13,007 --> 00:43:14,174
-Lady Tsunade!
+Meisterin Tsunade!
 
 570
 00:43:15,718 --> 00:43:18,721
@@ -2502,7 +2511,8 @@ Katsuyu … Tu etwas für mich …
 
 571
 00:43:19,228 --> 00:43:21,230
-Ja! Ich füge deinen Körper sofort wieder zusammen …
+Ja! Ich füge deinen Körper
+sofort wieder zusammen …
 
 572
 00:43:21,255 --> 00:43:22,256
@@ -2733,7 +2743,8 @@ Ich will noch nicht sterben! Hilfe!
 
 625
 00:47:03,893 --> 00:47:05,522
-Ich habe gerade so etwas wie eine Sense gesehen!
+Ich habe gerade so etwas
+wie eine Sense gesehen!
 
 626
 00:47:05,547 --> 00:47:07,424
@@ -2806,7 +2817,8 @@ zerquetscht.
 
 641
 00:47:59,543 --> 00:48:02,546
-Ich habe dich so gut wie möglich zusammengeflickt.
+Ich habe dich so gut
+wie möglich zusammengeflickt.
 
 642
 00:48:02,754 --> 00:48:04,631
@@ -2848,7 +2860,8 @@ Das wäre gut.
 
 651
 00:48:30,198 --> 00:48:32,784
-Tut mir leid, aber ich kann nicht ewig hierbleiben!
+Tut mir leid,
+aber ich kann nicht ewig hierbleiben!
 
 652
 00:48:33,660 --> 00:48:35,495
@@ -2896,8 +2909,8 @@ Endlich … Endlich habe ich dieses Auge!
 
 662
 00:49:01,685 --> 00:49:05,859
-Ich bin sicher, dass meine Angriffskombinationen
-jetzt besser werden!
+Ich bin sicher, dass meine
+Angriffskombinationen jetzt besser werden!
 
 663
 00:49:07,110 --> 00:49:08,779
@@ -3111,7 +3124,8 @@ Chakra
 
 711
 00:52:04,454 --> 00:52:07,249
-aus dieser Gedō-Statue hinter mir abzapfen würde.
+aus dieser Gedō-Statue
+hinter mir abzapfen würde.
 
 712
 00:52:15,135 --> 00:52:16,469
@@ -3156,7 +3170,8 @@ für den Rest unseres Lebens.
 
 721
 00:52:52,335 --> 00:52:54,337
-Ich habe mir große Mühe gegeben, dich zu retten.
+Ich habe mir große Mühe
+gegeben, dich zu retten.
 
 722
 00:52:54,556 --> 00:52:56,266
@@ -3533,7 +3548,8 @@ Ich hasse dich!
 
 805
 00:58:04,564 --> 00:58:07,358
-Jedenfalls, wo sind die anderen weißen Kerle hin?
+Jedenfalls,
+wo sind die anderen weißen Kerle hin?
 
 806
 00:58:07,734 --> 00:58:10,737
@@ -3618,8 +3634,8 @@ Ja …
 
 824
 00:59:03,795 --> 00:59:07,341
-Stell es dir einfach so vor, als würden wir alle
-in diese riesige Traumwelt gehen,
+Stell es dir einfach so vor, als würden
+wir alle in diese riesige Traumwelt gehen,
 
 825
 00:59:07,418 --> 00:59:10,421
@@ -3659,7 +3675,8 @@ Vieles muss noch vorbereitet werden.
 
 833
 00:59:35,530 --> 00:59:38,449
-Ach wirklich? Na ja, mich interessiert das nicht.
+Ach wirklich? Na ja,
+mich interessiert das nicht.
 
 834
 00:59:39,147 --> 00:59:40,398
@@ -3679,7 +3696,8 @@ Was?
 
 838
 00:59:52,260 --> 00:59:55,179
-Ich muss diesen Körper wieder zum Laufen bringen …
+Ich muss diesen Körper
+wieder zum Laufen bringen …
 
 839
 01:01:20,468 --> 01:01:22,970
@@ -3691,7 +3709,8 @@ Was?!
 
 841
 01:02:53,857 --> 01:02:56,192
-<i>Spiel nicht den Harten und versteck deine Wunden nicht!</i>
+<i>Spiel nicht den Harten</i>
+<i>und versteck deine Wunden nicht!</i>
 
 842
 01:02:57,365 --> 01:02:59,158
@@ -3868,7 +3887,7 @@ sieht es ziemlich übel aus.
 
 882
 01:06:32,560 --> 01:06:37,231
-Sie reden von irgendwelchen Versuchsobjekten aus dem
+Sie reden von Versuchsobjekten aus dem
 Nebeldorf, aber ich verstehe es nicht richtig.
 
 883
@@ -3943,8 +3962,8 @@ als meine.
 
 899
 01:07:28,210 --> 01:07:31,439
-Außerdem ist es gerade so, als würde mein großer
-Körper deinen verwundeten kleinen Körper
+Außerdem ist es gerade so, als würde mein
+großer Körper deinen verwundeten kleinen Körper
 
 900
 01:07:31,464 --> 01:07:35,843
@@ -4006,7 +4025,8 @@ Ich dachte, es wäre Regen, aber es ist …
 
 913
 01:08:32,971 --> 01:08:35,473
-Ich habe gerade Nachricht von einem meiner Leute bekommen.
+Ich habe gerade Nachricht
+von einem meiner Leute bekommen.
 
 914
 01:08:35,498 --> 01:08:36,666
@@ -4137,8 +4157,8 @@ Dieser Kerl geht direkt durch einen hindurch!
 
 945
 01:12:08,490 --> 01:12:10,326
-<i>kann er das
-Mokuton: Sashiki no Jutsu (Holzpfähle) einsetzen …</i>
+<i>kann er das Mokuton: Sashiki no Jutsu</i>
+<i>(Holzpfähle) einsetzen …</i>
 
 946
 01:12:10,351 --> 01:12:14,063
@@ -4600,8 +4620,8 @@ Das brauche ich nicht.
 
 1047
 01:20:38,792 --> 01:20:41,628
-<i>Ich bringe dir das verbotene Jutsu der Uchiha bei,
-das Jutsu der Sechs Pfade.</i>
+<i>Ich bringe dir das verbotene Jutsu</i>
+<i>der Uchiha bei, das Jutsu der Sechs Pfade.</i>
 
 1048
 01:20:42,504 --> 01:20:46,174
@@ -4632,8 +4652,8 @@ als deine Soldaten benutzen.
 
 1054
 01:21:10,532 --> 01:21:14,619
-Dieser schwarze Stab wurde als
-körperliche Verkörperung meines Willens erschaffen.
+Dieser schwarze Stab wurde als körperliche
+Verkörperung meines Willens erschaffen.
 
 1055
 01:21:15,370 --> 01:21:18,540
@@ -4646,7 +4666,8 @@ Nun geh …
 
 1057
 01:21:34,472 --> 01:21:38,435
-Bis zu dem Zeitpunkt, an dem ich wiederbelebt werde …
+Bis zu dem Zeitpunkt,
+an dem ich wiederbelebt werde …
 
 1058
 01:21:39,895 --> 01:21:41,062
@@ -4742,8 +4763,8 @@ die Liebe zu beschützen.
 
 1078
 01:22:52,592 --> 01:22:56,596
-Das sind alles Verknüpfungen, Ursache-Wirkungs-
-Beziehungen, die man nicht voneinander trennen kann.
+Das sind alles Verknüpfungen, Ursache
+und Wirkung, die man nicht trennen kann.
 
 1079
 01:22:57,222 --> 01:22:58,807
@@ -4760,8 +4781,8 @@ so eine Welt kann man auch erschaffen.
 
 1082
 01:23:08,817 --> 01:23:12,779
-Wenn ihr uns erlaubt, mit euch zusammenzuarbeiten,
-könnt ihr lernen, wie.
+Wenn ihr uns erlaubt, mit euch
+zusammenzuarbeiten, könnt ihr lernen, wie.
 
 1083
 01:23:14,072 --> 01:23:17,575
@@ -4835,7 +4856,8 @@ Diesen Typen können wir nicht trauen!
 
 1099
 01:24:06,291 --> 01:24:08,334
-Wag es ja nicht, dich uns noch einmal zu nähern!
+Wag es ja nicht,
+dich uns noch einmal zu nähern!
 
 1100
 01:24:14,174 --> 01:24:17,260
@@ -4882,8 +4904,8 @@ sind nur Ideale.
 
 1110
 01:24:54,130 --> 01:24:59,260
-Er versucht, den Schmerz anderer zu verstehen … aber
-sie versuchen nicht einmal, unseren Schmerz zu kennen.
+Er versucht, den Schmerz anderer zu verstehen …
+aber sie wollen unseren nicht mal kennen.
 
 1111
 01:25:00,125 --> 01:25:04,379
@@ -5005,8 +5027,8 @@ Was ist überhaupt los?
 
 1138
 01:26:33,771 --> 01:26:37,483
-Wir haben gerade Nachricht von einem
-Mitglied der Grenztruppe des Blätterdorfs bekommen.
+Wir haben gerade Nachricht von einem Mitglied
+der Grenztruppe des Blätterdorfs bekommen.
 
 1139
 01:26:37,820 --> 01:26:41,157
@@ -5072,7 +5094,8 @@ Ich arbeite nicht für Hanzo.
 
 1153
 01:27:24,072 --> 01:27:28,284
-Aber ich kann nicht zulassen, dass ihr euch jetzt einmischt.
+Aber ich kann nicht zulassen,
+dass ihr euch jetzt einmischt.
 
 1154
 01:27:29,097 --> 01:27:32,976
@@ -5166,7 +5189,8 @@ Das Suirō no Jutsu (Wassergefängnis)?
 
 1175
 01:29:08,593 --> 01:29:11,179
-Mit so einem Jutsu kannst du mich nicht besiegen!
+Mit so einem Jutsu kannst
+du mich nicht besiegen!
 
 1176
 01:29:12,970 --> 01:29:14,972
@@ -5218,12 +5242,13 @@ Aua …
 
 1187
 01:30:01,008 --> 01:30:04,941
-Die Oberfläche ist ausgehärtet …
-und ich habe die Schicht abgestreift, aber es brennt!
+Die Oberfläche ist ausgehärtet … und ich habe
+die Schicht abgestreift, aber es brennt!
 
 1188
 01:30:09,445 --> 01:30:13,324
-Tut mir leid, aber das ist das Ende für euch alle.
+Tut mir leid, aber das ist
+das Ende für euch alle.
 
 1189
 01:30:26,754 --> 01:30:28,631
@@ -5296,7 +5321,8 @@ ganz bestimmt.
 
 1206
 01:32:51,566 --> 01:32:54,485
-Tut mir leid, dass ich nicht vorbeigekommen bin.
+Tut mir leid,
+dass ich nicht vorbeigekommen bin.
 
 1207
 01:32:55,861 --> 01:32:57,905
@@ -5378,8 +5404,8 @@ halte ich mich bei dir nicht zurück!
 
 1225
 01:34:54,288 --> 01:34:57,945
-Das ist Hashiramas Holzdrache, mit dem er
-vor langer Zeit den Neunschwänzigen gefesselt hat.
+Das ist Hashiramas Holzdrache, mit dem er vor
+langer Zeit den Neunschwänzigen gefesselt hat.
 
 1226
 01:35:03,191 --> 01:35:05,714
@@ -5850,7 +5876,8 @@ Was ist hier los?
 
 1334
 01:44:54,032 --> 01:44:55,951
-<i>Das hat Kakashi von der anderen Seite aus getan.</i>
+<i>Das hat Kakashi von der anderen</i>
+<i>Seite aus getan.</i>
 
 1335
 01:44:56,415 --> 01:44:58,250
@@ -5859,7 +5886,8 @@ dir und mir ist …</i>
 
 1336
 01:44:58,829 --> 01:45:01,915
-<i>Ich kann Chakra nach Belieben geben oder nehmen.</i>
+<i>Ich kann Chakra nach Belieben</i>
+<i>geben oder nehmen.</i>
 
 1337
 01:45:02,421 --> 01:45:05,465

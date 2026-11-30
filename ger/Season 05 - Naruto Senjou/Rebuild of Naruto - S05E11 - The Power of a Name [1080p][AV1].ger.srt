@@ -45,7 +45,7 @@ scheint die Oberhand zu haben!</i>
 
 11
 00:00:29,696 --> 00:00:32,490
-<i>Fūton: Rasen Shuriken!</i>
+<i>Fūton: Rasenshuriken!</i>
 
 12
 00:00:32,782 --> 00:00:34,701
@@ -108,8 +108,8 @@ im Nachteil zu sein.</i>
 
 25
 00:01:26,711 --> 00:01:31,382
-<i>Trotzdem bin ich froh, dass der Klon versiegelt wurde,
-bevor er zu viel sagen konnte.</i>
+<i>Trotzdem bin ich froh, dass der Klon versiegelt</i>
+<i>wurde, bevor er zu viel sagen konnte.</i>
 
 26
 00:01:32,084 --> 00:01:33,885
@@ -353,7 +353,8 @@ Er ist Madara Uchiha!
 
 82
 00:05:51,142 --> 00:05:54,312
-Der, gegen den ich in meiner Jugend gekämpft habe.
+Der, gegen den ich in meiner
+Jugend gekämpft habe.
 
 83
 00:05:55,646 --> 00:05:58,524
@@ -552,11 +553,13 @@ Unterschätz mich nicht!
 
 127
 00:10:35,468 --> 00:10:36,703
-<i>Gōka Messhitsu (Majestätische Vernichtungsflamme)!</i>
+<i>Gōka Messhitsu</i>
+<i>(Majestätische Vernichtungsflamme)!</i>
 
 128
 00:10:42,350 --> 00:10:43,768
-Sein Jutsu erstreckt sich über ein großes Gebiet!
+Sein Jutsu erstreckt
+sich über ein großes Gebiet!
 
 129
 00:10:44,568 --> 00:10:46,904
@@ -651,7 +654,7 @@ Naruto!
 
 150
 00:13:59,880 --> 00:14:01,309
-<i>Rasen Shuriken!</i>
+<i>Rasenshuriken!</i>
 
 151
 00:14:08,981 --> 00:14:10,085
@@ -956,7 +959,8 @@ Was ist passiert?!
 
 221
 00:19:19,366 --> 00:19:21,118
-Das kommt von unserer Nachrichtenübermittlungseinheit.
+Das kommt von unserer
+Nachrichtenübermittlungseinheit.
 
 222
 00:19:21,618 --> 00:19:24,037
@@ -997,7 +1001,7 @@ etwas Ähnliches!
 
 230
 00:19:42,389 --> 00:19:44,725
-Lady Tsunade! So …!
+Meisterin Tsunade! So …!
 
 231
 00:19:45,726 --> 00:19:46,750
@@ -1025,7 +1029,8 @@ Um die anderen tut es mir leid.
 
 237
 00:20:55,671 --> 00:20:59,258
-Aber ob Doppelgänger oder nicht, du wirst hier gebraucht.
+Aber ob Doppelgänger oder nicht,
+du wirst hier gebraucht.
 
 238
 00:21:00,050 --> 00:21:01,385
@@ -1197,8 +1202,8 @@ Siehst du … Er ist da drüben.
 
 278
 00:23:21,857 --> 00:23:26,445
-Dieser Junge ist der Jinchuriki des Neunschwänzigen …
-Er heißt Naruto Uzumaki.
+Dieser Junge ist der Jinchuriki
+des Neunschwänzigen … Er heißt Naruto Uzumaki.
 
 279
 00:23:26,780 --> 00:23:28,073
@@ -1210,7 +1215,8 @@ Aus Mitos Clan, was?
 
 281
 00:23:31,617 --> 00:23:34,329
-Er ist der Bengel, der mich vorhin angegriffen hat.
+Er ist der Bengel,
+der mich vorhin angegriffen hat.
 
 282
 00:23:34,866 --> 00:23:37,040
@@ -1300,7 +1306,8 @@ Naruto!
 
 302
 00:25:15,388 --> 00:25:18,642
-<i>Ōdama Rasen Tairengan (Riesen-Rasengan-Reihensalve)!</i>
+<i>Ōdama Rasen Tairengan</i>
+<i>(Riesen-Rasengan-Reihensalve)!</i>
 
 303
 00:25:26,733 --> 00:25:29,941
@@ -1348,7 +1355,8 @@ Und ich habe einen würdigen Gegner!
 
 313
 00:26:10,043 --> 00:26:12,415
-Ich würde gern noch ein paar Jutsu ausprobieren …
+Ich würde gern noch ein paar
+Jutsu ausprobieren …
 
 314
 00:26:13,501 --> 00:26:16,212
@@ -1498,7 +1506,8 @@ Mugen Tsukuyomi schlummern!
 
 346
 00:28:18,440 --> 00:28:21,901
-Vor langer Zeit hast du mich dazu gebracht, mich selbst aufzugeben.
+Vor langer Zeit hast du mich dazu
+gebracht, mich selbst aufzugeben.
 
 347
 00:28:22,686 --> 00:28:23,687
@@ -1550,7 +1559,7 @@ Verdammt!
 
 358
 00:29:04,016 --> 00:29:05,017
-Lady Tsunade!
+Meisterin Tsunade!
 
 359
 00:29:05,421 --> 00:29:06,589
@@ -1590,8 +1599,8 @@ Ich weiß es aber!
 
 367
 00:29:24,095 --> 00:29:27,515
-Die Übertragungsgeschwindigkeit ist so hoch, dass der Körper
-nicht mithalten kann und zerrissen wird.
+Die Übertragung ist so schnell, dass der
+Körper nicht mithält und zerrissen wird.
 
 368
 00:29:27,557 --> 00:29:29,142
@@ -1618,7 +1627,7 @@ da er das Blut des Dritten hat …
 
 373
 00:29:44,648 --> 00:29:46,455
-Aber Lady Hokage,
+Aber Meisterin Hokage,
 für Sie ist es unmöglich!
 
 374
@@ -1679,7 +1688,7 @@ Meister Raikage!
 
 387
 00:30:26,491 --> 00:30:28,785
-Bitte sagen Sie Lady Hokage,
+Bitte sagen Sie Meisterin Hokage,
 sie soll es sich überlegen …
 
 388
@@ -1846,7 +1855,7 @@ Bitte machen Sie sich bereit!
 
 425
 00:32:32,881 --> 00:32:35,217
-Lady Tsunade trägt
+Meisterin Tsunade trägt
 die Jutsu-Formel bei sich.
 
 426
@@ -1869,7 +1878,8 @@ Hierfür komme ich nicht zu spät.
 
 430
 00:32:53,972 --> 00:32:56,477
-Ich habe unsere Koordinaten an das Hauptquartier übermittelt!
+Ich habe unsere Koordinaten
+an das Hauptquartier übermittelt!
 
 431
 00:32:57,058 --> 00:32:58,851
@@ -1877,7 +1887,8 @@ Ich habe unsere Koordinaten an das Hauptquartier übermittelt!
 
 432
 00:32:58,978 --> 00:33:01,106
-<i>Ninpō: Sōzō Saisei (Schöpfung und Wiedergeburt)!</i>
+<i>Ninpō: Sōzō Saisei</i>
+<i>(Schöpfung und Wiedergeburt)!</i>
 
 433
 00:33:04,732 --> 00:33:05,775
@@ -2075,7 +2086,7 @@ bei meiner Geschwindigkeit.
 
 478
 00:36:13,546 --> 00:36:17,550
-Mehr Geschwindigkeit … Ich muss meine Kraft steigern,
+Mehr Tempo … Ich muss meine Kraft steigern,
 um seine Verteidigung zu zerschmettern!
 
 479
@@ -2263,7 +2274,8 @@ Wir beschützen dich auf diesem Schlachtfeld!
 
 521
 00:39:01,267 --> 00:39:05,009
-Also beschütze du uns, indem du dort drüben kämpfst!
+Also beschütze du uns,
+indem du dort drüben kämpfst!
 
 522
 00:39:06,635 --> 00:39:10,598
@@ -2500,8 +2512,8 @@ Tut mir leid, Kraken-Opa!
 
 575
 00:45:03,957 --> 00:45:06,835
-Meine Sonnenbrille ist die beste, ja!
-Dieses Licht stellt meine Augen auf keine Probe, klar!
+Meine Sonnenbrille ist die beste, ja! Dieses
+Licht stellt meine Augen auf keine Probe, klar!
 
 576
 00:45:06,978 --> 00:45:09,367
@@ -2821,8 +2833,8 @@ Das funktioniert nicht, Kraken-Opa!
 
 648
 00:50:04,677 --> 00:50:07,263
-Das ist genau wie damals,
-als ich gegen die Sechs Pfade des Pain gekämpft habe.
+Das ist genau wie damals, als ich gegen
+die Sechs Pfade des Pain gekämpft habe.
 
 649
 00:50:07,778 --> 00:50:09,091
@@ -2887,7 +2899,8 @@ Was für eine Überraschung</i>
 
 663
 00:50:50,015 --> 00:50:51,808
-<i>Jetzt ist er nur noch die Hälfte wert, welche Verschwendung</i>
+<i>Jetzt ist er nur noch die Hälfte wert,</i>
+<i>welche Verschwendung</i>
 
 664
 00:50:58,067 --> 00:50:59,276
@@ -3118,7 +3131,7 @@ Denn jetzt geht der echte Kampf los, okay!
 
 715
 00:54:26,080 --> 00:54:28,124
-<i>Bijū Hachimaki (Achtschwanz-Wirbelsturm)!</i>
+<i>Biju Hachimaki (Achtschwanz-Wirbelsturm)!</i>
 
 716
 00:54:41,510 --> 00:54:42,928
@@ -3385,7 +3398,8 @@ Das ist nicht gut!
 
 776
 00:58:13,263 --> 00:58:16,433
-<i>Konoha … Gōriki Senpū (Konoha-Kraftwirbelsturm)!</i>
+<i>Konoha … Gōriki Senpū</i>
+<i>(Konoha-Kraftwirbelsturm)!</i>
 
 777
 00:58:33,761 --> 00:58:35,677
@@ -3614,7 +3628,8 @@ Hä?
 
 828
 01:01:42,419 --> 01:01:44,754
-Der Neunschwänzige kann mit dem Achtschwänzigen reden?
+Der Neunschwänzige kann
+mit dem Achtschwänzigen reden?
 
 829
 01:01:45,516 --> 01:01:47,648
@@ -3727,7 +3742,8 @@ Und für mich sehen sie alle gleich aus …
 
 853
 01:02:49,247 --> 01:02:50,829
-<i>Sechstes Tor, Keimon – Tor der Sicht, öffne dich!</i>
+<i>Sechstes Tor,</i>
+<i>Keimon – Tor der Sicht, öffne dich!</i>
 
 854
 01:02:57,339 --> 01:02:59,257
@@ -3744,7 +3760,8 @@ womit wir es vorher zu tun hatten …
 
 857
 01:03:03,470 --> 01:03:05,722
-Jetzt mach ich auch ernst, ganz ohne Rumgehampel, ehrlich!
+Jetzt mach ich auch ernst,
+ganz ohne Rumgehampel, ehrlich!
 
 858
 01:03:12,854 --> 01:03:13,980
@@ -3846,8 +3863,8 @@ Verdammt!
 
 881
 01:04:33,880 --> 01:04:36,291
-Ich muss das Chakra des Neunschwänzigen benutzen,
-um Kage Bunshin als Ablenkung zu machen …
+Ich muss das Chakra des Neunschwänzigen
+für Kage Bunshin als Ablenkung nutzen …
 
 882
 01:04:36,316 --> 01:04:38,569
@@ -4283,7 +4300,8 @@ T-Tut mir leid.
 
 981
 01:11:10,539 --> 01:11:14,293
-<i>Du bist … ziemlich aufrichtig für einen Menschen.</i>
+<i>Du bist … ziemlich aufrichtig</i>
+<i>für einen Menschen.</i>
 
 982
 01:11:14,746 --> 01:11:15,812
@@ -4322,8 +4340,8 @@ Kurama?
 
 990
 01:11:38,473 --> 01:11:42,711
-<i>Wie kannst du der Jinchuriki des Neunschwänzigen sein
-und nicht einmal seinen wahren Namen kennen?!</i>
+<i>Wie kannst du sein Jinchuriki sein</i>
+<i>und nicht mal seinen wahren Namen kennen?!</i>
 
 991
 01:11:43,542 --> 01:11:45,252
@@ -4666,7 +4684,8 @@ das hätte keiner gedacht
 
 1069
 01:17:39,136 --> 01:17:41,305
-Klug, dass er ihn kotzen lässt, hat er gut gemacht
+Klug, dass er ihn kotzen lässt,
+hat er gut gemacht
 
 1070
 01:17:42,306 --> 01:17:44,683
@@ -5039,8 +5058,8 @@ Was?!
 
 1153
 01:24:39,608 --> 01:24:43,779
-Die Statue hat den Vierschwänzigen wieder absorbiert!
-Er steht wohl immer noch unter seiner Kontrolle!
+Die Statue hat den Vierschwänzigen wieder
+absorbiert! Er steht wohl noch unter Kontrolle!
 
 1154
 01:25:00,650 --> 01:25:01,984
@@ -5085,11 +5104,13 @@ hätte ich nichts dagegen, Naruto.</i>
 
 1163
 01:25:41,827 --> 01:25:45,330
-Du redest in letzter Zeit ja ganz schön viel mit mir.
+Du redest in letzter Zeit
+ja ganz schön viel mit mir.
 
 1164
 01:25:46,670 --> 01:25:48,922
-Ich freue mich, dass du mir Kraft leihen willst,
+Ich freue mich,
+dass du mir Kraft leihen willst,
 
 1165
 01:25:50,002 --> 01:25:52,838
@@ -5275,7 +5296,8 @@ Er ist nicht mehr der Dämonenfuchs.
 
 1205
 01:28:36,688 --> 01:28:39,713
-Er ist ein Mitglied des Dorfes versteckt unter den Blättern …
+Er ist ein Mitglied
+des Dorfes versteckt unter den Blättern …
 
 1206
 01:28:41,803 --> 01:28:43,430
@@ -5446,7 +5468,8 @@ Also beißt die Zähne zusammen!
 
 1244
 01:32:01,706 --> 01:32:04,668
-<i>Auf denselben Trick falle ich nicht zweimal rein!</i>
+<i>Auf denselben Trick falle</i>
+<i>ich nicht zweimal rein!</i>
 
 1245
 01:32:10,173 --> 01:32:11,591
@@ -5554,12 +5577,13 @@ Mit Son ist dasselbe passiert.
 
 1268
 01:34:31,615 --> 01:34:36,828
-Du bist tatsächlich bis in diese Dimension gekommen …
-genau wie der Vierschwänzige gesagt hat.
+Du bist tatsächlich bis in diese Dimension
+gekommen … wie der Vierschwänzige gesagt hat.
 
 1269
 01:34:37,723 --> 01:34:40,183
-<i>Das ist nicht der Ort, an dem der Vierschwänzige war …</i>
+<i>Das ist nicht der Ort,</i>
+<i>an dem der Vierschwänzige war …</i>
 
 1270
 01:34:41,491 --> 01:34:43,451
@@ -5644,16 +5668,17 @@ wie gutes Ramen schmeckt …
 
 1288
 01:35:39,132 --> 01:35:42,051
-oder wie es sich anfühlt, ein Mädchen zu küssen!
+oder wie es sich anfühlt,
+ein Mädchen zu küssen!
 
 1289
 01:35:42,277 --> 01:35:44,571
-– <i>He! Du hast auch noch nie ein Mädchen geküsst!</i>
+– He! Du hast auch nie ein Mädchen geküsst!
 – Ich bin der ehemalige Vierte Mizukage!
 
 1290
 01:35:44,596 --> 01:35:46,431
-– <i>He! Du hast auch noch nie ein Mädchen geküsst!</i>
+– He! Du hast auch nie ein Mädchen geküsst!
 – Ich war ziemlich angesehen!
 
 1291
@@ -5810,8 +5835,8 @@ Vierschwänzigen hier versammelt …
 
 1325
 01:37:55,718 --> 01:37:59,388
-und sind geblieben, nachdem wir versprochen hatten,
-dir etwas zu sagen und zu geben.
+und sind geblieben, nachdem wir versprochen
+hatten, dir etwas zu sagen und zu geben.
 
 1326
 01:37:59,939 --> 01:38:02,525
@@ -5966,8 +5991,8 @@ Dass Naruto der des alten Mannes …</i>
 
 1361
 01:40:44,936 --> 01:40:47,850
-Ich hätte nie gedacht, dass du den Neunschwänzigen
-vollständig kontrollieren kannst.
+Ich hätte nie gedacht, dass du den
+Neunschwänzigen ganz kontrollieren kannst.
 
 1362
 01:40:48,559 --> 01:40:51,812
@@ -6393,7 +6418,8 @@ Aber so war es überhaupt nicht!
 
 1458
 01:47:05,947 --> 01:47:08,991
-Er ist nicht der Typ, der in Ruhe Strategien plant.
+Er ist nicht der Typ,
+der in Ruhe Strategien plant.
 
 1459
 01:47:10,107 --> 01:47:12,109

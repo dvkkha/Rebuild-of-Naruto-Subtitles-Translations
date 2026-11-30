@@ -21,7 +21,8 @@ Wo bleibt deine Glückwunschbotschaft?!
 
 6
 00:00:14,146 --> 00:00:17,733
-Na ja, ich glaube nicht, dass ich sie gut sagen kann.
+Na ja, ich glaube nicht,
+dass ich sie gut sagen kann.
 
 7
 00:00:17,758 --> 00:00:19,760
@@ -348,7 +349,8 @@ Pst!
 
 81
 00:05:05,722 --> 00:05:08,558
-Sorgt dafür, dass ihr es vollständig sauber macht!
+Sorgt dafür,
+dass ihr es vollständig sauber macht!
 
 82
 00:05:08,648 --> 00:05:10,184
@@ -419,8 +421,8 @@ unser Bestes geben, oder?
 
 97
 00:05:45,970 --> 00:05:49,349
-Ja, denken Sie sich doch nicht so Geschichten aus,
-wenn Sie uns eine Botschaft senden wollen.
+Ja, denken Sie sich doch nicht so Geschichten
+aus, wenn Sie uns eine Botschaft senden wollen.
 
 98
 00:05:49,487 --> 00:05:50,822
@@ -667,8 +669,8 @@ Eine Beförderungsprüfung?!
 
 153
 00:08:42,545 --> 00:08:46,232
-Einer aus dem Vorstand hat mir empfohlen, sie
-abzulegen, um stellvertretender Schulleiter zu werden.
+Einer aus dem Vorstand hat mir empfohlen,
+sie abzulegen, um Vize-Schulleiter zu werden.
 
 154
 00:08:46,257 --> 00:08:49,749
@@ -770,7 +772,8 @@ Iruka-sensei. Wirklich!
 
 176
 00:09:50,213 --> 00:09:52,715
-Ich finde trotzdem, Sie wirken ein bisschen zu froh …
+Ich finde trotzdem,
+Sie wirken ein bisschen zu froh …
 
 177
 00:09:54,109 --> 00:09:55,861
@@ -869,7 +872,8 @@ He, Ayame.
 
 199
 00:10:49,115 --> 00:10:51,034
-Hast du die Bestellung von Meister Kakashi aufgenommen?
+Hast du die Bestellung
+von Meister Kakashi aufgenommen?
 
 200
 00:10:51,153 --> 00:10:51,684
@@ -1134,7 +1138,8 @@ zu beschmieren.
 
 258
 00:13:56,919 --> 00:13:58,963
-Er hat sogar die Schriftrolle der Siegel genommen
+Er hat sogar die Schriftrolle
+der Siegel genommen
 
 259
 00:13:59,074 --> 00:14:01,493
@@ -1375,8 +1380,8 @@ Ich wusste, dass ich dich hier finde.
 
 315
 00:16:31,528 --> 00:16:33,700
-Du wolltest einen Kage Bunshin (Schattendoppelgänger)
-aus der Schriftrolle der Siegel benutzen
+Du wolltest einen Kage Bunshin aus der
+Schriftrolle der Siegel nutzen
 
 316
 00:16:34,138 --> 00:16:36,432
@@ -1485,7 +1490,8 @@ strenge ich mich ein bisschen mehr an.
 
 340
 00:17:47,357 --> 00:17:50,277
-Es tut mir sehr leid, was mein Schüler getan hat.
+Es tut mir sehr leid,
+was mein Schüler getan hat.
 
 341
 00:17:50,701 --> 00:17:52,870
@@ -1567,7 +1573,8 @@ Sie sind doch sein Lehrer, Iruka-sensei …
 
 359
 00:18:33,645 --> 00:18:36,481
-Sie können seine Hochzeit nicht verpassen, oder?
+Sie können seine Hochzeit
+nicht verpassen, oder?
 
 360
 00:18:37,162 --> 00:18:39,663
@@ -1604,7 +1611,8 @@ auf Narutos Empfang
 
 367
 00:18:58,477 --> 00:18:59,981
-als frisch beförderter stellvertretender Schulleiter zu erscheinen,
+als frisch beförderter stellvertretender
+Schulleiter zu erscheinen,
 
 368
 00:19:00,006 --> 00:19:03,218
@@ -1652,7 +1660,8 @@ als Hokage.</i>
 
 377
 00:19:33,672 --> 00:19:36,508
-Sie haben recht. Ich habe mich auch entschieden.
+Sie haben recht.
+Ich habe mich auch entschieden.
 
 378
 00:19:36,800 --> 00:19:39,219
@@ -1772,8 +1781,8 @@ ein Hochzeitsgeschenk zu finden, was?
 
 404
 00:21:02,157 --> 00:21:05,888
-Der Hokage gibt uns eine wunderbare
-Gelegenheit, ein großartiges Geschenk zu finden …
+Der Hokage gibt uns eine tolle Gelegenheit,
+ein großartiges Geschenk zu finden …
 
 405
 00:21:05,913 --> 00:21:08,541
@@ -1900,7 +1909,7 @@ Mir fällt nichts ein.
 
 432
 00:22:09,282 --> 00:22:10,242
-Und dir, Chōji?
+Und dir, Choji?
 
 433
 00:22:10,267 --> 00:22:13,062
@@ -1999,8 +2008,8 @@ Wie ist es?
 
 454
 00:23:18,989 --> 00:23:21,409
-Köstlich!
-Leicht und doch reichhaltig, aber nicht zu schwer.
+Köstlich! Leicht und doch reichhaltig,
+aber nicht zu schwer.
 
 455
 00:23:21,434 --> 00:23:22,919
@@ -2163,7 +2172,8 @@ Hab Sie gefunden, Iruka-sensei!
 
 490
 00:24:54,119 --> 00:24:56,841
-Sie haben Ihre Botschaft noch nicht aufgenommen!
+Sie haben Ihre Botschaft
+noch nicht aufgenommen!
 
 491
 00:24:56,960 --> 00:25:00,213
@@ -2296,8 +2306,8 @@ Wie schön …!</i>
 
 520
 00:26:31,124 --> 00:26:33,893
-<i>Die eine ist in den Mann ihrer Träume verliebt
-und heiratet, und alle leben glücklich bis ans Ende.</i>
+<i>Die eine ist in den Mann ihrer Träume verliebt</i>
+<i>und heiratet, glücklich bis ans Ende.</i>
 
 521
 00:26:33,918 --> 00:26:35,208
@@ -2369,8 +2379,8 @@ Allein habe ich es einfach nicht geschafft.
 
 536
 00:27:06,579 --> 00:27:09,832
-Mir blieb nichts anderes übrig, als dich zu suchen
-und um Hilfe zu bitten …
+Mir blieb nichts anderes übrig,
+als dich zu suchen und um Hilfe zu bitten …
 
 537
 00:27:10,454 --> 00:27:13,374
@@ -2667,7 +2677,7 @@ Kraft vor Ausdauer?
 
 604
 00:30:23,216 --> 00:30:24,472
-<i>Und vergiss nicht … Hyūga.</i>
+<i>Und vergiss nicht … Hyuga.</i>
 
 605
 00:30:25,048 --> 00:30:26,628
@@ -2966,7 +2976,8 @@ Guy-sensei!
 
 671
 00:33:19,752 --> 00:33:22,046
-Ich dachte mir, dass du etwa um diese Zeit hier bist.
+Ich dachte mir, dass du etwa
+um diese Zeit hier bist.
 
 672
 00:33:22,518 --> 00:33:26,790
@@ -3377,7 +3388,8 @@ Was fällt dir ein!
 
 763
 00:36:57,222 --> 00:36:59,558
-<i>Siebtes Tor, Kyōmon – Tor des Staunens! Öffne dich!</i>
+<i>Siebtes Tor, Kyōmon – Tor</i>
+<i>des Staunens! Öffne dich!</i>
 
 764
 00:37:05,147 --> 00:37:06,398
@@ -3588,7 +3600,7 @@ Lieferung?
 
 810
 00:38:59,610 --> 00:39:01,738
-– Du hast dich für ein Hochzeitsgeschenk entschieden?
+– Du hast ein Hochzeitsgeschenk ausgesucht?
 – Ist das in Ordnung?
 
 811
@@ -3678,8 +3690,8 @@ Konohamaru, gerade rechtzeitig.
 
 830
 00:39:46,308 --> 00:39:50,228
-Die Botschaft, die ich letztes Mal aufgenommen habe …
-Kann ich sie noch einmal machen?
+Die Botschaft, die ich letztes Mal aufgenommen
+habe … Kann ich sie noch einmal machen?
 
 831
 00:39:50,412 --> 00:39:52,373
@@ -3957,7 +3969,7 @@ Na ja, es ist ja ein besonderer Anlass …
 
 893
 00:42:26,301 --> 00:42:28,074
-<i>Das ist Chōji …</i>
+<i>Das ist Choji …</i>
 
 894
 00:42:28,178 --> 00:42:30,347
@@ -3985,7 +3997,7 @@ für einen besonderen Anlass ist …</i>
 
 899
 00:42:43,067 --> 00:42:45,320
-<i>Chōji gibt einfach so
+<i>Choji gibt einfach so
 einen Gutschein</i>
 
 900
@@ -4001,7 +4013,7 @@ Eis haben?
 902
 00:42:50,278 --> 00:42:52,343
 <i>Bist du wirklich
-der Chōji, den ich kenne?!</i>
+der Choji, den ich kenne?!</i>
 
 903
 00:42:52,368 --> 00:42:54,525
@@ -4043,7 +4055,7 @@ weiß das!</i>
 911
 00:43:14,875 --> 00:43:17,452
 <i>Wenn es für drei ist,
-kommt Chōji mit!</i>
+kommt Choji mit!</i>
 
 912
 00:43:17,477 --> 00:43:19,896
@@ -4083,7 +4095,7 @@ einen anderen Tisch zu geben.
 920
 00:43:36,886 --> 00:43:39,724
 <i>Trotzdem ist jetzt nicht die Zeit,
-Chōji Vorhaltungen zu machen.</i>
+Choji Vorhaltungen zu machen.</i>
 
 921
 00:43:39,875 --> 00:43:43,503
@@ -4179,7 +4191,8 @@ Shikamaru, alles in Ordnung?
 
 941
 00:44:25,253 --> 00:44:27,644
-Ä-Äh, ja … Mir lief nur ein Schauer über den Rücken.
+Ä-Äh, ja …
+Mir lief nur ein Schauer über den Rücken.
 
 942
 00:44:28,064 --> 00:44:31,913
@@ -4217,7 +4230,7 @@ deinen Appetit schlagen –
 
 949
 00:44:50,486 --> 00:44:52,363
-Chōji! Was hast du gerade gesagt?!
+Choji! Was hast du gerade gesagt?!
 
 950
 00:44:52,687 --> 00:44:54,730
@@ -4396,7 +4409,7 @@ W-Worüber reden?
 
 989
 00:46:40,644 --> 00:46:42,159
-Verdammt, Chōji!
+Verdammt, Choji!
 
 990
 00:46:44,472 --> 00:46:46,519
@@ -4578,7 +4591,7 @@ Den Platz hast du doch vorhin gefüllt!
 
 1031
 00:48:25,159 --> 00:48:26,702
-<i>Wegen Chōjis großer Klappe</i>
+<i>Wegen Chojis großer Klappe</i>
 
 1032
 00:48:26,925 --> 00:48:30,262
@@ -4587,7 +4600,7 @@ rotem Gesicht und ist sauer!</i>
 
 1033
 00:48:30,520 --> 00:48:34,775
-Tut mir leid, Chōji wollte
+Tut mir leid, Choji wollte
 dich nicht verärgern oder so.
 
 1034
@@ -4615,7 +4628,7 @@ Okay, ihr zwei. Ich bin weg.
 
 1039
 00:48:48,978 --> 00:48:50,696
-He, äh … C-Chōji?!
+He, äh … C-Choji?!
 
 1040
 00:48:51,820 --> 00:48:54,897
@@ -5001,7 +5014,7 @@ Hört auf zu streiten, ihr zwei.
 
 1126
 00:53:11,103 --> 00:53:13,188
-Chōji! Perfektes Timing!
+Choji! Perfektes Timing!
 
 1127
 00:53:13,453 --> 00:53:16,594
@@ -5015,7 +5028,7 @@ aus heiterem Himmel fragen …
 
 1129
 00:53:20,202 --> 00:53:23,706
-Nicht einmal dein eigener Teamkamerad Chōji
+Nicht einmal dein eigener Teamkamerad Choji
 wählt dich. Wie traurig!
 
 1130
@@ -5024,7 +5037,7 @@ Hä?!
 
 1131
 00:53:24,857 --> 00:53:28,930
-Chōji ist nicht in deinem Team, und trotzdem
+Choji ist nicht in deinem Team, und trotzdem
 schmeichelt er dir nicht einmal. Wie traurig!
 
 1132
@@ -5080,7 +5093,7 @@ bei dem dir schlecht wird.</i>
 
 1143
 00:53:59,877 --> 00:54:01,811
-Der Richter ist Chōji.
+Der Richter ist Choji.
 
 1144
 00:54:02,046 --> 00:54:04,298
@@ -5107,7 +5120,7 @@ W-Wartet!
 
 1149
 00:54:12,358 --> 00:54:14,291
-Chōji ist mein Teamkamerad.
+Choji ist mein Teamkamerad.
 
 1150
 00:54:14,387 --> 00:54:16,134
@@ -5234,7 +5247,7 @@ und der Geschmack, der nachklingt …</i>
 
 1178
 00:55:36,974 --> 00:55:37,831
-Chōji!
+Choji!
 
 1179
 00:55:38,284 --> 00:55:39,577
@@ -5255,12 +5268,12 @@ Aber beide waren wirklich … gut …
 
 1183
 00:55:52,975 --> 00:55:54,158
-– Chōji!
-– Chōji!
+– Choji!
+– Choji!
 
 1184
 00:55:54,299 --> 00:55:55,884
-Chōji! Chōji!
+Choji! Choji!
 
 1185
 00:56:08,148 --> 00:56:11,170
@@ -5272,7 +5285,7 @@ Neiiin!
 
 1187
 00:56:13,862 --> 00:56:16,072
-Chōji! Stirb nicht!
+Choji! Stirb nicht!
 
 1188
 00:56:16,156 --> 00:56:17,198
@@ -5311,7 +5324,7 @@ Das ist schlimm!
 
 1196
 00:56:30,243 --> 00:56:32,579
-Chōjis Delirium wird schlimmer!
+Chojis Delirium wird schlimmer!
 
 1197
 00:56:34,338 --> 00:56:35,339
@@ -5366,7 +5379,8 @@ Ich habe zu viel Süßes gegessen …
 
 1209
 00:57:00,446 --> 00:57:03,074
-Mein Blutzucker ist wohl in die Höhe geschossen.
+Mein Blutzucker ist wohl
+in die Höhe geschossen.
 
 1210
 00:57:03,102 --> 00:57:04,437
@@ -5395,8 +5409,8 @@ Na ja …
 
 1216
 00:57:12,378 --> 00:57:16,007
-Ich dachte, wenn ich dich mit einem
-Geschmack überrasche, den du liebst, gewinne ich.
+Ich dachte, wenn ich dich mit einem Geschmack
+überrasche, den du liebst, gewinne ich.
 
 1217
 00:57:16,295 --> 00:57:18,279
@@ -6835,7 +6849,8 @@ Auf wessen Bitte?
 
 1543
 01:12:40,742 --> 01:12:43,787
-Sie kommt … vom Leibwächter des Meisters Raikage …
+Sie kommt … vom Leibwächter
+des Meisters Raikage …
 
 1544
 01:12:44,092 --> 01:12:44,971
@@ -6946,7 +6961,7 @@ Allerdings, bevor wir beginnen …
 1567
 01:14:12,864 --> 01:14:16,284
 Was die Hochzeitsgeschenke für
-Naruto Uzumaki und Hinata Hyūga angeht …
+Naruto Uzumaki und Hinata Hyuga angeht …
 
 1568
 01:14:16,328 --> 01:14:21,124
@@ -6992,7 +7007,8 @@ Die Konferenz hat lange gedauert …
 
 1578
 01:15:25,145 --> 01:15:27,064
-Also habe ich beschlossen, über Nacht zu bleiben.
+Also habe ich beschlossen,
+über Nacht zu bleiben.
 
 1579
 01:15:27,814 --> 01:15:31,818
@@ -7016,7 +7032,8 @@ Bemerkungen des Meisters Hokage gehört
 
 1583
 01:15:42,328 --> 01:15:44,456
-zu den Hochzeitsgeschenken für Naruto und Hinata …
+zu den Hochzeitsgeschenken
+für Naruto und Hinata …
 
 1584
 01:15:44,860 --> 01:15:46,028
@@ -7095,7 +7112,8 @@ Es tut mir sehr leid.
 
 1601
 01:16:30,627 --> 01:16:33,087
-Es gibt nichts, wofür Ihr Euch entschuldigen müsst!
+Es gibt nichts,
+wofür Ihr Euch entschuldigen müsst!
 
 1602
 01:16:34,255 --> 01:16:37,550
@@ -7487,7 +7505,8 @@ so ganz nebenbei.
 
 1691
 01:20:57,366 --> 01:21:00,453
-Stimmt’s? Siehst du? Ich bin der Spitzenkandidat!
+Stimmt’s? Siehst du?
+Ich bin der Spitzenkandidat!
 
 1692
 01:21:00,631 --> 01:21:02,884
@@ -7846,7 +7865,8 @@ Und ziemlich deprimierend auch.
 
 1772
 01:25:09,395 --> 01:25:11,355
-Tut mir leid, dass es so deprimierend ist, miau.
+Tut mir leid,
+dass es so deprimierend ist, miau.
 
 1773
 01:25:15,693 --> 01:25:18,696
@@ -7860,7 +7880,8 @@ und du bist ein echter Hund.
 
 1775
 01:25:23,265 --> 01:25:25,810
-Verdammt, was für ein erbärmlicher Haufen, miau.
+Verdammt,
+was für ein erbärmlicher Haufen, miau.
 
 1776
 01:25:26,203 --> 01:25:27,455
@@ -8304,8 +8325,8 @@ Da kann man nichts machen.
 
 1879
 01:31:04,333 --> 01:31:08,170
-Ich bin stolz, durch die Hand
-eines Insektenmeisters deines Formats zu sterben.
+Ich bin stolz, durch die Hand eines
+Insektenmeisters deines Formats zu sterben.
 
 1880
 01:31:08,253 --> 01:31:09,505
@@ -8404,8 +8425,8 @@ in meine Jutsu-Formel eingebaut …</i>
 
 1902
 01:32:22,005 --> 01:32:24,674
-Aber das ist doch sicher nicht der einzige Grund,
-warum das Jutsu unbrechbar ist?
+Aber das ist doch sicher nicht der einzige
+Grund, warum das Jutsu unbrechbar ist?
 
 1903
 01:32:25,267 --> 01:32:26,102
@@ -9005,7 +9026,7 @@ sind sehr aufmerksam!
 2040
 01:39:10,529 --> 01:39:12,612
 Das hatte ich von
-Chōji und Shikamaru nicht erwartet.
+Choji und Shikamaru nicht erwartet.
 
 2041
 01:39:12,612 --> 01:39:14,114
@@ -9707,8 +9728,8 @@ He! Ich lüge nicht!
 
 2198
 01:47:27,128 --> 01:47:31,071
-Unsere Geschenke werden bewertet, um zu bestimmen,
-wer zum Empfang kommen darf?
+Unsere Geschenke werden bewertet,
+um zu bestimmen, wer zum Empfang kommen darf?
 
 2199
 01:47:31,549 --> 01:47:32,888
@@ -9971,7 +9992,7 @@ Wäre es dann wenigstens möglich …
 
 2258
 01:50:20,905 --> 01:50:23,777
-… dass der Hyūga-Clan an diesem Tag
+… dass der Hyuga-Clan an diesem Tag
 die Missionen und den Wachdienst
 
 2259
@@ -10024,7 +10045,8 @@ Na gut.
 
 2270
 01:50:51,205 --> 01:50:54,375
-Konzentriert euch auf euch selbst, das ist alles.
+Konzentriert euch auf euch selbst,
+das ist alles.
 
 2271
 01:50:56,368 --> 01:50:57,953
@@ -10055,12 +10077,13 @@ nicht kommen können.
 
 2277
 01:51:11,038 --> 01:51:15,485
-Und dass die Mission, Hochzeitsgeschenke zu finden,
-dazu diente, sie zu bewerten.
+Und dass die Mission, Hochzeitsgeschenke
+zu finden, dazu diente, sie zu bewerten.
 
 2278
 01:51:16,002 --> 01:51:19,046
-Verstehe … Ihr habt es also auch herausgefunden.
+Verstehe … Ihr habt es also
+auch herausgefunden.
 
 2279
 01:51:19,462 --> 01:51:21,505
@@ -10614,7 +10637,8 @@ Iruka-sensei, was soll das alles?
 
 2404
 01:58:15,162 --> 01:58:19,291
-Weißt du noch, du hast mich schon einmal aufgenommen?
+Weißt du noch, du hast
+mich schon einmal aufgenommen?
 
 2405
 01:58:19,741 --> 01:58:21,117
@@ -10694,7 +10718,8 @@ des Dritten Hokage verunstaltet, oder?!
 
 2422
 01:59:06,378 --> 01:59:08,242
-Kaum zu glauben, dass schon fast nächste Woche ist …
+Kaum zu glauben,
+dass schon fast nächste Woche ist …
 
 2423
 01:59:08,352 --> 01:59:09,923
@@ -11621,7 +11646,7 @@ Der Empfangstisch ist jetzt geöffnet.
 2636
 02:10:29,380 --> 02:10:31,859
 – He, wo ist Temari hin?
-– Bitte tragt euch in der Reihenfolge der Ankunft ein.
+– Tragt euch nach Ankunft der Reihe nach ein.
 
 2637
 02:10:31,884 --> 02:10:33,261
@@ -11651,7 +11676,8 @@ Ist es in Ordnung, so wenig zu schenken?
 
 2643
 02:10:45,979 --> 02:10:48,023
-Ich habe fünf Scheine in meinen Umschlag gesteckt.
+Ich habe fünf Scheine
+in meinen Umschlag gesteckt.
 
 2644
 02:10:48,106 --> 02:10:48,898
@@ -11713,8 +11739,8 @@ Natürlich!
 
 2658
 02:11:17,260 --> 02:11:19,846
-Hört mal, die Leute starren euch an, als wärt ihr
-komisch, also hört ihr bitte auf?
+Hört mal, die Leute starren euch an,
+als wärt ihr komisch, also hört ihr bitte auf?
 
 2659
 02:11:19,846 --> 02:11:22,432

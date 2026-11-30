@@ -289,8 +289,8 @@ von meinen Pflichten befreit, was?
 
 65
 00:04:25,473 --> 00:04:29,102
-Ich freue mich darauf, den Rest meines
-Lebens entspannt an einer heißen Quelle zu verbringen.
+Ich freue mich darauf, den Rest meines Lebens
+entspannt an einer heißen Quelle zu verbringen.
 
 66
 00:04:29,394 --> 00:04:30,520
@@ -1035,7 +1035,7 @@ H-He …
 
 236
 00:16:15,649 --> 00:16:18,444
-Was, Chōji? Du hast deine
+Was, Choji? Du hast deine
 Tochter auch zum Essen mitgebracht?
 
 237
@@ -1173,7 +1173,8 @@ ein bisschen gefehlt,
 
 267
 00:18:13,926 --> 00:18:16,428
-um die legendäre Königin der Gefräßigkeit zu schlagen …
+um die legendäre Königin
+der Gefräßigkeit zu schlagen …
 
 268
 00:18:16,561 --> 00:18:17,562
@@ -1181,7 +1182,7 @@ bäh.
 
 269
 00:18:17,721 --> 00:18:18,931
-Bis dann, Chōji.
+Bis dann, Choji.
 
 270
 00:18:19,223 --> 00:18:20,557
@@ -1237,7 +1238,8 @@ dass du nicht
 
 282
 00:19:15,220 --> 00:19:17,138
-an deiner eigenen Amtseinführung teilnehmen konntest …
+an deiner eigenen Amtseinführung
+teilnehmen konntest …
 
 283
 00:19:17,698 --> 00:19:19,408
@@ -1496,8 +1498,8 @@ ist längst wieder bei der Arbeit!
 
 342
 00:23:19,022 --> 00:23:23,402
-Wenn Meister Siebter den Sennin-Modus einsetzte,
-fände er dich im Nu!
+Wenn Meister Siebter den Sennin-Modus
+einsetzte, fände er dich im Nu!
 
 343
 00:23:23,568 --> 00:23:26,696
@@ -1587,7 +1589,8 @@ Alle verstehen sich so gut.
 
 363
 00:24:26,856 --> 00:24:30,224
-Die Abschlussprüfungen sind noch nicht mal bald.
+Die Abschlussprüfungen
+sind noch nicht mal bald.
 
 364
 00:24:30,886 --> 00:24:32,679
@@ -1678,7 +1681,7 @@ Das geht mir echt auf die Nerven!
 383
 00:25:31,637 --> 00:25:35,634
 Du hältst dich vielleicht für was Besonderes,
-weil du aus dem einzigartigen Uchiha-Clan bist …
+weil du aus dem Uchiha-Clan bist …
 
 384
 00:25:35,659 --> 00:25:37,869
@@ -2298,7 +2301,7 @@ seit du ein Baby warst.
 527
 00:34:51,506 --> 00:34:53,716
 Ich möchte Sie etwas fragen,
-Frau Shizune.
+Lady Shizune.
 
 528
 00:34:55,343 --> 00:34:56,594
@@ -2328,7 +2331,7 @@ Das …
 534
 00:35:12,367 --> 00:35:15,287
 Ihre Antwort ist dieselbe
-wie die aller anderen, Frau Shizune.
+wie die aller anderen, Lady Shizune.
 
 535
 00:35:17,915 --> 00:35:19,500
@@ -2611,7 +2614,8 @@ eine Reise zu gehen.
 
 597
 00:38:50,995 --> 00:38:53,372
-Um meine echte Mama und meinen echten Papa zu finden.
+Um meine echte Mama
+und meinen echten Papa zu finden.
 
 598
 00:38:53,664 --> 00:38:55,666
@@ -2735,7 +2739,8 @@ unmöglich …
 
 626
 00:41:47,263 --> 00:41:50,674
-Er ist entweder ein Überlebender der Uchiha oder …
+Er ist entweder ein Überlebender
+der Uchiha oder …
 
 627
 00:41:51,199 --> 00:41:53,050
@@ -3053,7 +3058,8 @@ Wo ist also das Problem?
 
 700
 00:46:58,398 --> 00:47:01,318
-In diesem Fall bin ich berechtigt, es zu bringen.
+In diesem Fall bin ich berechtigt,
+es zu bringen.
 
 701
 00:47:05,212 --> 00:47:06,779
@@ -3061,8 +3067,8 @@ Ich schwöre, ich bringe es ihm.
 
 702
 00:47:07,223 --> 00:47:10,762
-Ich lasse nicht zu, dass das Lunchpaket,
-das deine Mama für den Siebten Hokage gemacht hat …
+Ich lasse nicht zu, dass das Lunchpaket, das
+deine Mama für den Siebten Hokage gemacht hat …
 
 703
 00:47:11,753 --> 00:47:13,154
@@ -3074,7 +3080,8 @@ Warum bist du so hartnäckig?
 
 705
 00:47:17,026 --> 00:47:20,337
-Bei einem Lunchpaket geht es nicht nur ums Essen …
+Bei einem Lunchpaket geht
+es nicht nur ums Essen …
 
 706
 00:47:20,921 --> 00:47:24,591
@@ -3194,7 +3201,8 @@ wenn er es nicht essen kann?!
 
 733
 00:49:10,864 --> 00:49:14,117
-Ich kann nicht mehr … Ich kann nicht mehr rennen.
+Ich kann nicht mehr …
+Ich kann nicht mehr rennen.
 
 734
 00:49:15,243 --> 00:49:17,412
@@ -3523,7 +3531,8 @@ auch freut, dich zu sehen!
 
 810
 00:54:30,024 --> 00:54:32,985
-Ach ja! Ich bin gekommen, um Euch das zu bringen.
+Ach ja! Ich bin gekommen,
+um Euch das zu bringen.
 
 811
 00:54:33,395 --> 00:54:34,271
@@ -3560,7 +3569,7 @@ eine Reise sein, um meinen Papa zu finden.
 
 819
 00:55:08,755 --> 00:55:10,632
-Ist Chōji irgendwohin gegangen?
+Ist Choji irgendwohin gegangen?
 
 820
 00:55:10,856 --> 00:55:13,150
@@ -3616,8 +3625,8 @@ Klingt verdächtig …
 
 832
 00:55:53,499 --> 00:55:59,797
-Aber er war mürrisch, ungesellig,
-überheblich und unhöflich … ganz und gar nicht wie ich!
+Aber er war mürrisch, ungesellig, überheblich
+und unhöflich … ganz und gar nicht wie ich!
 
 833
 00:56:02,433 --> 00:56:03,393
@@ -3685,7 +3694,7 @@ Dein Gesicht ist das Ebenbild von Karui,
 847
 00:56:47,886 --> 00:56:50,305
 aber dein Körperbau ist genau wie
-der von Chōji damals!
+der von Choji damals!
 
 848
 00:56:51,116 --> 00:56:52,659
@@ -3769,8 +3778,8 @@ Na gut.
 
 867
 00:58:55,615 --> 00:58:57,617
-– Papa –!
-– Ich bin beeindruckt, dass du mich gefunden hast.
+– Papa …!
+– Toll, dass du mich gefunden hast.
 
 868
 00:59:01,079 --> 00:59:02,472
@@ -3917,8 +3926,8 @@ Ich bin gekommen, um dich zu sehen, Papa!
 
 901
 01:01:13,169 --> 01:01:16,047
-Ich habe herausgefunden, dass sich Meister Siebter
-mit dir trifft,
+Ich habe herausgefunden,
+dass sich Meister Siebter mit dir trifft,
 
 902
 01:01:16,631 --> 01:01:18,299
@@ -4371,7 +4380,8 @@ so durchdringende Augen hätte und
 
 1003
 01:10:20,057 --> 01:10:23,269
-so ein „Frauen-zum-Dahinschmelzen“-Typ wäre … jep.
+so ein „Frauen-zum-Dahinschmelzen“-Typ wäre …
+jep.
 
 1004
 01:10:26,271 --> 01:10:29,122
@@ -4425,7 +4435,8 @@ Bis dahin halt die Klappe.
 
 1016
 01:11:10,057 --> 01:11:13,060
-Wer hat gesagt, dass du dich ausruhen sollst? Steh auf.
+Wer hat gesagt,
+dass du dich ausruhen sollst? Steh auf.
 
 1017
 01:11:13,760 --> 01:11:15,880
@@ -4544,8 +4555,8 @@ Mama?!
 
 1044
 01:13:34,660 --> 01:13:38,231
-Was glaubst du, was du
-meinem Mann und meiner geliebten Tochter antust?!
+Was glaubst du, was du meinem Mann
+und meiner geliebten Tochter antust?!
 
 1045
 01:13:38,914 --> 01:13:41,333
@@ -4799,7 +4810,8 @@ Von dem habe ich schon gehört.
 
 1104
 01:18:39,163 --> 01:18:40,824
-Er ist ein berüchtigter Verbrecher, der versucht hat,
+Er ist ein berüchtigter Verbrecher,
+der versucht hat,
 
 1105
 01:18:40,849 --> 01:18:43,351
@@ -5512,7 +5524,8 @@ Außerdem …
 
 1264
 01:27:24,989 --> 01:27:27,992
-stehe ich irgendwie in deiner Schuld, nicht wahr, Naruto?
+stehe ich irgendwie in deiner
+Schuld, nicht wahr, Naruto?
 
 1265
 01:27:28,993 --> 01:27:31,996
@@ -6921,7 +6934,7 @@ Ich glaube, das ist das erste Mal,
 1593
 01:52:41,696 --> 01:52:44,156
 dass Chōchō dich mit dieser
-Figur sieht, Chōji …
+Figur sieht, Choji …
 
 1594
 01:52:44,716 --> 01:52:45,608
@@ -6958,7 +6971,7 @@ Kannst du es mir morgen beibringen, Papa?!
 
 1602
 01:53:08,106 --> 01:53:09,190
-Oh, Chōji!
+Oh, Choji!
 
 1603
 01:53:09,515 --> 01:53:11,934
@@ -7228,8 +7241,8 @@ Arbeit von allen.</i>
 
 1664
 01:58:46,903 --> 01:58:51,991
-<i>Wir, die Fünf Kage, bleiben vereint
-und beschützen den Frieden, den wir errungen haben.</i>
+<i>Wir, die Fünf Kage, bleiben vereint und</i>
+<i>beschützen den Frieden, den wir errungen haben.</i>
 
 1665
 01:58:57,505 --> 01:58:59,423
@@ -7286,7 +7299,8 @@ damals versiegelt haben,
 
 1677
 01:59:44,343 --> 01:59:47,013
-hatte eine furchterregende, mächtige Armee hinter sich.
+hatte eine furchterregende,
+mächtige Armee hinter sich.
 
 1678
 01:59:47,805 --> 01:59:50,349
@@ -7514,8 +7528,8 @@ aber vielleicht hat er nicht ganz unrecht …
 
 1727
 02:02:52,656 --> 02:02:56,535
-Unsere Generation hat sich als
-Vereinte Shinobi-Streitmacht zusammengeschlossen.
+Unsere Generation hat sich als Vereinte
+Shinobi-Streitmacht zusammengeschlossen.
 
 1728
 02:02:56,743 --> 02:02:58,828
@@ -7575,7 +7589,8 @@ Ja …
 
 1740
 02:03:52,508 --> 02:03:55,010
-Ich lasse nicht zu, dass du den Hokage verunstaltest!
+Ich lasse nicht zu,
+dass du den Hokage verunstaltest!
 
 1741
 02:03:55,302 --> 02:03:56,429
@@ -7732,7 +7747,8 @@ H-He, warte!
 
 1776
 02:06:48,809 --> 02:06:51,478
-Ich finde immer noch, dass sie ein gutes Paar sind.
+Ich finde immer noch,
+dass sie ein gutes Paar sind.
 
 1777
 02:06:51,562 --> 02:06:52,813

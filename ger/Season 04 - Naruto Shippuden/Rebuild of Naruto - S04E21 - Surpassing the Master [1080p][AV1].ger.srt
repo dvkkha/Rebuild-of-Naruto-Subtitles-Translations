@@ -41,7 +41,7 @@ und den Feind auszulöschen.
 
 10
 00:00:42,709 --> 00:00:47,088
-Ich habe gehört, ein Uchiha aus dem Dorf versteckt unter den Blättern
+Ich habe gehört, ein Uchiha aus dem Blätterdorf
 hat meinen kleinen Bruder entführt!
 
 11
@@ -56,12 +56,12 @@ Sasuke Uchiha …
 13
 00:00:52,123 --> 00:00:55,626
 Anscheinend ist er schon vor geraumer Zeit
-aus dem Dorf versteckt unter den Blättern abtrünnig geworden.
+aus dem Blätterdorf abtrünnig geworden.
 
 14
 00:00:55,747 --> 00:00:59,417
-Warum hat der Hokage des Blätterdorfs sich nicht
-um diesen abtrünnigen Ninja gekümmert?!
+Warum hat der Hokage des Blätterdorfs sich
+nicht um diesen abtrünnigen Ninja gekümmert?!
 
 15
 00:00:59,559 --> 00:01:02,103
@@ -74,8 +74,8 @@ Ihr seid so nutzlos!
 
 17
 00:01:13,156 --> 00:01:15,992
-Warum habt ihr meine
-Kubikiribōchō (Enthauptungsklinge) zurückgelassen?!
+Warum habt ihr meine Kubikiribōchō
+(Enthauptungsklinge) zurückgelassen?!
 
 18
 00:01:16,085 --> 00:01:17,712
@@ -155,7 +155,8 @@ Verzeihen Sie mir, Meister Raikage …
 
 35
 00:02:24,836 --> 00:02:27,464
-Anscheinend habe ich ihn bei der Verfolgung verloren.
+Anscheinend habe ich ihn
+bei der Verfolgung verloren.
 
 36
 00:02:32,527 --> 00:02:33,820
@@ -406,7 +407,8 @@ Den kann man unmöglich besiegen!
 
 91
 00:05:55,838 --> 00:05:58,216
-Machst du dir keine Sorgen um Meister Bee, Karui?
+Machst du dir keine Sorgen
+um Meister Bee, Karui?
 
 92
 00:05:58,241 --> 00:06:01,542
@@ -625,7 +627,8 @@ kann man in dieses Dorf schwer eindringen.
 
 140
 00:10:38,971 --> 00:10:40,973
-Ein Dorf, das von der Außenwelt abgeschottet ist.
+Ein Dorf,
+das von der Außenwelt abgeschottet ist.
 
 141
 00:10:41,599 --> 00:10:44,427
@@ -646,7 +649,8 @@ Aber …
 
 145
 00:10:51,333 --> 00:10:53,878
-Einen Ninja wie Meister Jiraiya in die Enge zu treiben …
+Einen Ninja wie Meister Jiraiya
+in die Enge zu treiben …
 
 146
 00:10:54,403 --> 00:10:56,155
@@ -810,7 +814,8 @@ dass er das Kind der Prophezeiung ist.
 
 182
 00:13:13,570 --> 00:13:17,782
-Jedenfalls, die Hinweise, die Jiraiya-chan hinterlassen hat …
+Jedenfalls, die Hinweise,
+die Jiraiya-chan hinterlassen hat …
 
 183
 00:13:18,380 --> 00:13:22,927
@@ -819,8 +824,8 @@ der versteckten Nachricht auf meinem Rücken.
 
 184
 00:13:23,445 --> 00:13:29,076
-Ein Ninja aus dem Dorf versteckt im Regen, den Jiraiya-chan
-gefangen hat, ist in seinem Magen.
+Ein Ninja aus dem Dorf versteckt im Regen, den
+Jiraiya-chan gefangen hat, ist in seinem Magen.
 
 185
 00:13:30,040 --> 00:13:31,667
@@ -846,8 +851,8 @@ Ist das das legendäre Rinnegan?
 
 190
 00:13:57,670 --> 00:14:03,175
-Richtig. Wenn wir es gut untersuchen,
-finden wir vielleicht Hinweise, wie man ihn besiegt.
+Richtig. Wenn wir es gut untersuchen, finden
+wir vielleicht Hinweise, wie man ihn besiegt.
 
 191
 00:14:03,625 --> 00:14:07,590
@@ -953,8 +958,8 @@ Hab dich!
 
 214
 00:15:41,774 --> 00:15:45,444
-Du bist nicht der Einzige,
-der Kage Bunshin (Schattendoppelgänger) einsetzt.
+Du bist nicht der Einzige, der Kage Bunshin
+(Schattendoppelgänger) einsetzt.
 
 215
 00:15:45,798 --> 00:15:48,175
@@ -1037,7 +1042,8 @@ Ich übertrage dir diesen Fall.
 
 233
 00:17:30,356 --> 00:17:33,025
-Ich weiß, dass es eine sehr wichtige Verschlüsselung ist,
+Ich weiß, dass es eine sehr
+wichtige Verschlüsselung ist,
 
 234
 00:17:33,050 --> 00:17:35,845
@@ -1222,7 +1228,8 @@ Ich habe es sehr gründlich geprüft …
 
 275
 00:22:17,504 --> 00:22:20,173
-Aber das ist kein Code des Dorfes versteckt unter den Blättern.
+Aber das ist kein Code
+des Dorfes versteckt unter den Blättern.
 
 276
 00:22:20,464 --> 00:22:23,175
@@ -1241,8 +1248,8 @@ etwas allzu Kompliziertes sein kann.
 
 279
 00:22:31,255 --> 00:22:34,284
-Es ist eine Zahlenreihe, also muss es
-eine Verschlüsselung mit gemeinsamem Schlüssel sein.
+Es ist eine Zahlenreihe, also muss es eine
+Verschlüsselung mit gemeinsamem Schlüssel sein.
 
 280
 00:22:35,187 --> 00:22:37,189
@@ -1269,11 +1276,12 @@ nicht kennt, kann ihn nicht knacken.
 285
 00:22:52,454 --> 00:22:57,167
 Wenn wir nichts über Meister Jiraiya wissen,
-das der Schlüssel sein könnte, ist es unmöglich.
+das der Schlüssel sein könnte, geht es nicht.
 
 286
 00:22:57,467 --> 00:22:59,969
-Und wie finden wir heraus, was der Schlüssel ist?
+Und wie finden wir heraus,
+was der Schlüssel ist?
 
 287
 00:23:00,295 --> 00:23:02,130
@@ -1353,8 +1361,8 @@ Einer muss ja hierbleiben.
 
 304
 00:24:01,773 --> 00:24:06,319
-Dieser Frosch soll einen
-gefangenen Ninja aus dem Dorf versteckt im Regen enthalten.
+Dieser Frosch soll einen gefangenen Ninja
+aus dem Dorf versteckt im Regen enthalten.
 
 305
 00:24:07,032 --> 00:24:09,868
@@ -1379,8 +1387,8 @@ Das habe ich vor.
 
 310
 00:24:27,392 --> 00:24:31,437
-Das ist eine der drei entscheidenden Quellen
-an Daten, die Meister Jiraiya uns hinterlassen hat.
+Das ist eine der drei wichtigen Datenquellen,
+die Meister Jiraiya uns hinterlassen hat.
 
 311
 00:24:32,304 --> 00:24:34,890
@@ -1603,7 +1611,8 @@ macht die Dinge nicht besser.
 
 363
 00:28:11,818 --> 00:28:14,487
-Darüber sind wir in unserem Leben längst hinaus.
+Darüber sind wir in unserem
+Leben längst hinaus.
 
 364
 00:28:15,694 --> 00:28:17,153
@@ -1784,7 +1793,8 @@ es wohl sehen.
 
 404
 00:30:39,782 --> 00:30:41,158
-Aber ich finde, das ist ziemlich weit hergeholt.
+Aber ich finde,
+das ist ziemlich weit hergeholt.
 
 405
 00:30:42,131 --> 00:30:43,258
@@ -1895,8 +1905,8 @@ Das ist es, Shikamaru!
 
 429
 00:32:12,900 --> 00:32:17,822
-Genau! Ehrlich gesagt muss Meister Jiraiyas Buch
-einen Hinweis enthalten.
+Genau! Ehrlich gesagt muss Meister
+Jiraiyas Buch einen Hinweis enthalten.
 
 430
 00:32:18,385 --> 00:32:22,941
@@ -1949,8 +1959,8 @@ Kakashi-sensei!
 
 441
 00:32:56,318 --> 00:32:59,487
-Es ging mir nicht aus dem Kopf, also bin ich
-vorbeigekommen, als ich eure Stimmen gehört habe.
+Es ging mir nicht aus dem Kopf.
+Ich kam vorbei, als ich eure Stimmen hörte.
 
 442
 00:32:59,989 --> 00:33:01,448
@@ -2189,7 +2199,8 @@ kann er sich wiederbeleben.
 
 495
 00:36:10,376 --> 00:36:12,879
-Ich kann also nicht nur aufgrund von Vermutungen etwas sagen.
+Ich kann also nicht nur aufgrund
+von Vermutungen etwas sagen.
 
 496
 00:36:13,421 --> 00:36:16,591
@@ -2198,7 +2209,8 @@ ist es zu gefährlich, es mit Pain aufzunehmen.
 
 497
 00:36:17,255 --> 00:36:19,507
-Wir müssen zuerst alle seine Geheimnisse aufdecken.
+Wir müssen zuerst alle
+seine Geheimnisse aufdecken.
 
 498
 00:36:20,303 --> 00:36:22,013
@@ -2268,7 +2280,8 @@ Es sollte schneller gehen als üblich.
 
 513
 00:37:02,428 --> 00:37:03,971
-Trotzdem bleibt uns nichts übrig, als zu warten.
+Trotzdem bleibt uns nichts übrig,
+als zu warten.
 
 514
 00:37:04,388 --> 00:37:06,474
@@ -2276,7 +2289,7 @@ Ich gehe hin und mache ihnen Beine.
 
 515
 00:37:06,474 --> 00:37:10,144
-Naruto! Wenn du Meisterin Shizune
+Naruto! Wenn du Lady Shizune
 im Weg stehst, verpasse ich dir eine Abreibung!
 
 516
@@ -2285,7 +2298,8 @@ Ich werde den notgeilen Eremiten rächen!
 
 517
 00:37:20,696 --> 00:37:23,115
-Ich kann nicht einfach herumsitzen und nichts tun!
+Ich kann nicht einfach
+herumsitzen und nichts tun!
 
 518
 00:37:24,283 --> 00:37:26,118
@@ -2293,8 +2307,8 @@ Aber Naruto-chan …
 
 519
 00:37:26,339 --> 00:37:31,219
-Selbst wenn wir die Nachricht entschlüsselt haben,
-hat sie nichts mit dir zu tun.
+Selbst wenn wir die Nachricht entschlüsselt
+haben, hat sie nichts mit dir zu tun.
 
 520
 00:37:31,749 --> 00:37:33,668
@@ -2417,7 +2431,8 @@ Der notgeile Eremit hat es geschafft, oder?
 
 547
 00:38:48,659 --> 00:38:51,871
-Dann darf ich ihm nicht nachstehen! Ich mache es!
+Dann darf ich ihm nicht nachstehen!
+Ich mache es!
 
 548
 00:38:52,913 --> 00:38:56,083
@@ -2559,8 +2574,8 @@ Gut!
 
 580
 00:40:31,011 --> 00:40:34,473
-Konzentrieren wir uns darauf, die Daten,
-die Jiraiya uns hinterlassen hat, zu entschlüsseln.
+Konzentrieren wir uns darauf, die Daten, die
+Jiraiya uns hinterlassen hat, zu entschlüsseln.
 
 581
 00:40:35,349 --> 00:40:36,434
@@ -2830,7 +2845,8 @@ Naturenergie noch nicht spüren, Naruto-chan.
 
 642
 00:44:25,788 --> 00:44:28,832
-Also ist es für dich unmöglich, sie aufzunehmen.
+Also ist es für dich unmöglich,
+sie aufzunehmen.
 
 643
 00:44:29,071 --> 00:44:30,364
@@ -2995,7 +3011,8 @@ So lange soll das dauern?!
 
 680
 00:46:35,000 --> 00:46:36,960
-Nimm das nicht auf die leichte Schulter, Naruto-chan!
+Nimm das nicht auf die leichte
+Schulter, Naruto-chan!
 
 681
 00:46:37,367 --> 00:46:39,994
@@ -3219,7 +3236,8 @@ Als ich sagte, du musst sterben,
 
 730
 00:49:33,109 --> 00:49:35,778
-meinte ich, dass du vielleicht kein Mensch mehr bist.
+meinte ich, dass du vielleicht
+kein Mensch mehr bist.
 
 731
 00:49:36,051 --> 00:49:38,011
@@ -3258,11 +3276,13 @@ aus dem Körper.
 
 739
 00:50:04,337 --> 00:50:07,340
-Wenn du anfängst, dich in einen Frosch zu verwandeln,
+Wenn du anfängst,
+dich in einen Frosch zu verwandeln,
 
 740
 00:50:07,629 --> 00:50:11,174
-verprügle ich dich ordentlich, um das rückgängig zu machen.
+verprügle ich dich ordentlich,
+um das rückgängig zu machen.
 
 741
 00:50:13,135 --> 00:50:14,886
@@ -4109,7 +4129,8 @@ Naruto-chan?
 
 934
 01:04:20,703 --> 01:04:22,079
-<i>Tajū Kage Bunshin no Jutsu! (Vielfache Schattendoppelgänger)</i>
+<i>Tajū Kage Bunshin no Jutsu!</i>
+<i>(Vielfache Schattendoppelgänger)</i>
 
 935
 01:04:22,427 --> 01:04:24,053
@@ -4121,7 +4142,8 @@ Also muss ich einen Zahn zulegen!
 
 937
 01:04:26,737 --> 01:04:29,073
-Der notgeile Eremit hat dasselbe Training gemacht!
+Der notgeile Eremit hat
+dasselbe Training gemacht!
 
 938
 01:04:29,365 --> 01:04:30,950
@@ -4203,8 +4225,8 @@ Wie fühlt es sich an?
 
 956
 01:07:13,999 --> 01:07:18,420
-Hm … Jetzt verstehe ich irgendwie, was es heißt,
-eins mit der Natur zu werden.
+Hm … Jetzt verstehe ich irgendwie,
+was es heißt, eins mit der Natur zu werden.
 
 957
 01:07:33,497 --> 01:07:35,893
@@ -4609,8 +4631,8 @@ Laut Meister Fukasaku
 
 1046
 01:15:20,682 --> 01:15:25,020
-ist Meister Jiraiya an den Stichen echter Waffen
-gestorben, die alle sechs geführt haben.
+ist Meister Jiraiya an den Stichen echter
+Waffen gestorben, die alle sechs geführt haben.
 
 1047
 01:15:27,546 --> 01:15:29,923
@@ -4693,7 +4715,8 @@ zum Eremiten-Modus abgeschlossen …
 
 1064
 01:16:31,631 --> 01:16:33,424
-Jetzt beginnen wir mit dem Verschmelzungstraining!
+Jetzt beginnen wir mit dem
+Verschmelzungstraining!
 
 1065
 01:16:33,839 --> 01:16:35,048
@@ -4892,8 +4915,8 @@ das Stillhalten ist,
 
 1109
 01:19:51,977 --> 01:19:56,314
-ist, als würde man dir sagen, nach links zu schauen,
-während du nach rechts schaust.
+ist, als würde man dir sagen, nach links
+zu schauen, während du nach rechts schaust.
 
 1110
 01:20:02,662 --> 01:20:03,663

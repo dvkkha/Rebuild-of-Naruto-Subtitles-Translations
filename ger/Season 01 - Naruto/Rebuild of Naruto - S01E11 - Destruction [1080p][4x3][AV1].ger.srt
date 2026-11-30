@@ -69,8 +69,8 @@ Sand-Shinobi!
 
 17
 00:03:02,140 --> 00:03:03,720
-- <i>Beginnt die Operation!</i>
-- <i>Beginnt die Operation!</i>
+– <i>Beginnt die Operation!</i>
+– <i>Beginnt die Operation!</i>
 
 18
 00:03:12,015 --> 00:03:12,910
@@ -115,7 +115,8 @@ Ihr riecht alle total verschwitzt!
 
 28
 00:04:04,786 --> 00:04:07,205
-Kommt schon, wir sind doch alle Kameraden, oder …?
+Kommt schon, wir sind doch
+alle Kameraden, oder …?
 
 29
 00:04:08,456 --> 00:04:09,791
@@ -144,13 +145,13 @@ Jawohl!
 
 35
 00:04:23,888 --> 00:04:24,806
-<i>- Ninpō:
-- Ninpō:</i>
+<i>– Ninpō:
+– Ninpō:</i>
 
 36
 00:04:24,889 --> 00:04:26,809
-<i>- Shishienjin! (Vier-Violettflammen-Formation)
-- Shishienjin!</i>
+<i>– Shishienjin! (Vier-Violettflammen-Formation)
+– Shishienjin!</i>
 
 37
 00:04:36,734 --> 00:04:37,734
@@ -308,7 +309,8 @@ Sasuke …
 
 73
 00:07:06,509 --> 00:07:10,138
-Tut mir leid, aber die Chunin-Prüfung endet hier.
+Tut mir leid,
+aber die Chunin-Prüfung endet hier.
 
 74
 00:07:12,223 --> 00:07:14,267
@@ -325,7 +327,8 @@ Ich muss also nur Gaara erledigen, ja?
 
 77
 00:07:22,859 --> 00:07:24,299
-Wir machen da weiter, wo wir aufgehört haben, was?
+Wir machen da weiter,
+wo wir aufgehört haben, was?
 
 78
 00:07:24,569 --> 00:07:25,779
@@ -454,8 +457,8 @@ Sollen wir Verstärkung schicken?
 
 107
 00:09:15,179 --> 00:09:18,633
-Nein. Es ist zu gefährlich, etwas zu unternehmen,
-solange wir nicht …
+Nein. Es ist zu gefährlich,
+etwas zu unternehmen, solange wir nicht …
 
 108
 00:09:18,658 --> 00:09:19,742
@@ -505,8 +508,8 @@ Meldung!
 
 119
 00:10:01,183 --> 00:10:03,704
-Eine Riesenschlange ist beim
-Osttor des Dorfes versteckt unter den Blättern aufgetaucht!
+Eine Riesenschlange ist beim Osttor des Dorfes
+versteckt unter den Blättern aufgetaucht!
 
 120
 00:10:03,728 --> 00:10:07,106
@@ -533,8 +536,8 @@ Sofort!
 
 125
 00:10:14,697 --> 00:10:15,276
-- Jawohl!
-- Jawohl!
+– Jawohl!
+– Jawohl!
 
 126
 00:10:26,709 --> 00:10:28,419
@@ -638,8 +641,8 @@ Oder …
 
 150
 00:12:27,504 --> 00:12:34,552
-empfindest du auch nur einen Hauch von Trauer bei dem
-Gedanken, mich, deinen eigenen Lehrer, zu töten?
+empfindest du auch nur einen Hauch von Trauer
+bei dem Gedanken, deinen Lehrer zu töten?
 
 151
 00:12:47,767 --> 00:12:50,060
@@ -700,8 +703,8 @@ nicht sehenswert.
 
 164
 00:13:38,275 --> 00:13:42,363
-Gerade jetzt … möchte ich mit einem Wind,
-den ich „Die Zerstörung des Blätterdorfs“ nenne …
+Gerade jetzt … möchte ich mit einem Wind, den
+ich „Die Zerstörung des Blätterdorfs“ nenne …
 
 165
 00:13:42,446 --> 00:13:44,990
@@ -796,7 +799,7 @@ sich vor dem Feind zu verstecken.
 185
 00:15:07,907 --> 00:15:11,118
 Das habt ihr doch in der Patrouillen-Übung
-an der Academy gelernt, oder?
+an der Akademie gelernt, oder?
 
 186
 00:15:12,109 --> 00:15:17,099
@@ -1048,7 +1051,7 @@ wenn sich jemand anderes einmischt, nicht wahr?
 
 243
 00:19:23,370 --> 00:19:26,331
-<i>Alle Academy-Klassen
+<i>Alle Akademie-Klassen
 haben Selbststudium.</i>
 
 244
@@ -1093,8 +1096,8 @@ Oder, Konohamaru?
 
 253
 00:20:00,486 --> 00:20:04,326
-Uns liegen Meldungen vor, dass mehrere feindliche
-Einheiten bereits ins Dorf eingedrungen sind!
+Uns wird gemeldet, dass mehrere feindliche
+Einheiten ins Dorf eingedrungen sind!
 
 254
 00:20:05,454 --> 00:20:09,458
@@ -1135,7 +1138,7 @@ Je nachdem, wie deine Jutsu sind,
 262
 00:21:10,727 --> 00:21:14,314
 schicke ich dich vielleicht
-zurück an die Academy!
+zurück an die Akademie!
 
 263
 00:21:16,566 --> 00:21:19,194
@@ -1143,11 +1146,13 @@ Bitte enttäuschen Sie mich nicht zu sehr!
 
 264
 00:21:29,329 --> 00:21:31,415
-<i>Shuriken Kage Bunshin no Jutsu! (Shuriken-Schattendoppelgänger)</i>
+<i>Shuriken Kage Bunshin no Jutsu!</i>
+<i>(Shuriken-Schattendoppelgänger)</i>
 
 265
 00:21:37,254 --> 00:21:39,506
-<i>Kuchiyose: Edo Tensei! (Wiedergeburt aus schmutziger Erde)</i>
+<i>Kuchiyose: Edo Tensei!</i>
+<i>(Wiedergeburt aus schmutziger Erde)</i>
 
 266
 00:21:40,048 --> 00:21:41,048
@@ -1177,8 +1182,8 @@ um jeden Preis aufhalten!
 
 272
 00:22:05,240 --> 00:22:09,619
-<i>Sieht aus, als hätte es der dritte nicht geschafft …
-Na ja …</i>
+<i>Sieht aus, als hätte es der dritte</i>
+<i>nicht geschafft … Na ja …</i>
 
 273
 00:22:22,174 --> 00:22:24,551
@@ -1264,8 +1269,8 @@ Das gefällt dir doch, oder?
 
 292
 00:23:33,671 --> 00:23:39,134
-Es kann nichts Gutes daraus entstehen, die Toten
-zu schänden und sie als Werkzeuge zu benutzen!
+Nichts Gutes kann daraus entstehen, die Toten
+zu schänden und als Werkzeuge zu benutzen!
 
 293
 00:23:46,007 --> 00:23:48,927
@@ -1599,8 +1604,8 @@ Na gut …
 
 366
 00:28:20,198 --> 00:28:22,200
-- Ich …
-- Ich schätze, das muss wohl ich sein.
+– Ich …
+– Ich schätze, das muss wohl ich sein.
 
 367
 00:28:22,575 --> 00:28:23,575
@@ -1702,7 +1707,7 @@ Dass wir alle so in die Falle gehen.
 389
 00:30:03,009 --> 00:30:06,513
 Das ist also das berühmte
-Schattenimitations-Jutsu des Dorfes versteckt unter den Blättern?
+Schattenimitations-Jutsu des Blätterdorfs?
 
 390
 00:30:06,920 --> 00:30:07,673
@@ -1831,7 +1836,7 @@ im Ruhestand gemütlich machen,</i>
 418
 00:32:00,236 --> 00:32:02,252
 <i>den ganzen Tag
-Shogi und Go spielen.</i>
+Shōgi und Go spielen.</i>
 
 419
 00:32:03,024 --> 00:32:05,443
@@ -1857,7 +1862,8 @@ He, komm raus.
 
 424
 00:32:33,170 --> 00:32:35,798
-Und wenn du schon dabei bist, schlag ihm den Kopf ab.
+Und wenn du schon dabei bist,
+schlag ihm den Kopf ab.
 
 425
 00:32:47,882 --> 00:32:49,759
@@ -1948,8 +1954,8 @@ Edo Tensei.
 
 445
 00:35:38,553 --> 00:35:42,807
-Ein verbotenes Kuchiyose no Jutsu, das die Toten
-in die Welt der Lebenden zurückholen kann.
+Ein verbotenes Kuchiyose no Jutsu, das die
+Toten in die Welt der Lebenden zurückholt.
 
 446
 00:35:45,351 --> 00:35:49,856
@@ -2046,7 +2052,8 @@ Los geht’s!
 
 466
 00:37:29,705 --> 00:37:31,749
-<i>Katon: Karyū Endan! (Feuerversteck: Drachenflammengeschoss)</i>
+<i>Katon: Karyū Endan! (Feuerversteck:</i>
+<i>Drachenflammengeschoss)</i>
 
 467
 00:38:00,152 --> 00:38:03,322
@@ -2055,7 +2062,8 @@ des früheren Hokage.
 
 468
 00:38:07,159 --> 00:38:09,203
-<i>Suiton: Suishōha! (Wasserversteck: Wasserschockwelle)</i>
+<i>Suiton: Suishōha!</i>
+<i>(Wasserversteck: Wasserschockwelle)</i>
 
 469
 00:38:19,839 --> 00:38:21,716
@@ -2067,8 +2075,8 @@ des früheren Hokage.
 
 471
 00:39:30,159 --> 00:39:33,579
-<i>Gegen euch beide gleichzeitig zu kämpfen,
-ist erwartungsgemäß eine ziemliche Herausforderung …</i>
+<i>Gegen euch beide gleichzeitig zu kämpfen,</i>
+<i>ist erwartungsgemäß eine Herausforderung …</i>
 
 472
 00:40:15,037 --> 00:40:16,037
@@ -2230,8 +2238,8 @@ Man nennt Sie doch …
 
 509
 00:45:31,712 --> 00:45:36,467
-den „Professor“, der jedes Jutsu
-im Dorf versteckt unter den Blättern kennt, nicht wahr?
+den „Professor“, der jedes Jutsu im Dorf
+versteckt unter den Blättern kennt, nicht wahr?
 
 510
 00:45:37,484 --> 00:45:40,279
@@ -2282,8 +2290,8 @@ das Jutsu des Vierten Hokage …</i>
 
 521
 00:47:28,635 --> 00:47:35,895
-<i>Erster Hokage, Zweiter Hokage,
-bitte vergebt mir, dass ich dieses Jutsu anwende!</i>
+<i>Erster Hokage, Zweiter Hokage, bitte</i>
+<i>vergebt mir, dass ich dieses Jutsu anwende!</i>
 
 522
 00:47:38,313 --> 00:47:43,068
@@ -2295,7 +2303,8 @@ Sie sind alt geworden, nicht wahr?
 
 524
 00:47:45,941 --> 00:47:49,945
-So einen gequälten Blick habe ich noch nie gesehen.
+So einen gequälten Blick
+habe ich noch nie gesehen.
 
 525
 00:47:54,705 --> 00:47:56,415
@@ -2328,7 +2337,8 @@ Wer bist du überhaupt?!
 
 532
 00:48:23,692 --> 00:48:26,945
-Kommt es so plötzlich, dass Sie es nicht erkennen?
+Kommt es so plötzlich,
+dass Sie es nicht erkennen?
 
 533
 00:48:27,446 --> 00:48:30,282
@@ -2467,7 +2477,8 @@ Ich will nur dasselbe tun.
 
 563
 00:50:52,579 --> 00:50:54,873
-Wenn Blau das Chakra ist, ist Gelb ein Fingerzeichen …
+Wenn Blau das Chakra ist,
+ist Gelb ein Fingerzeichen …
 
 564
 00:50:55,177 --> 00:50:57,054
@@ -2546,12 +2557,13 @@ ein Reinkarnations-Jutsu, bei dem …
 
 580
 00:52:13,130 --> 00:52:18,760
-man sich einen neuen Körper sucht, den eigenen Geist
+man sich einen neuen Körper sucht, den Geist
 in diesen Körper versetzt und ihn übernimmt.
 
 581
 00:52:23,099 --> 00:52:26,440
-Bis eben habe ich meine alte Gestalt angenommen,
+Bis eben habe ich meine alte
+Gestalt angenommen,
 
 582
 00:52:26,852 --> 00:52:31,606
@@ -2610,8 +2622,8 @@ Zwei, glaube ich …
 
 594
 00:53:24,576 --> 00:53:29,915
-Ich will Sasuke übernehmen, nachdem ich
-ihn noch etwas mehr nach meinem Geschmack geformt habe.
+Ich will Sasuke übernehmen, wenn ich ihn noch
+etwas mehr nach meinem Geschmack geformt habe.
 
 595
 00:53:34,002 --> 00:53:37,714
@@ -2620,7 +2632,8 @@ eigenes Leben bereuen …
 
 596
 00:53:37,797 --> 00:53:40,967
-und das Schicksal verfluchen, während Sie sterben …
+und das Schicksal verfluchen,
+während Sie sterben …
 
 597
 00:53:42,052 --> 00:53:45,305
@@ -2744,7 +2757,8 @@ Ich habe gewonnen.
 
 624
 00:57:00,500 --> 00:57:02,252
-Das Dorf versteckt unter den Blättern wird zerstört!
+Das Dorf versteckt unter
+den Blättern wird zerstört!
 
 625
 00:57:02,836 --> 00:57:05,505
@@ -2758,8 +2772,8 @@ um diese Heimat zu beschützen!
 
 627
 00:57:12,345 --> 00:57:16,015
-Der Hokage ist derjenige, der den Willen
-des Blätterdorfs erbt und dem er anvertraut wird.
+Der Hokage ist derjenige, der den Willen des
+Blätterdorfs erbt und dem er anvertraut wird.
 
 628
 00:57:16,224 --> 00:57:18,226
@@ -2767,7 +2781,8 @@ So leicht gebe ich nicht auf!
 
 629
 00:57:20,186 --> 00:57:22,522
-<i>Genjutsu: Kokuangyō no Jutsu! (Unendliche Finsternis)</i>
+<i>Genjutsu: Kokuangyō no Jutsu!</i>
+<i>(Unendliche Finsternis)</i>
 
 630
 00:57:30,530 --> 00:57:32,157
@@ -2784,13 +2799,13 @@ namens Blätterdorf …</i>
 
 633
 00:57:46,212 --> 00:57:51,217
-<i>Selbst das Hokage-Monument, das Sie hinterlassen,
-wird irgendwann verwittern und zerfallen.</i>
+<i>Selbst das Hokage-Monument, das Sie</i>
+<i>hinterlassen, wird irgendwann verwittern.</i>
 
 634
 00:57:52,343 --> 00:57:57,223
-Hmpf … das Dorf versteckt unter den Blättern ist für mich mehr
-als nur eine Organisation!
+Hmpf … das Dorf versteckt unter den Blättern
+ist für mich mehr als nur eine Organisation!
 
 635
 00:58:01,603 --> 00:58:03,229
@@ -2838,8 +2853,8 @@ wird diese Säule nicht zerbrechen!
 
 645
 00:59:16,063 --> 00:59:21,569
-Ich bin der Mann, der den Willen
-des Ersten und Zweiten Hokage weitergetragen hat …
+Ich bin der Mann, der den Willen des Ersten
+und Zweiten Hokage weitergetragen hat …
 
 646
 00:59:22,517 --> 00:59:24,163
@@ -2847,13 +2862,13 @@ der Dritte Hokage!
 
 647
 00:59:25,895 --> 00:59:30,066
-Ganz gleich, wie sehr du es
-auf dieses Dorfes versteckt unter den Blättern abgesehen hast …
+Ganz gleich, wie sehr du es auf dieses Dorfes
+versteckt unter den Blättern abgesehen hast …
 
 648
 00:59:30,316 --> 00:59:35,863
-Ein neuer Hokage wird meinen Willen weitertragen,
-zu dieser Säule werden und das Blätterdorf verteidigen!
+Ein neuer Hokage wird meinen Willen tragen,
+zur Säule werden und das Dorf verteidigen!
 
 649
 00:59:37,657 --> 00:59:39,284
@@ -2866,8 +2881,8 @@ das nicht einmal du kennst!
 
 651
 00:59:47,542 --> 00:59:51,754
-Sieh es dir an!
-<i>Fūinjutsu: Shiki Fūjin! (Siegel des Todesgottes)</i>
+Sieh es dir an! <i>Fūinjutsu:</i>
+<i>Shiki Fūjin! (Siegel des Todesgottes)</i>
 
 652
 00:59:58,261 --> 01:00:01,389
@@ -2986,8 +3001,8 @@ Es ist vorbei!
 
 679
 01:04:15,852 --> 01:04:16,853
-- Stirb!
-- Stirb!
+– Stirb!
+– Stirb!
 
 680
 01:04:40,251 --> 01:04:42,795
@@ -3053,8 +3068,8 @@ und finden niemals Frieden …
 
 693
 01:05:51,197 --> 01:05:56,994
-Die Seelen des Versiegelnden und des Versiegelten
-sind miteinander verflochten,
+Die Seelen des Versiegelnden und des
+Versiegelten sind miteinander verflochten,
 
 694
 01:05:57,019 --> 01:06:02,107
@@ -3105,8 +3120,8 @@ Ist unsere Verstärkung noch nicht da?!
 
 705
 01:07:32,548 --> 01:07:36,844
-<i>Ninpō: Kuchiyose:
-Yatai Kuzushi no Jutsu! (Haus-Zerstörungs-Jutsu)</i>
+<i>Ninpō: Kuchiyose: Yatai Kuzushi no Jutsu!</i>
+<i>(Haus-Zerstörungs-Jutsu)</i>
 
 706
 01:07:49,356 --> 01:07:51,358
@@ -4577,7 +4592,8 @@ Es ist quälend oder schwer …
 
 1049
 01:41:43,343 --> 01:41:45,887
-Also, wenn man geschlagen oder geschnitten wird …
+Also, wenn man geschlagen
+oder geschnitten wird …
 
 1050
 01:41:46,319 --> 01:41:50,323
@@ -4594,8 +4610,8 @@ Ich kann es nicht gut ausdrücken,
 
 1053
 01:41:54,858 --> 01:41:58,082
-aber ich würde sagen, es beschreibt einen Zustand,
-der nicht sehr angenehm ist.
+aber ich würde sagen, es beschreibt
+einen Zustand, der nicht sehr angenehm ist.
 
 1054
 01:42:00,572 --> 01:42:05,410
@@ -4901,7 +4917,8 @@ Also hattest du keine Wahl, Yashamaru …
 
 1122
 01:48:16,948 --> 01:48:18,658
-du musstest einfach dem Befehl meines Vaters gehorchen …?
+du musstest einfach dem Befehl
+meines Vaters gehorchen …?
 
 1123
 01:48:20,494 --> 01:48:22,954
@@ -4950,7 +4967,8 @@ Aber … ich konnte es nie.
 
 1133
 01:49:04,775 --> 01:49:07,806
-Meine Schwester hat sich nicht dafür entschieden, Sie zu bekommen.
+Meine Schwester hat sich nicht dafür
+entschieden, Sie zu bekommen.
 
 1134
 01:49:09,166 --> 01:49:11,377
@@ -5047,7 +5065,8 @@ Bitte sterben Sie …
 
 1155
 01:51:03,114 --> 01:51:07,035
-<i>Ich glaube, dass meine Schwester Sie geliebt hat, Gaara.</i>
+<i>Ich glaube, dass meine Schwester</i>
+<i>Sie geliebt hat, Gaara.</i>
 
 1156
 01:51:08,119 --> 01:51:09,204
@@ -5181,8 +5200,8 @@ Ich hasse Frösche!
 
 1186
 01:54:24,232 --> 01:54:27,485
-Was hast du gesagt?!
-Mach dich nicht über Amphibien lustig! Ich mein’s ernst!
+Was hast du gesagt?! Mach dich nicht
+über Amphibien lustig! Ich mein’s ernst!
 
 1187
 01:54:28,361 --> 01:54:32,157
@@ -5459,8 +5478,8 @@ Doppelgänger-Bodyslam!
 
 1250
 01:59:00,925 --> 01:59:01,509
-- Jetzt!
-- Jetzt!
+– Jetzt!
+– Jetzt!
 
 1251
 01:59:01,634 --> 01:59:02,760
@@ -5563,7 +5582,8 @@ Kostbare … Kameraden …
 
 1274
 02:00:41,734 --> 02:00:42,985
-<i>Ich werde nicht zulassen, dass meine Kameraden …</i>
+<i>Ich werde nicht zulassen,</i>
+<i>dass meine Kameraden …</i>
 
 1275
 02:00:44,111 --> 02:00:46,614
@@ -5726,13 +5746,13 @@ den Sand zur Verteidigung einzusetzen!</i>
 
 1312
 02:03:41,122 --> 02:03:46,001
-- U-zu-ma-ki … Naruto-Zweitausend-Kombo!
-- U-zu-ma-ki … Naruto-Zweitausend-Kombo!
+– U-zu-ma-ki … Naruto-Zweitausend-Kombo!
+– U-zu-ma-ki … Naruto-Zweitausend-Kombo!
 
 1313
 02:03:59,890 --> 02:04:01,350
-- Sperrfeuer!
-- Sperrfeuer!
+– Sperrfeuer!
+– Sperrfeuer!
 
 1314
 02:04:07,356 --> 02:04:09,608
@@ -5740,13 +5760,13 @@ den Sand zur Verteidigung einzusetzen!</i>
 
 1315
 02:04:09,900 --> 02:04:11,545
-- Diesmal nehme ich beide Beine …
-- Diesmal nehme ich beide Beine …
+– Diesmal nehme ich beide Beine …
+– Diesmal nehme ich beide Beine …
 
 1316
 02:04:11,569 --> 02:04:13,654
-- und mache ein Viertausend-Treffer-Sperrfeuer draus!
-- Und mache ein Viertausend-Treffer-Sperrfeuer draus!
+– und mache ein 4000-Treffer-Sperrfeuer draus!
+– Und mache ein 4000-Treffer-Sperrfeuer draus!
 
 1317
 02:04:14,280 --> 02:04:17,283
@@ -5759,7 +5779,8 @@ Das kann nicht sein …</i>
 
 1319
 02:04:24,419 --> 02:04:29,507
-<i>Ich werde doch nicht … gegen so einen Kerl … verlieren!</i>
+<i>Ich werde doch nicht …</i>
+<i>gegen so einen Kerl … verlieren!</i>
 
 1320
 02:04:41,765 --> 02:04:43,642
@@ -6006,7 +6027,7 @@ also geh nicht in die Richtung!
 
 1375
 02:08:54,426 --> 02:08:56,720
-Schlossdorf ihn bitte in diese Richtung.
+Lock ihn bitte in diese Richtung.
 
 1376
 02:08:57,119 --> 02:08:58,787
@@ -6056,7 +6077,8 @@ W-Was passiert jetzt, Boss?
 
 1387
 02:09:49,531 --> 02:09:52,951
-Wenn der Wirt das Tanuki Neiri no Jutsu (Schlaf des Tanuki) anwendet …
+Wenn der Wirt das Tanuki Neiri no Jutsu
+(Schlaf des Tanuki) anwendet …
 
 1388
 02:09:52,976 --> 02:09:55,311
@@ -6085,7 +6107,8 @@ Hä?
 
 1394
 02:10:22,773 --> 02:10:25,192
-<i>Suiton: Teppōdama! (Wasserversteck: Wasserkugeln)</i>
+<i>Suiton: Teppōdama!</i>
+<i>(Wasserversteck: Wasserkugeln)</i>
 
 1395
 02:10:34,326 --> 02:10:36,995
@@ -6302,8 +6325,8 @@ Ich bin doch gerade erst hier!
 
 1445
 02:13:56,445 --> 02:13:58,488
-- Paps!
-- Ja!
+– Paps!
+– Ja!
 
 1446
 02:13:59,281 --> 02:14:00,866
@@ -6375,8 +6398,8 @@ Deshalb bist du mein Rivale!
 
 1462
 02:15:39,606 --> 02:15:41,066
-- Los geht’s!
-- Na gut!
+– Los geht’s!
+– Na gut!
 
 1463
 02:15:52,144 --> 02:15:54,396
@@ -6483,7 +6506,8 @@ dass du
 
 1486
 02:18:35,040 --> 02:18:37,584
-das berühmte Kagemane no Jutsu des Blätterdorfs erlebst?
+das berühmte Kagemane no Jutsu
+des Blätterdorfs erlebst?
 
 1487
 02:18:37,934 --> 02:18:40,520
@@ -6763,8 +6787,8 @@ dessen Leben am seidenen Faden hängt!
 
 1550
 02:23:48,911 --> 02:23:52,540
-Wie können Sie es wagen!
-Wie können Sie es wagen, meine Jutsu zu versiegeln!
+Wie können Sie es wagen! Wie können
+Sie es wagen, meine Jutsu zu versiegeln!
 
 1551
 02:24:06,304 --> 02:24:09,932
@@ -6799,7 +6823,8 @@ für jemanden wie dich,</i>
 
 1558
 02:25:22,345 --> 02:25:25,414
-Es fühlt sich an, als würden meine Arme brennen …
+Es fühlt sich an,
+als würden meine Arme brennen …
 
 1559
 02:25:25,904 --> 02:25:27,000
@@ -6816,13 +6841,13 @@ Wir ziehen uns zurück.
 
 1562
 02:25:33,891 --> 02:25:34,475
-- Jawohl!
-- Jawohl!
+– Jawohl!
+– Jawohl!
 
 1563
 02:25:34,892 --> 02:25:35,892
-<i>- Kai!
-- Kai!</i>
+<i>– Kai!
+– Kai!</i>
 
 1564
 02:25:44,026 --> 02:25:45,066
@@ -6925,7 +6950,8 @@ Ich überlasse Sakura dir.
 
 1587
 02:27:50,854 --> 02:27:53,208
-<i>Ich hab dir doch gesagt, du sollst nicht mit dem reden!</i>
+<i>Ich hab dir doch gesagt,</i>
+<i>du sollst nicht mit dem reden!</i>
 
 1588
 02:27:53,492 --> 02:27:54,492
@@ -6949,7 +6975,8 @@ Ich überlasse Sakura dir.
 
 1593
 02:28:28,399 --> 02:28:31,360
-<i>Das ist er … Lass dich nicht mit ihm ein, Dummkopf!</i>
+<i>Das ist er …</i>
+<i>Lass dich nicht mit ihm ein, Dummkopf!</i>
 
 1594
 02:28:34,921 --> 02:28:36,256
@@ -7109,8 +7136,8 @@ Temari … Kankuro …
 
 1629
 02:32:16,265 --> 02:32:16,876
-- Hä?
-- Hä?
+– Hä?
+– Hä?
 
 1630
 02:32:18,045 --> 02:32:19,045
@@ -7220,7 +7247,8 @@ Greift mich mit der Absicht an, mich zu töten!
 
 1654
 02:35:58,724 --> 02:36:01,573
-Jiraiya, ich habe die Wette gegen dich gewonnen, oder?
+Jiraiya, ich habe die Wette
+gegen dich gewonnen, oder?
 
 1655
 02:36:02,311 --> 02:36:04,201
@@ -7280,8 +7308,8 @@ Hm?
 
 1668
 02:36:46,953 --> 02:36:50,563
-Wenn es ums Spannen geht,
-bin ich super im Tōmeigakure no Jutsu (Unsichtbarkeits-Jutsu).
+Wenn es ums Spannen geht, bin ich super im
+Tōmeigakure no Jutsu (Unsichtbarkeits-Jutsu).
 
 1669
 02:36:51,947 --> 02:36:52,920
@@ -7385,8 +7413,8 @@ Mit Logik lässt sich das nicht erklären …
 
 1691
 02:38:38,287 --> 02:38:43,688
-Diejenigen, die diese Fäden halten, tun es einfach,
-weil es ihnen wichtig ist.
+Diejenigen, die diese Fäden halten,
+tun es einfach, weil es ihnen wichtig ist.
 
 1692
 02:38:45,254 --> 02:38:49,197

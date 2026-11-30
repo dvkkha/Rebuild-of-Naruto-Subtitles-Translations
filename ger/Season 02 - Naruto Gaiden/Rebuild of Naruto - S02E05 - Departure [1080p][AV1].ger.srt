@@ -218,7 +218,8 @@ Oh, wenn das nicht mein Jiraiya-Schatz ist!
 
 51
 00:04:34,803 --> 00:04:37,899
-Danke, dass du den weiten Weg gekommen bist, Gamariki.
+Danke, dass du den weiten
+Weg gekommen bist, Gamariki.
 
 52
 00:04:38,298 --> 00:04:41,414
@@ -277,7 +278,8 @@ So süß!
 
 65
 00:05:17,972 --> 00:05:20,254
-Fangen wir sofort mit dem Training an, Naruto-Bübchen!
+Fangen wir sofort mit dem Training an,
+Naruto-Bübchen!
 
 66
 00:05:20,279 --> 00:05:20,911
@@ -334,7 +336,8 @@ und hier raus!
 
 79
 00:06:14,217 --> 00:06:17,095
-<i>Das Chakra in meinem Körper durcheinanderbringen.</i>
+<i>Das Chakra in meinem Körper</i>
+<i>durcheinanderbringen.</i>
 
 80
 00:06:23,445 --> 00:06:25,540
@@ -450,7 +453,8 @@ miteinander verbindet.
 
 106
 00:08:12,692 --> 00:08:14,726
-Dann trainieren also auch Shikamaru und Choji …?
+Dann trainieren also
+auch Shikamaru und Choji …?
 
 107
 00:08:15,985 --> 00:08:17,140
@@ -642,7 +646,8 @@ Willst du mitkommen?
 
 148
 00:10:18,146 --> 00:10:21,567
-Oh … Choji geht es gut genug, um entlassen zu werden?
+Oh … Choji geht es gut genug,
+um entlassen zu werden?
 
 149
 00:10:22,213 --> 00:10:23,214
@@ -1108,7 +1113,8 @@ Dein Lächeln ist meine Rettung.
 
 254
 00:17:33,814 --> 00:17:36,290
-Ich bin froh, dass ich dich zu meinem Schüler gemacht habe.
+Ich bin froh,
+dass ich dich zu meinem Schüler gemacht habe.
 
 255
 00:17:36,315 --> 00:17:37,911
@@ -1167,7 +1173,8 @@ Hier. Iss.
 
 268
 00:18:45,304 --> 00:18:47,813
-<i>Sag mal! Sag mal! Warum hast du mich ausgewählt?</i>
+<i>Sag mal! Sag mal!</i>
+<i>Warum hast du mich ausgewählt?</i>
 
 269
 00:18:47,838 --> 00:18:51,148
@@ -1181,7 +1188,8 @@ meinem Talent erben, oder?</i>
 
 271
 00:18:54,804 --> 00:18:59,042
-<i>Vor langer Zeit habe ich den Vierten Hokage unterrichtet.</i>
+<i>Vor langer Zeit habe ich den</i>
+<i>Vierten Hokage unterrichtet.</i>
 
 272
 00:18:59,908 --> 00:19:03,814
@@ -1251,7 +1259,7 @@ Was hast du gesagt?!
 
 287
 00:22:05,835 --> 00:22:06,836
-Was hast du gesagt?!
+Das frag ich dich!
 
 288
 00:22:11,120 --> 00:22:12,246
@@ -1578,8 +1586,8 @@ war es ein friedliches Dorf.
 
 361
 00:26:28,752 --> 00:26:31,651
-Aber irgendetwas hat die einst so freundlichen
-Dorfbewohner dazu gebracht, eine Mauer zu errichten,
+Aber irgendwas brachte die einst netten
+Dorfbewohner dazu, eine Mauer zu bauen,
 
 362
 00:26:31,676 --> 00:26:36,139
@@ -1914,8 +1922,8 @@ Ich kann seine Gründe verstehen,
 
 439
 00:31:14,168 --> 00:31:18,941
-aber ich kann die Dorfbewohner, bei denen ich
-in der Schuld stehe, nicht einfach im Stich lassen.
+aber ich kann die Dorfbewohner, bei denen
+ich in der Schuld stehe, nicht im Stich lassen.
 
 440
 00:31:19,453 --> 00:31:20,626
@@ -1927,8 +1935,8 @@ Tanishi?!
 
 442
 00:31:31,381 --> 00:31:35,330
-Tanishi! Ist das einer der beiden
-verdächtigen Männer, von denen du gesprochen hast?
+Tanishi! Ist das einer der beiden verdächtigen
+Männer, von denen du gesprochen hast?
 
 443
 00:31:35,941 --> 00:31:38,845
@@ -2007,7 +2015,8 @@ Du hast tatsächlich Jiraiya gefangen,
 
 460
 00:32:56,679 --> 00:32:58,159
-einen der Sannin aus dem Dorf versteckt unter den Blättern?
+einen der Sannin aus dem Dorf
+versteckt unter den Blättern?
 
 461
 00:32:58,923 --> 00:33:01,229
@@ -2164,8 +2173,8 @@ ihr sollt euch raushalten!
 
 497
 00:35:20,107 --> 00:35:23,027
-Ich flehe Sie an! Bitte verschonen Sie das Leben
-meiner Freunde aus dem Dorf!
+Ich flehe Sie an! Bitte verschonen Sie
+das Leben meiner Freunde aus dem Dorf!
 
 498
 00:35:23,693 --> 00:35:25,069
@@ -2203,7 +2212,8 @@ Denk an deinen Vater Sukune!
 
 506
 00:35:56,419 --> 00:35:58,463
-Denk darüber nach, warum er sich entschieden hat zu kämpfen!
+Denk darüber nach,
+warum er sich entschieden hat zu kämpfen!
 
 507
 00:35:59,061 --> 00:36:01,805
@@ -2449,7 +2459,8 @@ Achtung, zieht!
 
 564
 00:40:18,774 --> 00:40:21,072
-Entschuldige, dass du warten musstest, Kandachi.
+Entschuldige,
+dass du warten musstest, Kandachi.
 
 565
 00:40:21,332 --> 00:40:24,929
@@ -2669,7 +2680,8 @@ wäre ich nicht ich.</i>
 
 615
 00:44:03,916 --> 00:44:05,626
-Das hat mir der Kerl aus dem Dorf versteckt unter den Blättern beigebracht.
+Das hat mir der Kerl aus dem Dorf
+versteckt unter den Blättern beigebracht.
 
 616
 00:44:06,340 --> 00:44:08,217
@@ -2755,7 +2767,8 @@ Warum bist du nicht weggelaufen?!
 
 636
 00:45:06,729 --> 00:45:09,649
-Ich habe beschlossen, ein großer Narr zu werden wie du!
+Ich habe beschlossen,
+ein großer Narr zu werden wie du!
 
 637
 00:45:11,036 --> 00:45:12,139
@@ -2892,7 +2905,8 @@ Na gut! Ich halte ihn fest!
 
 668
 00:47:03,426 --> 00:47:04,914
-<i>Ninpō: Ranjishigami no Jutsu! (Rasende Löwenmähne)</i>
+<i>Ninpō: Ranjishigami no Jutsu!</i>
+<i>(Rasende Löwenmähne)</i>
 
 669
 00:47:16,526 --> 00:47:18,522
@@ -2999,8 +3013,8 @@ Da wir sie entdeckt haben,
 
 693
 00:49:39,838 --> 00:49:44,017
-bezweifle ich, dass die Kerle aus dem Dorf versteckt im Regen
-in dieses Dorf zurückkehren.
+bezweifle ich, dass die Kerle aus dem Dorf
+versteckt im Regen in dieses Dorf zurückkehren.
 
 694
 00:49:44,845 --> 00:49:49,057

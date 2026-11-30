@@ -197,7 +197,8 @@ Sakura …?
 
 46
 00:05:57,970 --> 00:06:00,014
-Ich habe gehört, du hast dich aus dem Krankenhaus geschlichen.
+Ich habe gehört, du hast
+dich aus dem Krankenhaus geschlichen.
 
 47
 00:06:00,743 --> 00:06:02,578
@@ -270,7 +271,8 @@ ich zeige nichts.
 
 63
 00:07:02,801 --> 00:07:05,471
-Wer würde schon bei einer alten Schachtel spannen?!
+Wer würde schon bei einer alten
+Schachtel spannen?!
 
 64
 00:07:07,468 --> 00:07:09,804
@@ -376,8 +378,8 @@ Wenn ihr ohne Erlaubnis
 
 88
 00:09:34,787 --> 00:09:37,414
-die Grenze des
-Dorfes versteckt unter den Blättern überschreitet …
+die Grenze des Dorfes versteckt unter
+den Blättern überschreitet …
 
 89
 00:09:37,470 --> 00:09:42,266
@@ -419,11 +421,13 @@ Irgendwelche Einwände?!
 
 97
 00:10:22,741 --> 00:10:26,495
-<i>Es scheint, als wären sie die allergrößten Narren.</i>
+<i>Es scheint, als wären</i>
+<i>sie die allergrößten Narren.</i>
 
 98
 00:10:29,055 --> 00:10:31,224
-<i>Sie hören nicht auf, selbst wenn man es versucht.</i>
+<i>Sie hören nicht auf,</i>
+<i>selbst wenn man es versucht.</i>
 
 99
 00:10:31,636 --> 00:10:36,224
@@ -552,8 +556,8 @@ Nenn mich nicht notgeiler Eremit!
 
 127
 00:12:55,015 --> 00:12:58,560
-Genau …
-Er ist schließlich einer der legendären Sannin …
+Genau … Er ist schließlich
+einer der legendären Sannin …
 
 128
 00:12:59,547 --> 00:13:03,801
@@ -602,7 +606,7 @@ versammeln sich die Leute!
 
 138
 00:13:30,644 --> 00:13:34,273
-– Wo sich Leute versammeln, gibt es Neuigkeiten.
+– Wo Leute zusammenkommen, gibt’s Neuigkeiten.
 – Da ist sie wieder, die Unart des Eremiten.
 
 139
@@ -612,8 +616,8 @@ einer Spezialmission austoben.
 
 140
 00:13:37,721 --> 00:13:40,921
-Zuerst hat es oberste Priorität, eine Reisestadt
-mit vielen heißen Frauen zu finden!
+Zuerst hat es oberste Priorität, eine
+Reisestadt mit vielen heißen Frauen zu finden!
 
 141
 00:13:41,301 --> 00:13:44,763
@@ -721,7 +725,8 @@ Willkommen …
 
 165
 00:15:49,557 --> 00:15:51,868
-Sieht aus, als wäre gerade ein Trottel reingekommen.
+Sieht aus, als wäre gerade
+ein Trottel reingekommen.
 
 166
 00:15:51,962 --> 00:15:54,632
@@ -733,7 +738,8 @@ Essen und Trinken! Und junge Frauen!
 
 168
 00:16:09,563 --> 00:16:12,337
-Selbst wenn du dem notgeilen Eremiten Geld gibst,
+Selbst wenn du dem notgeilen
+Eremiten Geld gibst,
 
 169
 00:16:12,700 --> 00:16:16,549
@@ -788,7 +794,8 @@ das Hinterzimmer gehen?
 
 180
 00:16:54,518 --> 00:16:57,104
-Ich möchte mich irgendwo gemütlicher unterhalten.
+Ich möchte mich irgendwo
+gemütlicher unterhalten.
 
 181
 00:16:57,692 --> 00:16:59,235
@@ -907,8 +914,8 @@ Gehören die zu dem von vorhin?
 
 208
 00:19:04,896 --> 00:19:08,399
-Wenn das Orochimarus Anhänger sind,
-dann setze ich mein Kage Bunshin no Jutsu ein und …
+Wenn das Orochimarus Anhänger sind, dann
+setze ich mein Kage Bunshin no Jutsu ein und …
 
 209
 00:19:08,562 --> 00:19:11,407
@@ -1227,7 +1234,8 @@ habe ich noch nie gehört.
 
 281
 00:25:00,833 --> 00:25:03,502
-Ich gebe euch ein großzügiges Trinkgeld, wenn ihr es mir sagt.
+Ich gebe euch ein großzügiges
+Trinkgeld, wenn ihr es mir sagt.
 
 282
 00:25:05,858 --> 00:25:08,027
@@ -1392,7 +1400,8 @@ wenn du in zwei Hälften geschnitten bist!
 
 319
 00:27:54,172 --> 00:27:56,966
-<i>Fuma-Ninjaklinge: Zanbatō! (Pferdeschlächter-Schwert)</i>
+<i>Fuma-Ninjaklinge: Zanbatō!</i>
+<i>(Pferdeschlächter-Schwert)</i>
 
 320
 00:28:02,867 --> 00:28:04,243
@@ -1426,7 +1435,8 @@ Dieses Jutsu eben …
 
 327
 00:28:42,151 --> 00:28:45,154
-Ich spüre, dass Sie jemand Wichtiges sein müssen!
+Ich spüre, dass Sie jemand
+Wichtiges sein müssen!
 
 328
 00:28:45,974 --> 00:28:50,019
@@ -1611,7 +1621,8 @@ Wie gemein …
 
 369
 00:32:08,456 --> 00:32:10,583
-Mich einfach so aus heiterem Himmel zu schlagen …?
+Mich einfach so aus heiterem
+Himmel zu schlagen …?
 
 370
 00:32:14,590 --> 00:32:16,908
@@ -1821,7 +1832,8 @@ Und dann …?
 
 416
 00:35:24,163 --> 00:35:28,835
-Wir haben auf eine Nachricht von Arashi gewartet, aber …
+Wir haben auf eine Nachricht
+von Arashi gewartet, aber …
 
 417
 00:35:29,620 --> 00:35:31,205
@@ -1970,7 +1982,8 @@ Geheimnis mit ins Grab!</i>
 
 450
 00:37:49,274 --> 00:37:51,193
-Naruto! Das ist das Utsusemi no Jutsu (Zikadenhülle)!
+Naruto! Das ist das Utsusemi no Jutsu
+(Zikadenhülle)!
 
 451
 00:37:51,613 --> 00:37:53,382
@@ -1988,7 +2001,8 @@ Ich überlasse dir das Mädchen, Sakura!
 
 454
 00:38:01,737 --> 00:38:03,990
-<i>Tajū Kage Bunshin no Jutsu! (Vielfacher Schattendoppelgänger)</i>
+<i>Tajū Kage Bunshin no Jutsu!</i>
+<i>(Vielfacher Schattendoppelgänger)</i>
 
 455
 00:38:14,149 --> 00:38:17,569
@@ -2026,12 +2040,13 @@ Komm heraus!
 
 463
 00:38:42,140 --> 00:38:48,438
-<i>Geboren, um geboren zu werden, gelebt, um zu leben,
-ein Sonnenaufgang und ein Sonnenuntergang …</i>
+<i>Geboren, um geboren zu werden, gelebt,</i>
+<i>um zu leben, ein Aufgang und ein Untergang …</i>
 
 464
 00:38:48,700 --> 00:38:51,411
-<i>Das Leben einer Eintagsfliege währt nur einen Tag.</i>
+<i>Das Leben einer Eintagsfliege</i>
+<i>währt nur einen Tag.</i>
 
 465
 00:38:51,508 --> 00:38:56,449
@@ -2200,8 +2215,8 @@ Das ist kein Missverständnis.
 
 505
 00:41:34,828 --> 00:41:39,040
-Sieht so aus, als hätte Sakura endlich
-das wahre Gesicht des notgeilen Eremiten durchschaut!
+Sieht aus, als hätte Sakura endlich das wahre
+Gesicht des notgeilen Eremiten durchschaut!
 
 506
 00:41:39,509 --> 00:41:41,974
@@ -2555,7 +2570,8 @@ Kein Zweifel … Das sind Blätterdorf-Ninja.
 
 587
 00:47:26,612 --> 00:47:29,103
-Wenn wir die Verfolger aus dem Blätterdorf erledigen …
+Wenn wir die Verfolger
+aus dem Blätterdorf erledigen …
 
 588
 00:47:29,672 --> 00:47:34,135
@@ -2586,7 +2602,8 @@ aus dem Dorf versteckt unter den Blättern.
 
 594
 00:48:37,901 --> 00:48:40,070
-Aber ob du es glaubst oder nicht, es ist Sasame …
+Aber ob du es glaubst
+oder nicht, es ist Sasame …
 
 595
 00:48:41,363 --> 00:48:43,865
@@ -2933,7 +2950,8 @@ das schon mal gesehen zu haben …
 
 674
 00:54:57,879 --> 00:55:00,381
-Das ist das Gamaguchi Shibari (Krötenmaul-Fessel).
+Das ist das Gamaguchi Shibari
+(Krötenmaul-Fessel).
 
 675
 00:55:00,816 --> 00:55:03,139
@@ -2942,7 +2960,8 @@ robusten Magen
 
 676
 00:55:03,164 --> 00:55:05,687
-der Riesenfelsenkröte vom Berg Myōboku beschworen.
+der Riesenfelsenkröte
+vom Berg Myōboku beschworen.
 
 677
 00:55:06,379 --> 00:55:07,403
@@ -3127,7 +3146,8 @@ um den Clan wiederzubeleben,</i>
 
 718
 00:59:02,346 --> 00:59:07,304
-<i>und welche, die seine bösen Absichten durchschauten und sich ihm verweigerten.</i>
+<i>und welche, die seine bösen Absichten</i>
+<i>durchschauten und sich ihm verweigerten.</i>
 
 719
 00:59:08,390 --> 00:59:12,700
@@ -3265,7 +3285,8 @@ Meister Jiraiya …
 
 749
 01:01:25,222 --> 01:01:27,308
-Notgeiler Eremit, du bist ja doch nicht so übel!
+Notgeiler Eremit,
+du bist ja doch nicht so übel!
 
 750
 01:01:27,338 --> 01:01:28,964
@@ -3356,7 +3377,8 @@ werden wir einer nach dem anderen erledigt.
 
 770
 01:02:59,008 --> 01:03:01,719
-Uns bleibt nichts anderes übrig, als hineinzugehen!
+Uns bleibt nichts anderes übrig,
+als hineinzugehen!
 
 771
 01:03:02,194 --> 01:03:03,779
@@ -3364,7 +3386,8 @@ Na, keine Panik.
 
 772
 01:03:04,489 --> 01:03:07,492
-Wenn drei große Ratten reingehen, fallen wir auf.
+Wenn drei große Ratten reingehen,
+fallen wir auf.
 
 773
 01:03:08,109 --> 01:03:10,695
@@ -3434,8 +3457,8 @@ Was machen wir?
 
 788
 01:04:36,414 --> 01:04:39,250
-Es scheint, als bliebe uns nichts anderes übrig,
-als uns zu dritt aufzuteilen.
+Es scheint, als bliebe uns nichts anderes
+übrig, als uns zu dritt aufzuteilen.
 
 789
 01:04:39,664 --> 01:04:42,667
@@ -4266,7 +4289,8 @@ Wie lästig!
 
 978
 01:20:32,256 --> 01:20:34,008
-<i>Kasumi Enbu no Jutsu! (Feuerversteck: Tanz der Nebelflammen)</i>
+<i>Kasumi Enbu no Jutsu! (Feuerversteck:</i>
+<i>Tanz der Nebelflammen)</i>
 
 979
 01:20:38,111 --> 01:20:41,753
@@ -4520,7 +4544,8 @@ Ich … werde auf keinen Fall verlieren!
 
 1035
 01:25:44,262 --> 01:25:46,474
-Nicht, bevor ich mein Versprechen gehalten habe!
+Nicht,
+bevor ich mein Versprechen gehalten habe!
 
 1036
 01:25:48,565 --> 01:25:50,275
@@ -4640,8 +4665,8 @@ die Decke erreicht hat,
 
 1063
 01:28:30,400 --> 01:28:34,404
-habe ich verzweifelt versucht, den Deckel zu öffnen,
-aber ich konnte nicht entkommen …
+habe ich verzweifelt versucht, den Deckel
+zu öffnen, aber ich konnte nicht entkommen …
 
 1064
 01:28:39,469 --> 01:28:43,098
@@ -5136,7 +5161,7 @@ Warum kennt Arashi diese Technik?
 
 1179
 01:39:21,041 --> 01:39:24,893
-Das ist ein geheimes Jutsu, das nur die früheren
+Ein geheimes Jutsu, das nur die früheren
 Oberhäupter des Fuma-Clans beherrschten …
 
 1180
@@ -5329,7 +5354,8 @@ Sasame hat mir beigebracht,
 
 1226
 01:43:00,250 --> 01:43:01,636
-dass man vor dem Sterben keine Angst haben muss!
+dass man vor dem Sterben
+keine Angst haben muss!
 
 1227
 01:43:02,541 --> 01:43:03,300
@@ -5526,8 +5552,8 @@ dass niemand Sasuke
 
 1272
 01:46:35,481 --> 01:46:37,202
-unter irgendwelchen Umständen
-ins Dorf versteckt unter den Blättern zurückbringt!
+unter irgendwelchen Umständen ins
+Dorf versteckt unter den Blättern zurückbringt!
 
 1273
 01:46:38,466 --> 01:46:39,935
@@ -5607,7 +5633,8 @@ Ihr könnt neu anfangen.
 
 1291
 01:48:04,598 --> 01:48:06,980
-Ich werde den Clan ganz bestimmt wieder aufbauen!
+Ich werde den Clan
+ganz bestimmt wieder aufbauen!
 
 1292
 01:48:08,250 --> 01:48:12,444
@@ -5838,7 +5865,8 @@ Das Wichtigste … was?
 
 1342
 01:51:22,419 --> 01:51:25,664
-Ich bin schon wieder ganz in Verbände gewickelt …
+Ich bin schon wieder
+ganz in Verbände gewickelt …
 
 1343
 01:51:26,304 --> 01:51:28,890
@@ -5914,8 +5942,8 @@ Sakura Haruno,
 
 1360
 01:52:56,309 --> 01:52:59,610
-ich habe von Kakashi gehört, dass du einen
-brillanten Verstand und starke Willenskraft hast!
+Kakashi sagt, dass du einen brillanten
+Verstand und starke Willenskraft hast!
 
 1361
 01:53:03,813 --> 01:53:04,511

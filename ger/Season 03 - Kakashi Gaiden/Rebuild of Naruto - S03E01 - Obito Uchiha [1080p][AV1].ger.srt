@@ -86,7 +86,8 @@ Los geht’s!
 
 21
 00:01:02,395 --> 00:01:03,855
-<i>Gōkakyū no Jutsu! (Feuerversteck: Großer Feuerball)</i>
+<i>Gōkakyū no Jutsu!</i>
+<i>(Feuerversteck: Großer Feuerball)</i>
 
 22
 00:01:10,858 --> 00:01:12,902
@@ -308,8 +309,8 @@ lebst, um anderen zu helfen.
 
 73
 00:04:42,407 --> 00:04:46,911
-Oh Mann, oh Mann!
-Ausgerechnet heute darf ich nicht zu spät kommen!
+Oh Mann, oh Mann! Ausgerechnet heute
+darf ich nicht zu spät kommen!
 
 74
 00:05:07,518 --> 00:05:09,770
@@ -319,7 +320,7 @@ und du kommst schon zu spät.
 75
 00:05:11,553 --> 00:05:14,639
 Jemand wie du hat
-an der Academy nichts verloren.
+an der Akademie nichts verloren.
 
 76
 00:05:15,109 --> 00:05:16,193
@@ -479,7 +480,7 @@ Wer bist du?
 112
 00:08:43,314 --> 00:08:45,983
 Kakashi und ich waren
-zusammen an der Academy.
+zusammen an der Akademie.
 
 113
 00:08:46,631 --> 00:08:48,966
@@ -678,8 +679,8 @@ Du trainierst bei diesem Regen?
 
 158
 00:12:20,595 --> 00:12:25,031
-Ja … Ich dachte mir, ich muss mich mehr anstrengen,
-wenn ich den Kerl einholen will.
+Ja … Ich dachte mir, ich muss mich mehr
+anstrengen, wenn ich den Kerl einholen will.
 
 159
 00:12:25,665 --> 00:12:26,762
@@ -823,11 +824,12 @@ für Obito Uchiha!
 190
 00:14:31,947 --> 00:14:33,889
 „Hiermit wird bescheinigt,
-dass du die Ninja-Academy
+dass du die Ninja-Akademie
 
 191
 00:14:33,914 --> 00:14:35,352
-des Dorfes versteckt unter den Blättern abgeschlossen hast.
+des Dorfes versteckt unter den
+Blättern abgeschlossen hast.
 
 192
 00:14:35,867 --> 00:14:38,477
@@ -1132,7 +1134,8 @@ die du mitnehmen kannst.
 
 261
 00:18:33,528 --> 00:18:35,697
-Ein entlaufenes Haustier und ein verlorener Gegenstand!
+Ein entlaufenes Haustier
+und ein verlorener Gegenstand!
 
 262
 00:18:35,871 --> 00:18:38,624
@@ -1303,7 +1306,8 @@ dass Kakashi besser ist als du …
 
 299
 00:20:44,220 --> 00:20:48,057
-Deshalb hast du hart trainiert, um ihn einzuholen!
+Deshalb hast du hart trainiert,
+um ihn einzuholen!
 
 300
 00:20:49,358 --> 00:20:51,037
@@ -1352,7 +1356,8 @@ aus einem anderen Dorf.
 
 311
 00:21:22,675 --> 00:21:24,677
-Einer von ihnen trägt eine geheime Schriftrolle.
+Einer von ihnen trägt
+eine geheime Schriftrolle.
 
 312
 00:21:25,458 --> 00:21:27,668
@@ -1465,7 +1470,7 @@ O-Obito!
 
 336
 00:22:35,738 --> 00:22:39,867
-Das Dorf versteckt unter den Blättern hatte einen Helden,
+Das Blätterdorf hatte einen Helden,
 den man den Weißen Reißzahn nannte.
 
 337
@@ -1542,7 +1547,8 @@ Was ist, Sensei?
 
 354
 00:23:32,320 --> 00:23:34,406
-Sieht so aus, als wäre uns der Feind auf den Fersen.
+Sieht so aus,
+als wäre uns der Feind auf den Fersen.
 
 355
 00:23:35,405 --> 00:23:36,698
@@ -1598,7 +1604,8 @@ statt Kakashi auswählen …
 
 367
 00:24:07,500 --> 00:24:10,479
-Das heißt doch, dass Sie sich auf mich verlassen!
+Das heißt doch,
+dass Sie sich auf mich verlassen!
 
 368
 00:24:10,625 --> 00:24:14,172
@@ -1828,8 +1835,8 @@ habt ihr uns unsere Mission leicht gemacht.
 
 421
 00:27:27,769 --> 00:27:31,439
-Selbst einer wie der Gelbe Blitz
-kann diese Entfernung nicht schnell zurücklegen.
+Selbst einer wie der Gelbe Blitz kann
+diese Entfernung nicht schnell zurücklegen.
 
 422
 00:27:31,992 --> 00:27:35,329
@@ -1934,7 +1941,8 @@ Der Inhalt der geheimen Schriftrolle …
 
 447
 00:28:47,778 --> 00:28:50,864
-Aber wir dürfen uns ihren Inhalt nicht ansehen …
+Aber wir dürfen uns ihren
+Inhalt nicht ansehen …
 
 448
 00:28:51,999 --> 00:28:52,999
@@ -1999,7 +2007,8 @@ Na ja, auf dem Weg hierher …
 
 462
 00:29:47,169 --> 00:29:50,506
-Bitte, ihr müsst die geheime Schriftrolle holen!
+Bitte, ihr müsst die geheime
+Schriftrolle holen!
 
 463
 00:29:57,598 --> 00:29:58,599
@@ -2082,7 +2091,8 @@ Ich rette den Kerl!
 
 482
 00:30:38,846 --> 00:30:40,991
-Aber das war ein unvorhergesehener Zwischenfall.
+Aber das war
+ein unvorhergesehener Zwischenfall.
 
 483
 00:30:41,119 --> 00:30:43,162
@@ -2182,7 +2192,8 @@ dich aufhalten zu wollen.
 
 504
 00:31:39,394 --> 00:31:41,383
-Dann gehe ich dorthin zurück, wo er gefallen ist.
+Dann gehe ich dorthin zurück,
+wo er gefallen ist.
 
 505
 00:31:41,408 --> 00:31:43,053
@@ -2329,8 +2340,8 @@ Lasst ihn … nicht entkommen!
 
 539
 00:34:09,625 --> 00:34:12,378
-<i>Rasen Senkō Chō Rinbu Kōsanshiki!
-(Spiralblitz-Superkreistanz: Heulende dritte Stufe)</i>
+<i>Rasen Senkō Chō Rinbu Kōsanshiki!</i>
+<i>(Spiralblitz-Superkreistanz: Dritte Stufe)</i>
 
 540
 00:34:19,293 --> 00:34:20,502
@@ -2378,8 +2389,8 @@ so, wie man sie sich vorstellt.
 
 550
 00:35:05,312 --> 00:35:08,398
-Aber ich bin froh, dass die geheime Schriftrolle
-sicher überbracht wurde.
+Aber ich bin froh, dass die geheime
+Schriftrolle sicher überbracht wurde.
 
 551
 00:35:09,530 --> 00:35:10,531
@@ -2433,7 +2444,8 @@ Wir waren wahrscheinlich Lockvögel.
 
 563
 00:35:38,544 --> 00:35:40,546
-Ein anderes Team hat die echte Schriftrolle überbracht.
+Ein anderes Team hat die echte
+Schriftrolle überbracht.
 
 564
 00:35:41,749 --> 00:35:44,126
@@ -2970,7 +2982,8 @@ wäre mir nur im Weg.
 
 687
 00:42:31,473 --> 00:42:35,227
-Ich fasse es nicht, dass sie dich zum Jonin gemacht haben!
+Ich fasse es nicht,
+dass sie dich zum Jonin gemacht haben!
 
 688
 00:42:35,252 --> 00:42:37,004
@@ -3026,13 +3039,13 @@ Dorf versteckt im Gras einfällt.
 
 700
 00:43:17,221 --> 00:43:19,515
-Unsere Feinde sind
-die Ninja aus dem Dorf versteckt unter den Felsen …
+Unsere Feinde sind die Ninja
+aus dem Dorf versteckt unter den Felsen …
 
 701
 00:43:20,358 --> 00:43:24,071
-Wir haben die Nachricht erhalten, dass bereits tausend Shinobi
-die Frontlinie bilden.
+Wir haben die Nachricht erhalten, dass bereits
+tausend Shinobi die Frontlinie bilden.
 
 702
 00:43:25,004 --> 00:43:27,257
@@ -3100,8 +3113,8 @@ feindliche Hinterland einzudringen.
 
 716
 00:44:08,902 --> 00:44:13,740
-Ihr zerstört diese Brücke, die für den Transport
-von Nachschub und Verstärkung genutzt wird.
+Ihr zerstört diese Brücke, über die Nachschub
+und Verstärkung transportiert werden.
 
 717
 00:44:14,011 --> 00:44:16,390
@@ -3351,8 +3364,8 @@ Nein, tut es nicht!
 
 774
 00:48:11,110 --> 00:48:14,780
-Alles nur, weil du Senseis Warnungen ignoriert hast
-und losgestürmt bist!
+Alles nur, weil du Senseis Warnungen
+ignoriert hast und losgestürmt bist!
 
 775
 00:48:15,183 --> 00:48:17,352
@@ -3491,8 +3504,8 @@ dass mir Disziplin fehlt, also …
 
 805
 00:50:07,908 --> 00:50:13,705
-Ich meine … Ich weiß, dass ich das schwarze Schaf
-des Elite-Clans der Uchiha bin …
+Ich meine … Ich weiß, dass ich das schwarze
+Schaf des Elite-Clans der Uchiha bin …
 
 806
 00:50:14,614 --> 00:50:17,201
@@ -3538,7 +3551,8 @@ Von dem habe ich auch gehört.
 
 815
 00:50:45,995 --> 00:50:48,581
-Der Held, der starb, als er das Dorf beschützte.
+Der Held, der starb,
+als er das Dorf beschützte.
 
 816
 00:50:49,285 --> 00:50:51,830
@@ -3589,7 +3603,8 @@ Kakashis Vater Sakumo
 
 827
 00:51:21,507 --> 00:51:24,887
-hat sich das Leben genommen, nachdem er in Ungnade gefallen war.
+hat sich das Leben genommen,
+nachdem er in Ungnade gefallen war.
 
 828
 00:51:27,285 --> 00:51:30,538
@@ -3746,7 +3761,8 @@ und nicht zurückgekommen.
 
 862
 00:53:29,855 --> 00:53:33,526
-Du glaubst doch nicht, dass ihn diese Rotzlöffel erwischt haben?
+Du glaubst doch nicht,
+dass ihn diese Rotzlöffel erwischt haben?
 
 863
 00:53:34,084 --> 00:53:35,878
@@ -4015,7 +4031,8 @@ sind hervorragende Systeme,
 
 922
 00:57:09,820 --> 00:57:11,631
-die das Dorf versteckt unter den Blättern entwickelt hat,
+die das Dorf versteckt unter
+den Blättern entwickelt hat,
 
 923
 00:57:11,715 --> 00:57:14,926
@@ -4236,7 +4253,8 @@ Werkzeuge für einen Ninja unverzichtbar.</i>
 
 972
 01:01:41,110 --> 01:01:44,155
-Verstehe … Du bist der Sohn des Weißen Reißzahns …
+Verstehe … Du bist der Sohn
+des Weißen Reißzahns …
 
 973
 01:01:44,651 --> 01:01:46,695
@@ -4408,7 +4426,8 @@ Ja …
 
 1012
 01:04:28,411 --> 01:04:30,913
-Sieht so aus, als hätte ich mein linkes Auge verloren,
+Sieht so aus,
+als hätte ich mein linkes Auge verloren,
 
 1013
 01:04:31,469 --> 01:04:33,012
@@ -4454,7 +4473,8 @@ die Informationen aus ihr herauszuholen.
 
 1023
 01:05:23,220 --> 01:05:25,722
-Es scheint, als wären das keine gewöhnlichen Kinder.
+Es scheint, als wären
+das keine gewöhnlichen Kinder.
 
 1024
 01:05:26,598 --> 01:05:30,060
@@ -4500,7 +4520,8 @@ Im Moment seid ihr in der Hand des Feindes.
 
 1034
 01:06:37,342 --> 01:06:39,344
-<i>Doton: Iwayado Kuzushi! (Erdversteck: Zerstörung der Felsenherberge)</i>
+<i>Doton: Iwayado Kuzushi! (Erdversteck:</i>
+<i>Zerstörung der Felsenherberge)</i>
 
 1035
 01:06:42,716 --> 01:06:43,717
@@ -4729,7 +4750,8 @@ Rin!
 
 1089
 01:12:57,847 --> 01:13:00,016
-<i>Doton: Retsudo Tenshō! (Erdversteck: Spaltende Erde, wälzende Hände)</i>
+<i>Doton: Retsudo Tenshō! (Erdversteck:</i>
+<i>Spaltende Erde, wälzende Hände)</i>
 
 1090
 01:13:04,732 --> 01:13:06,275
@@ -4796,7 +4818,8 @@ Aber …!
 
 1104
 01:14:49,454 --> 01:14:51,914
-Ich habe Obito versprochen, dich zu beschützen …
+Ich habe Obito versprochen,
+dich zu beschützen …
 
 1105
 01:14:52,664 --> 01:14:54,583
@@ -4871,8 +4894,8 @@ Das Siegel auf diesem Kunai …
 
 1122
 01:16:01,574 --> 01:16:04,705
-ist eine Markierung, zu der ich mit dem
-Hiraishin no Jutsu (Fliegender Donnergott) springe.
+ist eine Markierung, zu der ich per
+Hiraishin (Fliegender Donnergott) springe.
 
 1123
 01:16:06,076 --> 01:16:07,620
@@ -4931,8 +4954,8 @@ immer wieder erzählt werden.</i>
 
 1136
 01:17:00,301 --> 01:17:03,322
-<i>An jenem Tag wurden im Dorf versteckt unter den Blättern
-zwei Helden geboren,</i>
+<i>An jenem Tag wurden im Dorf versteckt</i>
+<i>unter den Blättern zwei Helden geboren,</i>
 
 1137
 01:17:03,346 --> 01:17:06,307
